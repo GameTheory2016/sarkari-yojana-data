@@ -1,0 +1,57 @@
+{
+ "month": "2026-12",
+ "counts": {
+  "OK": 154,
+  "UNREACHABLE": 177,
+  "BLOCKED": 31,
+  "DEAD": 5,
+  "REDIRECT": 4
+ },
+ "verified": 154,
+ "fixes": [],
+ "review": [
+  {
+   "id": "br-ration-card",
+   "why": "applyUrl unreachable three months running",
+   "url": "https://rconline.bihar.gov.in/"
+  },
+  {
+   "id": "pm-internship",
+   "why": "apply link dead twice and no working homepage",
+   "url": "https://pminternship.mca.gov.in/login/?popup=true"
+  },
+  {
+   "id": "mp-bhulekh",
+   "why": "applyUrl unreachable three months running",
+   "url": "https://mpbhulekh.gov.in/"
+  },
+  {
+   "id": "od-opsc-chayan",
+   "why": "apply link dead twice and no working homepage",
+   "url": "https://opscechayan.in/#/auth/home"
+  },
+  {
+   "id": "cg-edistrict",
+   "why": "portalUrl unreachable three months running",
+   "url": "https://edistrict.cgstate.gov.in/"
+  },
+  {
+   "id": "jk-jkssb-recruitment",
+   "why": "official page changed (similarity 74%); check amounts, dates and rules",
+   "url": "https://jkssb.nic.in/"
+  }
+ ],
+ "ai": {
+  "model": "gemini-3.5-flash-lite",
+  "applied": [
+   {
+    "id": "jk-jkssb-recruitment",
+    "field": "helpline",
+    "new": "Call 0191-2461335 (Jammu) or 0194-2435089 (Srinagar), or email ssbjk-grievance@jk.gov.in",
+    "evidence": "Call us at Jammu:-0191-2461335 ssbjk-grievance[at]jk[dot]gov[dot]in Call us at Srinagar:- 0194-2435089 ssbjk-grievance[at]jk[dot]gov[dot]in",
+    "url": "https://jkssb.nic.in/"
+   }
+  ],
+  "skipped": []
+ }
+}
