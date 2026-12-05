@@ -2636,17 +2636,17 @@
    ],
    "documents": [
     "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು PAN ಕಾರ್ಡ್",
-    "Caste certificate, for SC or ST applicants",
+    "जाति प्रमाण पत्र, एससी या एसटी आवेदकों के लिए",
     "Project report with cost and expected income",
-    "Quotations for machines or equipment",
+    "मशीनों या उपकरणों के लिए कोटेशन",
     "Address proof of the business place (rent agreement or ownership papers)",
     "Bank statement and passport-size photos"
    ],
-   "portalName": "Stand-Up Mitra portal",
+   "portalName": "स्टैंड-अप मित्र पोर्टल",
    "demoFields": [
     {
      "label": "പേര്",
-     "value": "Sunita Devi Paswan",
+     "value": "सुनीता देवी पासवान",
      "hint": "ಆಧಾರ್‌ನಲ್ಲಿರುವಂತೆ."
     },
     {
@@ -2655,33 +2655,33 @@
      "hint": "Tick woman, SC or ST - one is enough."
     },
     {
-     "label": "Mobile and e-mail",
+     "label": "मोबाइल और ईमेल",
      "value": "98765 01234, sunita.paswan@example.com",
      "hint": "An OTP comes here to verify you."
     },
     {
-     "label": "Business type",
-     "value": "Manufacturing - paper plates and cups",
+     "label": "व्यापार का प्रकार",
+     "value": "विनिर्माण - पेपर प्लेट और कप",
      "hint": "Manufacturing, services, trading or farm-linked activity."
     },
     {
-     "label": "Location of the business",
-     "value": "Ward 7, Hajipur, Vaishali, Bihar",
-     "hint": "Where the unit will run."
+     "label": "व्यापार की जगह",
+     "value": "वार्ड 7, हाजीपुर, वैशाली, बिहार",
+     "hint": "जहाँ यूनिट चलेगी।"
     },
     {
      "label": "Project cost",
-     "value": "Rs.18,00,000",
+     "value": "रु. 18,00,000",
      "hint": "Machines, building work and working capital together."
     },
     {
-     "label": "Your own contribution",
-     "value": "Rs.2,00,000",
+     "label": "आपका अपना योगदान",
+     "value": "रु. 2,00,000",
      "hint": "At least 10% of the project cost."
     },
     {
-     "label": "Do you need handholding?",
-     "value": "Yes - project report help",
+     "label": "क्या आपको सहायता चाहिए?",
+     "value": "हाँ - प्रोजेक्ट रिपोर्ट में मदद",
      "hint": "The portal can link you to agencies that help with the project report, training and paperwork."
     }
    ],
@@ -2787,7 +2787,7 @@
   },
   {
    "id": "jnvst-navodaya",
-   "title": "Jawahar Navodaya Vidyalaya Admission (JNVST Class 6)",
+   "title": "जवाहर नवोदय विद्यालय प्रवेश (JNVST कक्षा 6)",
    "department": "Navodaya Vidyalaya Samiti, Ministry of Education",
    "brief": "Free residential schooling from Class 6 to Class 12 at the Navodaya Vidyalaya of your district, with books, uniform, food and hostel. Children studying in Class 5 sit a simple entrance test; three quarters of the seats are for children from village schools and at least a third go to girls. Registration is online and free, usually from June to August, and the test is held in winter. The 2027-28 round has closed; the next one opens around mid-2027.",
    "benefit": "Free schooling, food and hostel from Class 6 to 12",
@@ -2803,12 +2803,12 @@
     "Aadhaar card or residence certificate of the district",
     "Caste and disability certificates, if claiming reservation"
    ],
-   "portalName": "NVS JNVST admission portal",
+   "portalName": "NVS JNVST प्रवेश पोर्टल",
    "demoFields": [
     {
-     "label": "Child's name",
-     "value": "Pooja Kumari",
-     "hint": "As in the school record."
+     "label": "बच्चे का नाम",
+     "value": "जैसा कि स्कूल रिकॉर्ड में है।",
+     "hint": "स्कूल के रिकॉर्ड के अनुसार।"
     },
     {
      "label": "ಜನ್ಮ ದಿನಾಂಕ",
@@ -2816,19 +2816,19 @@
      "hint": "Must fall in the dates given in the year's notice."
     },
     {
-     "label": "Parent's name",
-     "value": "Shankar Prasad",
-     "hint": "Father's or mother's name."
+     "label": "माता-पिता का नाम",
+     "value": "शंकर प्रसाद",
+     "hint": "पिता या माता का नाम।"
     },
     {
-     "label": "Class 5 school and district",
+     "label": "कक्षा 5 का स्कूल और जिला",
      "value": "Govt. Primary School, Rampur, Dist. Nalanda",
      "hint": "The district where the child studies in Class 5."
     },
     {
-     "label": "Rural / urban",
+     "label": "ग्रामीण / शहरी",
      "value": "Rural (Classes 3, 4 and 5 in a village school)",
-     "hint": "Decides the rural quota."
+     "hint": "ग्रामीण कोटा तय करता है।"
     },
     {
      "label": "ವರ್ಗ",
@@ -2836,8 +2836,8 @@
      "hint": "General, OBC, SC or ST."
     },
     {
-     "label": "Medium of test",
-     "value": "Hindi",
+     "label": "परीक्षा का माध्यम",
+     "value": "हिंदी",
      "hint": "The language in which the child will write the test."
     }
    ],
@@ -3121,19 +3121,19 @@
   {
    "id": "agniveer",
    "title": "Agniveer — Join the Army, Navy or Air Force (Agnipath)",
-   "department": "Ministry of Defence",
+   "department": "रक्षा मंत्रालय",
    "brief": "Young men and women can join the armed forces as Agniveers for four years, with monthly pay starting at Rs.30,000 and a tax-free Seva Nidhi package of about Rs.10 lakh at the end. For the Army's 2026-27 recruitment the age limit is 17.5 to 22 years. In November 2026 the government approved changes letting many Agniveers serve longer and join the regular forces; check the latest notification. Registration is online, followed by a written test and a physical test.",
    "benefit": "4-year service with Rs.30,000+ monthly pay and about Rs.10 lakh Seva Nidhi",
    "eligibility": [
-    "Unmarried Indian man or woman",
+    "अविवाहित भारतीय पुरुष या महिला",
     "Army 2026-27: age 17.5 to 22 years (Navy and Air Force give their own limits)",
     "Class 10 pass for General Duty; Class 12 or other qualifications for technical and clerk posts",
     "Must meet the physical and medical standards"
    ],
    "documents": [
-    "Class 10 and 12 mark sheets",
+    "कक्षा 10 और 12 की मार्कशीट",
     "ಆಧಾರ್ ಕಾರ್ಡ್",
-    "Domicile and caste certificates",
+    "निवास और जाति प्रमाण पत्र",
     "Character certificate from the village head or police",
     "Passport-size photos",
     "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
@@ -3142,7 +3142,7 @@
    "demoFields": [
     {
      "label": "പേര്",
-     "value": "Vikram Singh Rathore",
+     "value": "विक्रम सिंह राठौर",
      "hint": "10ನೇ ತರಗತಿ ಪ್ರಮಾಣಪತ್ರದಲ್ಲಿರುವಂತೆ."
     },
     {
@@ -3151,24 +3151,24 @@
      "hint": "Must be within the age dates in the notification."
     },
     {
-     "label": "Category applied",
-     "value": "Agniveer General Duty",
+     "label": "आवेदन की गई श्रेणी",
+     "value": "अग्निवीर जनरल ड्यूटी",
      "hint": "GD, Technical, Clerk/Store Keeper or Tradesman."
     },
     {
-     "label": "Class 10 marks",
+     "label": "कक्षा 10 के अंक",
      "value": "68%",
      "hint": "GD needs 45% overall and 33% in each subject."
     },
     {
-     "label": "Recruiting office",
-     "value": "ARO Jodhpur",
-     "hint": "Decided by your district."
+     "label": "भर्ती कार्यालय",
+     "value": "ARO जोधपुर",
+     "hint": "आपके जिले द्वारा तय किया जाता है।"
     },
     {
-     "label": "Exam centre choice",
-     "value": "Jodhpur, Jaipur",
-     "hint": "For the online written test."
+     "label": "परीक्षा केंद्र की पसंद",
+     "value": "जोधपुर, जयपुर",
+     "hint": "ऑनलाइन लिखित परीक्षा के लिए।"
     }
    ],
    "demoSteps": [
@@ -3190,7 +3190,7 @@
    "eligibility": [
     "Age 14 or above (18 for hazardous trades)",
     "Class 5 to 12 pass, ITI pass, or a graduate or diploma holder in a non-engineering stream, as the trade requires",
-    "Medically fit for the trade",
+    "ट्रेड के लिए चिकित्सकीय रूप से फिट",
     "Must not be doing another apprenticeship at the same time"
    ],
    "documents": [
@@ -3198,39 +3198,39 @@
     "Mark sheets and certificates (Class 10, 12 or ITI)",
     "Bank account linked to Aadhaar, for the stipend",
     "পাসপোর্ট সাইজের ছবি",
-    "Mobile number and e-mail"
+    "मोबाइल नंबर और ईमेल"
    ],
-   "portalName": "Apprenticeship India portal",
+   "portalName": "अप्रेंटिसशिप इंडिया पोर्टल",
    "demoFields": [
     {
      "label": "പേര്",
-     "value": "Arjun Vasava",
+     "value": "अर्जुन वसावा",
      "hint": "ಆಧಾರ್‌ನಲ್ಲಿರುವಂತೆ."
     },
     {
      "label": "ಜನ್ಮ ದಿನಾಂಕ",
      "value": "20-09-2006",
-     "hint": "At least 14 years old."
+     "hint": "कम से कम 14 वर्ष की आयु।"
     },
     {
-     "label": "Highest qualification",
-     "value": "ITI - Electrician, 2025",
+     "label": "उच्चतम योग्यता",
+     "value": "आईटीआई - इलेक्ट्रीशियन, 2025",
      "hint": "Upload the certificate."
     },
     {
-     "label": "Preferred trade",
-     "value": "Electrician",
+     "label": "पसंदीदा ट्रेड",
+     "value": "इलेक्ट्रीशियन",
      "hint": "Trades that match your qualification are shown."
     },
     {
-     "label": "Preferred locations",
-     "value": "Vadodara, Bharuch",
+     "label": "पसंदीदा स्थान",
+     "value": "वडोदरा, भरूच",
      "hint": "Cities where you can go for training."
     },
     {
      "label": "Bank account",
-     "value": "Bank of Baroda, 9999 0011 2233, BARB0VJBHAR",
-     "hint": "Aadhaar-linked, for the stipend."
+     "value": "बैंक ऑफ बड़ौदा, 9999 0011 2233, BARB0VJBHAR",
+     "hint": "स्टाइपेंड के लिए, आधार से जुड़ा हुआ।"
     },
     {
      "label": "ನೋಂದಣಿ ಸಂಖ್ಯೆ",
@@ -3267,42 +3267,42 @@
     "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
     "Passport-size photos"
    ],
-   "portalName": "Kaushal Bharat (Kaushal Panjee) portal",
+   "portalName": "कौशल भारत (कौशल पंजी) पोर्टल",
    "demoFields": [
     {
      "label": "പേര്",
-     "value": "Ravi Munda",
+     "value": "रवि मुंडा",
      "hint": "ಆಧಾರ್‌ನಲ್ಲಿರುವಂತೆ."
     },
     {
      "label": "ಜನ್ಮ ದಿನಾಂಕ",
      "value": "03-01-2005",
-     "hint": "15 to 35 years (45 for special groups)."
+     "hint": "15 से 35 वर्ष (विशेष समूहों के लिए 45 वर्ष)।"
     },
     {
-     "label": "Village, block, district",
+     "label": "गाँव, ब्लॉक, जिला",
      "value": "Village Tamar, Block Tamar, Dist. Ranchi",
      "hint": "Your home address."
     },
     {
-     "label": "Proof of poor family",
-     "value": "MGNREGA job card JH-01-999-001/123",
+     "label": "गरीब परिवार का प्रमाण",
+     "value": "मनरेगा जाब कार्ड JH-01-999-001/123",
      "hint": "Job card, ration card or SHG membership."
     },
     {
      "label": "ಶಿಕ್ಷಣ",
-     "value": "Class 10 pass",
-     "hint": "Your highest class."
+     "value": "कक्षा 10 पास",
+     "hint": "आपकी उच्चतम कक्षा।"
     },
     {
-     "label": "Trades of interest",
-     "value": "Electrician, Mobile repair",
-     "hint": "Pick up to three."
+     "label": "रुचि के ट्रेड",
+     "value": "इलेक्ट्रीशियन, मोबाइल रिपेयर",
+     "hint": "अधिकतम तीन चुनें।"
     },
     {
-     "label": "Willing to relocate for job",
+     "label": "नौकरी के लिए दूसरी जगह जाने के इच्छुक",
      "value": "ಹೌದು",
-     "hint": "Many jobs are in cities."
+     "hint": "कई नौकरियां शहरों में होती हैं।"
     }
    ],
    "demoSteps": [
@@ -3330,15 +3330,15 @@
    "documents": [
     "ಆಧಾರ್ ಕಾರ್ಡ್",
     "Degree or diploma certificate and mark sheets",
-    "Aadhaar-linked bank account",
+    "आधार से जुड़ा बैंक खाता",
     "পাসপোর্ট সাইজের ছবি",
-    "Mobile number and e-mail"
+    "मोबाइल नंबर और ईमेल"
    ],
-   "portalName": "NATS 2.0 portal",
+   "portalName": "NATS 2.0 पोर्टल",
    "demoFields": [
     {
      "label": "പേര്",
-     "value": "Sneha Kulkarni",
+     "value": "स्नेहा कुलकर्णी",
      "hint": "ಆಧಾರ್‌ನಲ್ಲಿರುವಂತೆ."
     },
     {
@@ -3347,22 +3347,22 @@
      "hint": "Your degree or diploma and passing year."
     },
     {
-     "label": "Institute",
-     "value": "Shivaji University, Kolhapur",
-     "hint": "Where you studied."
+     "label": "संस्थान",
+     "value": "शिवाजी विश्वविद्यालय, कोल्हापुर",
+     "hint": "जहाँ आपने पढ़ाई की।"
     },
     {
-     "label": "Preferred location",
-     "value": "Pune, Kolhapur",
+     "label": "पसंदीदा स्थान",
+     "value": "पुणे, कोल्हापुर",
      "hint": "Where you can do the training."
     },
     {
      "label": "बैंक खाता और IFSC",
-     "value": "Bank of Maharashtra, 6999 1234 5678, MAHB0009999",
+     "value": "बैंक ऑफ महाराष्ट्र, 6999 1234 5678, MAHB0009999",
      "hint": "Aadhaar-linked, for the government's share of the stipend."
     },
     {
-     "label": "Enrolment number",
+     "label": "नामांकन संख्या",
      "value": "WMHSGC000999",
      "hint": "Given after your registration is approved."
     }
@@ -3818,42 +3818,42 @@
     "The device is decided by the doctors at the camp"
    ],
    "documents": [
-    "UDID card or disability certificate",
+    "UDID कार्ड या विकलांगता प्रमाण पत्र",
     "ಆಧಾರ್ ಕಾರ್ಡ್",
     "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
     "পাসপোর্ট সাইজের ছবি",
     "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ"
    ],
-   "portalName": "ARJUN (ADIP & RVY) portal",
+   "portalName": "ARJUN (ADIP & RVY) पोर्टल",
    "demoFields": [
     {
-     "label": "UDID / enrolment number",
+     "label": "UDID / नामांकन संख्या",
      "value": "GJ9999999999999999",
      "hint": "From your UDID card. If you have none, apply on the Swavlamban UDID portal first."
     },
     {
      "label": "പേര്",
-     "value": "Hemant Rathod",
-     "hint": "As on the UDID card."
+     "value": "हेमंत राठौड़",
+     "hint": "UDID कार्ड के अनुसार।"
     },
     {
-     "label": "Type and percentage of disability",
-     "value": "Locomotor, 70%",
-     "hint": "As written on the certificate."
+     "label": "विकलांगता का प्रकार और प्रतिशत",
+     "value": "लोकोमोटर, 70%",
+     "hint": "जैसा प्रमाण पत्र पर लिखा है।"
     },
     {
      "label": "Monthly family income",
-     "value": "Rs.12,000",
+     "value": "रु. 12,000",
      "hint": "Up to Rs.22,500 means the device is free."
     },
     {
-     "label": "Device needed",
-     "value": "Motorised tricycle",
+     "label": "आवश्यक उपकरण",
+     "value": "मोटर चालित तिपहिया साइकिल",
      "hint": "Your choice; the camp doctors make the final decision."
     },
     {
      "label": "State and district",
-     "value": "Gujarat, Bhavnagar",
+     "value": "गुजरात, भावनगर",
      "hint": "You will be called to a camp in or near your district."
     }
    ],
@@ -3864,7 +3864,7 @@
     "Doctors check you and decide the right device; measurements are taken for limbs and callipers.",
     "Collect the device at the distribution camp. Free maintenance is given for one year."
    ],
-   "helpline": "ALIMCO toll-free 1800-180-5129",
+   "helpline": "ALIMCO टोल-फ्री 1800-180-5129",
    "lastVerified": "ಡಿಸೆಂಬರ್ 2026"
   },
   {
@@ -4045,29 +4045,29 @@
    "brief": "Free walking sticks, walkers, crutches, wheelchairs, hearing aids, spectacles and dentures for poor senior citizens who have trouble walking, hearing, seeing or chewing. Devices are given at camps after a check-up. You can register on the ARJUN portal, at a CSC, or at the camp itself.",
    "benefit": "Free assisted-living devices for senior citizens",
    "eligibility": [
-    "Senior citizen aged 60 or above",
+    "60 वर्ष या उससे अधिक आयु के वरिष्ठ नागरिक",
     "From a BPL family, or with income up to Rs.15,000 a month",
     "Has an age-related problem such as weak eyesight, hearing loss, loss of teeth or difficulty walking",
     "The device is decided at the assessment camp"
    ],
    "documents": [
     "ಆಧಾರ್ ಕಾರ್ಡ್",
-    "Age proof (Aadhaar or other)",
+    "आयु प्रमाण (आधार या अन्य)",
     "BPL card, ration card or income certificate",
     "পাসপোর্ট সাইজের ছবি",
     "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ"
    ],
-   "portalName": "ARJUN (ADIP & RVY) portal",
+   "portalName": "ARJUN (ADIP & RVY) पोर्टल",
    "demoFields": [
     {
      "label": "പേര്",
-     "value": "Shantaben Parmar",
+     "value": "शांताबेन परमार",
      "hint": "ಆಧಾರ್‌ನಲ್ಲಿರುವಂತೆ."
     },
     {
      "label": "ಜನ್ಮ ದಿನಾಂಕ",
      "value": "05-06-1952",
-     "hint": "Must be 60 or above."
+     "hint": "60 या उससे अधिक होनी चाहिए।"
     },
     {
      "label": "ಆಧಾರ್ ಸಂಖ್ಯೆ",
@@ -4075,18 +4075,18 @@
      "hint": "మీ స్వంత ఆధార్."
     },
     {
-     "label": "BPL / income",
-     "value": "BPL card no. GJ-BPL-99-1234",
+     "label": "BPL / आय",
+     "value": "BPL कार्ड नं. GJ-BPL-99-1234",
      "hint": "Or income up to Rs.15,000 a month."
     },
     {
-     "label": "Problem",
-     "value": "Difficulty walking, weak hearing",
-     "hint": "Tick every problem you have."
+     "label": "समस्या",
+     "value": "चलने में कठिनाई, सुनने में कमजोरी",
+     "hint": "अपनी हर समस्या पर टिक करें।"
     },
     {
-     "label": "Devices needed",
-     "value": "Walker, hearing aid",
+     "label": "आवश्यक उपकरण",
+     "value": "वॉकर, सुनने की मशीन",
      "hint": "The camp doctors decide the final list."
     }
    ],
@@ -4096,7 +4096,7 @@
     "A doctor checks your eyes, ears, teeth and walking and decides the devices.",
     "Collect the devices free at the distribution camp."
    ],
-   "helpline": "Elder Line 14567; ALIMCO 1800-180-5129",
+   "helpline": "एल्डर लाइन 14567; ALIMCO 1800-180-5129",
    "lastVerified": "ಡಿಸೆಂಬರ್ 2026"
   },
   {
@@ -4361,7 +4361,7 @@
   },
   {
    "id": "artisan-pehchan-card",
-   "title": "Artisan Pehchan Card — Handicraft Artisan ID",
+   "title": "शिल्पकार पहचान कार्ड — हस्तशिल्प कारीगर आईडी",
    "department": "Office of the Development Commissioner (Handicrafts), Ministry of Textiles",
    "brief": "An identity card for handicraft artisans — potters, weavers of carpets, embroiderers, wood and stone carvers, metal workers, jewellery and toy makers and others. The card is needed for handicraft schemes: tool kits, training, credit, insurance, stalls at exhibitions and awards. Registration is free and done online with Aadhaar, after which the Handicrafts Service Centre verifies you.",
    "benefit": "Free artisan ID that opens handicraft schemes and fairs",
@@ -4376,37 +4376,37 @@
     "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
     "Photo of your craft work, if asked"
    ],
-   "portalName": "Indian Handicrafts — artisan registration",
+   "portalName": "भारतीय हस्तशिल्प — कारीगर रजिस्ट्रेशन",
    "demoFields": [
     {
      "label": "ಆಧಾರ್ ಸಂಖ್ಯೆ",
      "value": "9999 2718 2818",
-     "hint": "Verified by OTP."
+     "hint": "OTP द्वारा सत्यापित।"
     },
     {
      "label": "പേര്",
-     "value": "Abdul Rashid Khatri",
+     "value": "अब्दुल रशीद खत्री",
      "hint": "ಆಧಾರ್‌ನಲ್ಲಿರುವಂತೆ."
     },
     {
-     "label": "Craft",
-     "value": "Bandhani (tie and dye)",
+     "label": "शिल्प",
+     "value": "बाँधणी (टाई एंड डाई)",
      "hint": "Choose your craft from the list."
     },
     {
-     "label": "Years in the craft",
+     "label": "शिल्प में वर्ष",
      "value": "18",
      "hint": "How long you have been doing it."
     },
     {
      "label": "ವಿಳಾಸ",
-     "value": "Khatri Chowk, Bhuj, Dist. Kutch",
-     "hint": "Where you work."
+     "value": "खत्री चौक, भुज, जिला कच्छ",
+     "hint": "जहाँ आप काम करते हैं।"
     },
     {
      "label": "Bank account",
-     "value": "Bank of Baroda, 5999 7777 1212",
-     "hint": "For scheme benefits."
+     "value": "बैंक ऑफ बड़ौदा, 5999 7777 1212",
+     "hint": "योजना के लाभों के लिए।"
     }
    ],
    "demoSteps": [
@@ -5025,8 +5025,8 @@
   },
   {
    "id": "nps-vatsalya",
-   "title": "NPS Vatsalya — Pension Account for Children",
-   "department": "PFRDA and NPS Trust, Ministry of Finance",
+   "title": "NPS वात्सल्य — बच्चों के लिए पेंशन खाता",
+   "department": "PFRDA और NPS ट्रस्ट, वित्त मंत्रालय",
    "brief": "Parents can open a pension savings account for a child under 18 and put money in every year; it grows in the National Pension System. The account can be opened with as little as Rs.250, and Rs.250 a year keeps it running. When the child turns 18, the account becomes the child's own NPS account. It can be opened online or at a bank or post office.",
    "benefit": "Long-term pension savings for a child, from Rs.250 a year",
    "eligibility": [
@@ -5038,10 +5038,10 @@
    "documents": [
     "Child's birth certificate or other date-of-birth proof",
     "Parent's or guardian's Aadhaar and PAN card",
-    "Parent's or guardian's address proof",
+    "माता-पिता या अभिभावक का पता प्रमाण",
     "Bank account details for the payment"
    ],
-   "portalName": "NPS Trust — Open NPS Vatsalya",
+   "portalName": "NPS ट्रस्ट — NPS वात्सल्य खोलें",
    "demoFields": [
     {
      "label": "অভিভাবকের PAN",
@@ -5049,34 +5049,34 @@
      "hint": "The parent or guardian who will run the account."
     },
     {
-     "label": "Guardian's mobile and e-mail",
+     "label": "अभिभावक का मोबाइल और ईमेल",
      "value": "97250 11223, priya.desai@example.com",
-     "hint": "OTP verification."
+     "hint": "OTP सत्यापन।"
     },
     {
-     "label": "Child's name",
-     "value": "Aarav Hitesh Desai",
-     "hint": "As on the birth certificate."
+     "label": "बच्चे का नाम",
+     "value": "आरव हितेश देसाई",
+     "hint": "जन्म प्रमाण पत्र के अनुसार।"
     },
     {
      "label": "Child's date of birth",
      "value": "12-03-2021",
-     "hint": "Must be under 18."
+     "hint": "18 से कम होना चाहिए।"
     },
     {
-     "label": "Relationship",
+     "label": "रिश्ता",
      "value": "Mother",
-     "hint": "Father, mother or legal guardian."
+     "hint": "पिता, माता या कानूनी अभिभावक।"
     },
     {
-     "label": "Pension fund and investment choice",
-     "value": "Auto choice - moderate",
+     "label": "पेंशन फंड और निवेश की पसंद",
+     "value": "ऑटो पसंद - मध्यम",
      "hint": "If unsure, the default choice is fine."
     },
     {
-     "label": "First contribution",
-     "value": "Rs.1,000",
-     "hint": "At least Rs.250."
+     "label": "पहला योगदान",
+     "value": "रु. 1,000",
+     "hint": "कम से कम रु. 250।"
     }
    ],
    "demoSteps": [
@@ -5086,7 +5086,7 @@
     "Pay the first contribution; a PRAN (account number) is generated for the child.",
     "Add money every year, at least Rs.250, online or at the branch."
    ],
-   "helpline": "NPS helpline 1800-110-708",
+   "helpline": "NPS हेल्पलाइन 1800-110-708",
    "lastVerified": "ಡಿಸೆಂಬರ್ 2026"
   },
   {
@@ -6270,7 +6270,7 @@
   {
    "id": "ap-stree-shakti",
    "title": "Stree Shakti - Free Bus Travel for Women, Andhra Pradesh",
-   "department": "Transport Department and APSRTC, Andhra Pradesh",
+   "department": "परिवहन विभाग और APSRTC, आंध्र प्रदेश",
    "brief": "Girls, women and transgender persons who live in Andhra Pradesh travel free in most APSRTC buses inside the state - Palle Velugu, Ultra Palle Velugu, City Ordinary, Metro Express and Express buses. There is no form: show a valid photo ID with your Andhra Pradesh address to the conductor and you get a zero-fare ticket. Luxury and inter-state buses are not covered.",
    "benefit": "Free travel in APSRTC ordinary and express buses within the state",
    "eligibility": [
@@ -6287,40 +6287,40 @@
    "submitAt": "No application - show your ID to the bus conductor to get a zero-fare ticket",
    "demoFields": [
     {
-     "label": "Passenger",
-     "value": "Lakshmi Devi",
+     "label": "यात्री",
+     "value": "लक्ष्मी देवी",
      "hint": "Any girl, woman or transgender person from Andhra Pradesh."
     },
     {
      "label": "Torisida ID",
-     "value": "Aadhaar card with Guntur address",
+     "value": "गुंटूर के पते वाला आधार कार्ड",
      "hint": "The ID must show your Andhra Pradesh address."
     },
     {
-     "label": "From",
-     "value": "Guntur",
-     "hint": "Your boarding stop."
+     "label": "कहाँ से",
+     "value": "गुंटूर",
+     "hint": "आपका बोर्डिंग स्टॉप।"
     },
     {
-     "label": "To",
-     "value": "Vijayawada",
-     "hint": "Destination inside the state."
+     "label": "कहाँ तक",
+     "value": "विजयवाड़ा",
+     "hint": "राज्य के भीतर गंतव्य।"
     },
     {
      "label": "बस का प्रकार",
-     "value": "Express",
+     "value": "एक्सप्रेस",
      "hint": "Palle Velugu, Ultra Palle Velugu, City Ordinary, Metro Express or Express."
     },
     {
-     "label": "Ticket",
-     "value": "Zero-fare ticket",
+     "label": "टिकट",
+     "value": "जीरो-फेयर टिकट",
      "hint": "The conductor issues it after seeing your ID."
     }
    ],
    "demoSteps": [
     "Carry your Aadhaar or another government photo ID with your Andhra Pradesh address.",
     "Board a Palle Velugu, Ultra Palle Velugu, City Ordinary, Metro Express or Express bus.",
-    "Show the ID to the conductor.",
+    "कंडक्टर को आईडी दिखाएं।",
     "Take the zero-fare ticket and keep it till the end of the journey."
    ],
    "helpline": "Enquiry counter at your APSRTC bus station or depot",
@@ -7159,43 +7159,43 @@
    ],
    "documents": [
     "ಆಧಾರ್ ಕಾರ್ಡ್",
-    "SHG membership details",
-    "Aadhaar-linked savings bank account",
+    "SHG सदस्यता की जानकारी",
+    "आधार से जुड़ा सेविंग बैंक खाता",
     "ರೇಷನ್ ಕಾರ್ಡ್",
-    "Business plan (simple form)"
+    "बिजनेस प्लान (सरल फॉर्म)"
    ],
-   "portalName": "Assam State Rural Livelihoods Mission",
+   "portalName": "असम स्टेट रूरल लाइवलीहुड मिशन",
    "submitAt": "Through your SHG and Village Organisation; forms are available at the Gram Panchayat office (villages) or the Municipal Board office (towns)",
    "demoFields": [
     {
      "label": "പേര്",
-     "value": "Rina Boro",
+     "value": "रीना बोरो",
      "hint": "ಆಧಾರ್‌ನಲ್ಲಿರುವಂತೆ."
     },
     {
-     "label": "SHG name and code",
-     "value": "Jonaki SHG, code AS-999-12345",
-     "hint": "From your SHG book."
+     "label": "SHG का नाम और कोड",
+     "value": "जोनाकी SHG, कोड AS-999-12345",
+     "hint": "आपकी SHG बुक से।"
     },
     {
-     "label": "Village and Gram Panchayat",
-     "value": "Village Dhuliagaon, GP Kumarikata, Dist. Baksa",
-     "hint": "Your address."
+     "label": "गाँव और ग्राम पंचायत",
+     "value": "गाँव धुलियागाँव, जीपी कुमारिकाता, जिला बक्सा",
+     "hint": "आपका पता।"
     },
     {
      "label": "Number of children",
      "value": "2",
-     "hint": "Not more than three."
+     "hint": "तीन से अधिक नहीं।"
     },
     {
-     "label": "Business planned",
-     "value": "Weaving gamosa for sale",
+     "label": "योजनाबद्ध बिजनेस",
+     "value": "बिक्री के लिए गामोसा बुनना",
      "hint": "How you will use the money."
     },
     {
      "label": "Bank account",
-     "value": "Assam Gramin Vikash Bank, a/c 7999 1234",
-     "hint": "Aadhaar-linked."
+     "value": "असम ग्रामीण विकास बैंक, खाता 7999 1234",
+     "hint": "आधार से जुड़ा हुआ।"
     }
    ],
    "demoSteps": [
@@ -7204,7 +7204,7 @@
     "After verification, the Rs.10,000 is given at a government event or credited to your account.",
     "Use it for the business; after a review of how it was used, apply for the next stage."
    ],
-   "helpline": "Block Mission Management Unit of ASRLM",
+   "helpline": "ASRLM का ब्लॉक मिशन मैनेजमेंट यूनिट",
    "lastVerified": "ಡಿಸೆಂಬರ್ 2026"
   },
   {
@@ -7907,52 +7907,52 @@
   {
    "id": "br-mm-udyami",
    "title": "Mukhyamantri Udyami Yojana - Rs.10 Lakh for a New Business, Bihar",
-   "department": "Department of Industries, Bihar",
+   "department": "उद्योग विभाग, बिहार",
    "brief": "Up to Rs.10 lakh to start a new business in Bihar: half as a grant you do not repay and half as a loan repaid in easy instalments. Separate categories cover SC and ST, extremely backward classes, women, youth and minorities. Applications open once a year on the Udyami portal (in 2026, from late February to March) and selection is by an online lottery, followed by training.",
    "benefit": "Up to Rs.10 lakh - half grant, half easy loan",
    "eligibility": [
     "Permanent resident of Bihar, aged 18 to 50",
-    "Class 12, ITI, polytechnic or equivalent pass",
+    "कक्षा 12, आईटीआई, पॉलिटेक्निक या समकक्ष पास",
     "Applying for a new unit, in the category you belong to (SC/ST, EBC, women, youth, minority)",
     "The firm must be a proprietorship, partnership or private company registered as required"
    ],
    "documents": [
     "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು PAN ಕಾರ್ಡ್",
-    "Residence and caste certificates",
-    "Class 12 or equivalent certificate",
+    "निवास और जाति प्रमाण पत्र",
+    "कक्षा 12 या समकक्ष प्रमाण पत्र",
     "Bank account (current account for the business) and cancelled cheque",
-    "Passport-size photo and signature"
+    "पासपोर्ट साइज फोटो और हस्ताक्षर"
    ],
-   "portalName": "Udyami Bihar portal",
+   "portalName": "उद्यमी बिहार पोर्टल",
    "demoFields": [
     {
      "label": "ವರ್ಗ",
-     "value": "Mukhyamantri Mahila Udyami Yojana",
+     "value": "मुख्यमंत्री महिला उद्यमी योजना",
      "hint": "Pick the scheme for your category."
     },
     {
      "label": "പേര്",
-     "value": "Rinku Kumari",
+     "value": "रिंकू कुमारी",
      "hint": "ಆಧಾರ್‌ನಲ್ಲಿರುವಂತೆ."
     },
     {
      "label": "ಜನ್ಮ ದಿನಾಂಕ",
      "value": "07-07-1994",
-     "hint": "Age 18 to 50."
+     "hint": "उम्र 18 से 50 वर्ष।"
     },
     {
      "label": "Arhata",
-     "value": "Class 12 pass",
+     "value": "कक्षा 12 पास",
      "hint": "Upload the certificate."
     },
     {
-     "label": "Proposed project",
-     "value": "Readymade garments unit",
+     "label": "प्रस्तावित प्रोजेक्ट",
+     "value": "रेडीमेड गारमेंट्स यूनिट",
      "hint": "Choose from the list of approved projects."
     },
     {
      "label": "ಜಿಲ್ಲೆ",
-     "value": "Muzaffarpur",
+     "value": "मुजफ्फरपुर",
      "hint": "Where the unit will be set up."
     },
     {
@@ -7968,7 +7968,7 @@
     "Selected applicants attend the training, then receive the money in three instalments as the unit is set up.",
     "Repay the loan part in instalments; the grant part is not repaid."
    ],
-   "helpline": "Udyami helpline 1800-345-6214",
+   "helpline": "उद्यमी हेल्पलाइन 1800-345-6214",
    "lastVerified": "ಡಿಸೆಂಬರ್ 2026"
   },
   {
@@ -8989,7 +8989,7 @@
   {
    "id": "cg-bhumiheen-mazdoor",
    "title": "Deendayal Upadhyay Bhumiheen Krishi Mazdoor Kalyan Yojana - Rs.10,000 a Year, Chhattisgarh",
-   "department": "Revenue & Disaster Management Department, Chhattisgarh",
+   "department": "राजस्व एवं आपदा प्रबंधन विभाग, छत्तीसगढ़",
    "brief": "Rs.10,000 a year for landless farm-labour families in the villages of Chhattisgarh, paid straight into the bank account. It replaced the earlier Rajiv Gandhi Bhumiheen scheme, which paid Rs.7,000; families already registered under the old scheme are carried over and need not apply again. Baiga and Gunia families are given priority. In March 2026 nearly 5 lakh families received the payment.",
    "benefit": "Rs.10,000 a year by direct bank transfer",
    "eligibility": [
@@ -9002,10 +9002,10 @@
     "ಆಧಾರ್ ಕಾರ್ಡ್",
     "ರೇಷನ್ ಕಾರ್ಡ್",
     "Proof that the family owns no agricultural land (from the Patwari or Gram Panchayat)",
-    "Residence proof of Chhattisgarh",
+    "Chhattisgarh ka niwas praman patra",
     "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
    ],
-   "portalName": "Chhattisgarh Revenue Department - scheme portal",
+   "portalName": "Chhattisgarh Rajasva Vibhag - yojana portal",
    "submitAt": "Gram Panchayat secretary or Patwari of your village (Nagar Panchayat office in small towns)",
    "demoFields": [
     {
@@ -9014,9 +9014,9 @@
      "hint": "ಆಧಾರ್‌ನಲ್ಲಿರುವಂತೆ."
     },
     {
-     "label": "Village, Gram Panchayat, block",
-     "value": "Village Tilaiya, GP Bendri, Block Pandariya",
-     "hint": "Your address."
+     "label": "Gaon, Gram Panchayat, block",
+     "value": "Gaon Tilaiya, GP Bendri, Block Pandariya",
+     "hint": "आपका पता।"
     },
     {
      "label": "स्वामित्व वाली भूमि",
@@ -9024,19 +9024,19 @@
      "hint": "The family must own no farm land."
     },
     {
-     "label": "Main work",
-     "value": "Farm labour",
-     "hint": "How the family earns."
+     "label": "Mukhya kaam",
+     "value": "Kheti majdoori",
+     "hint": "Parivar kaise aamdani kamata hai."
     },
     {
      "label": "ರೇಷನ್ ಕಾರ್ಡ್ ಸಂಖ್ಯೆ",
      "value": "CG-99-123456",
-     "hint": "Family ration card."
+     "hint": "Parivar ka ration card."
     },
     {
      "label": "Bank account",
      "value": "Kabirdham District Co-op Bank, a/c 9911223344",
-     "hint": "The money is paid here."
+     "hint": "Pese yahan diye jaate hain."
     }
    ],
    "demoSteps": [
@@ -9045,7 +9045,7 @@
     "The Patwari confirms that the family owns no land; the list is approved at the tehsil.",
     "Rs.10,000 is credited to your bank account when the state releases the yearly payment."
    ],
-   "helpline": "Tehsil office of your area",
+   "helpline": "Aapke kshetra ka Tehsil karyalay",
    "lastVerified": "ಡಿಸೆಂಬರ್ 2026"
   },
   {
@@ -9567,11 +9567,11 @@
    "benefit": "Free travel in DTC and cluster buses",
    "eligibility": [
     "Woman or transgender person living in Delhi",
-    "Age 12 or above",
+    "Umra 12 varsh ya usse adhik",
     "Aadhaar card with a Delhi address, and the Aadhaar-linked mobile number"
    ],
    "documents": [
-    "Aadhaar card with a Delhi address",
+    "Delhi pate ke sath Aadhaar card",
     "Mobile phone linked to Aadhaar (for OTP)",
     "Passport-size photo, if the centre asks"
    ],
@@ -9586,20 +9586,20 @@
     {
      "label": "ಆಧಾರ್ ಸಂಖ್ಯೆ",
      "value": "9999 8080 7070",
-     "hint": "Must show a Delhi address."
+     "hint": "Delhi ka pata dikhana zaroori hai."
     },
     {
      "label": "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
      "value": "98111 22334",
-     "hint": "Aadhaar-linked; an OTP comes here."
+     "hint": "Aadhaar se juda hua; yahan OTP aata hai."
     },
     {
      "label": "ಜನ್ಮ ದಿನಾಂಕ",
      "value": "21-12-1999",
-     "hint": "12 years or above."
+     "hint": "12 varsh ya usse adhik."
     },
     {
-     "label": "Card collection centre",
+     "label": "Card prapt karne ka kendr",
      "value": "DTC Rohini Sector 37 depot",
      "hint": "Pick the centre nearest to you."
     }
@@ -10638,18 +10638,18 @@
    "title": "Vrudh Sahay Yojana - Old Age Pension (Niradhar Vruddh Pension), Gujarat",
    "department": "Revenue Department and Social Justice & Empowerment Department, Gujarat",
    "brief": "A monthly pension for poor senior citizens of Gujarat, paid into their bank or post office account. It combines the state's own old-age pension with the central Pradhan Mantri Vridhavastha Pension. Reports in 2026 give Rs.1,000 a month from age 60 and Rs.1,250 from age 80. The form is handed in at the taluka Mamlatdar's office or Jan Seva Kendra; the Talati verifies it in the village.",
-   "benefit": "Rs.1,000 a month (Rs.1,250 from age 80)",
+   "benefit": "Rs. 1,000 mahina (80 varsh ki umra se Rs. 1,250)",
    "eligibility": [
     "Resident of Gujarat aged 60 or above",
     "Family income within the limit for social pensions (reported as Rs.1,20,000 a year in villages and Rs.1,50,000 in towns), or a BPL family",
-    "Not getting another government pension",
+    "Koi aur sarkari pension nahi mil rahi ho",
     "A life certificate has to be given every year for the pension to continue"
    ],
    "documents": [
     "Application form from the Mamlatdar office or Jan Seva Kendra",
     "ಆಧಾರ್ ಕಾರ್ಡ್",
     "Age proof - school leaving certificate, birth certificate, election card or a doctor's certificate",
-    "Income certificate, or BPL card",
+    "Aamdani praman patra, ya BPL card",
     "ರೇಷನ್ ಕಾರ್ಡ್ ಮತ್ತು ವಾಸದ ಪುರಾವೆ",
     "Bank or post office passbook in the applicant's name",
     "Passport-size photos"
@@ -10664,7 +10664,7 @@
     },
     {
      "label": "ಜನ್ಮ ದಿನಾಂಕ / ವಯಸ್ಸು",
-     "value": "01-06-1958, age 68",
+     "value": "01-06-1958, umra 68 varsh",
      "hint": "Must be 60 or above. Give the age proof you have."
     },
     {
@@ -10678,19 +10678,19 @@
      "hint": "As on the income certificate from the Mamlatdar or Talati."
     },
     {
-     "label": "BPL number (if any)",
+     "label": "BPL number (agar ho toh)",
      "value": "BPL 0-16 score, card no. 99/1234",
      "hint": "Write it if your family is on the BPL list."
     },
     {
-     "label": "Village / town and taluka",
+     "label": "Gaon / shahar aur taluka",
      "value": "Village Bhimasar, Taluka Anjar, Dist. Kutch",
-     "hint": "Your present address."
+     "hint": "Aapka vartaman pata."
     },
     {
-     "label": "Bank / post office account",
+     "label": "Bank / post office khata",
      "value": "Kutch District Co-op Bank, a/c 99001122",
-     "hint": "In your own name."
+     "hint": "Aapke apne naam par."
     }
    ],
    "demoSteps": [
@@ -10700,7 +10700,7 @@
     "The Mamlatdar sanctions the pension and the order is sent to you.",
     "The pension comes into your account every month. Give the life certificate every year."
    ],
-   "helpline": "Mamlatdar office of your taluka",
+   "helpline": "Aapke taluka ka Mamlatdar karyalay",
    "lastVerified": "ಡಿಸೆಂಬರ್ 2026"
   },
   {
@@ -10892,7 +10892,7 @@
     "There is no fee for the test"
    ],
    "documents": [
-    "Class 8 result",
+    "Kaksha 8 ka parinam",
     "ವಿದ್ಯಾರ್ಥಿಯ ಆಧಾರ್ ಕಾರ್ಡ್",
     "Bank account of the student or parent, linked to Aadhaar",
     "Certificate from the school (school name and DISE / UDISE code)",
@@ -10903,25 +10903,25 @@
     {
      "label": "ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರು",
      "value": "Khushi Rameshbhai Chauhan",
-     "hint": "As in the school record."
+     "hint": "स्कूल के रिकॉर्ड के अनुसार।"
     },
     {
      "label": "Aadhaar / UID",
      "value": "9999 1212 3434",
-     "hint": "The student's own Aadhaar."
+     "hint": "Vidyarthi ka apna Aadhaar."
     },
     {
-     "label": "School and UDISE code",
+     "label": "School aur UDISE code",
      "value": "Shri Primary School, Navagam - 24070999999",
      "hint": "Your Class 8 school; the teacher can give the code."
     },
     {
-     "label": "School type",
-     "value": "Government",
+     "label": "School ka prakar",
+     "value": "Sarkari",
      "hint": "Government, grant-in-aid, or private under RTE."
     },
     {
-     "label": "Medium of test",
+     "label": "परीक्षा का माध्यम",
      "value": "Gujarati",
      "hint": "The language of the test paper."
     },
@@ -11564,7 +11564,7 @@
     "Trip of up to 3 days and 2 nights"
    ],
    "documents": [
-    "Aadhaar card of every traveller",
+    "Pratyek yatri ka Aadhaar card",
     "Age proof",
     "Bank passbook or cancelled cheque of the group leader",
     "Trip plan and bus booking details"
@@ -11572,34 +11572,34 @@
    "portalName": "Gujarat Pavitra Yatradham Vikas Board portal",
    "demoFields": [
     {
-     "label": "Group leader's name",
+     "label": "Samuh neta ka naam",
      "value": "Dhirubhai Govindbhai Patel",
      "hint": "The person who registers and receives the money."
     },
     {
      "label": "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
      "value": "99090 12345",
-     "hint": "For OTP and updates."
+     "hint": "OTP aur update ke liye."
     },
     {
-     "label": "Number of pilgrims",
+     "label": "Tirthyatariyon ki sankhya",
      "value": "40",
      "hint": "Add each traveller's name, age and Aadhaar."
     },
     {
-     "label": "Places to visit",
+     "label": "Ghumne ke sthal",
      "value": "Ambaji, Shamlaji, Pavagadh",
-     "hint": "Pilgrimage places within Gujarat."
+     "hint": "Gujarat ke bhitar tirthsthal."
     },
     {
-     "label": "Travel dates",
-     "value": "10-01-2027 to 12-01-2027",
-     "hint": "Up to 3 days and 2 nights."
+     "label": "Yatra ki tithiyan",
+     "value": "10-01-2027 se 12-01-2027 tak",
+     "hint": "3 din aur 2 raaton tak."
     },
     {
      "label": "GSRTC depot",
      "value": "Mehsana depot",
-     "hint": "Where the bus is booked."
+     "hint": "Jahan bus book ki jaati hai."
     }
    ],
    "demoSteps": [
@@ -11782,9 +11782,9 @@
    "title": "Sant Surdas Yojana - Disability Pension, Gujarat",
    "department": "Social Justice & Empowerment Department (Directorate of Social Defence), Gujarat",
    "brief": "A monthly pension of Rs.1,000 for persons with disabilities in Gujarat, paid straight into their bank account. In late 2025 the state lowered the disability needed from 80% to 60%, so many more people now qualify. Applications are made on the e-Samaj Kalyan portal, free of charge.",
-   "benefit": "Rs.1,000 a month",
+   "benefit": "Rs. 1,000 mahina",
    "eligibility": [
-    "Permanent resident of Gujarat",
+    "Gujarat ke sthayi niwasi",
     "Disability of 60% or more, as shown on the disability certificate or UDID card",
     "Covers the disability types listed under the Rights of Persons with Disabilities Act",
     "Check the portal for the current age and income conditions, which were relaxed recently"
@@ -11792,7 +11792,7 @@
    "documents": [
     "Disability certificate or UDID card (60% or more)",
     "ಆಧಾರ್ ಕಾರ್ಡ್",
-    "Proof of residence in Gujarat",
+    "Gujarat mein niwas ka praman patra",
     "Bank passbook in the applicant's name",
     "পাসপোর্ট সাইজের ছবি",
     "Income certificate or BPL card, if the portal asks for it"
@@ -11805,14 +11805,14 @@
      "hint": "As on Aadhaar and the disability certificate."
     },
     {
-     "label": "UDID / certificate number",
+     "label": "UDID / praman patra sankhya",
      "value": "GJ0999919990000999",
      "hint": "From the UDID card or the civil hospital certificate."
     },
     {
-     "label": "Type and percentage of disability",
+     "label": "विकलांगता का प्रकार और प्रतिशत",
      "value": "Visual, 75%",
-     "hint": "Must be 60% or more."
+     "hint": "60% ya usse adhik honi chahiye."
     },
     {
      "label": "ಜನ್ಮ ದಿನಾಂಕ",
@@ -11822,12 +11822,12 @@
     {
      "label": "ವಿಳಾಸ",
      "value": "Ward 4, Dabhoi, Dist. Vadodara",
-     "hint": "Your Gujarat address."
+     "hint": "Aapka Gujarat ka pata."
     },
     {
      "label": "बैंक खाता और IFSC",
      "value": "Bank of Baroda, 2999 0101 4545, BARB0DABHOI",
-     "hint": "The pension is paid here."
+     "hint": "Yahan pension di jaati hai."
     }
    ],
    "demoSteps": [
@@ -11837,7 +11837,7 @@
     "The district Social Defence office checks it and sanctions the pension.",
     "Rs.1,000 comes into your account every month; track the status on the portal."
    ],
-   "helpline": "District Social Defence Officer",
+   "helpline": "Zila Samaj Suraksha Adhikari",
    "lastVerified": "ಡಿಸೆಂಬರ್ 2026"
   },
   {
@@ -16416,8 +16416,8 @@
    "brief": "Young people of Madhya Pradesh learn a job inside a real company for one year and get a monthly stipend from the state government while they learn. The stipend depends on your education - about Rs.8,000 a month for Class 12 pass, rising to about Rs.10,000 for graduates. Both candidates and companies register on the scheme portal; revised rules came out in June 2026.",
    "benefit": "Stipend of about Rs.8,000 to Rs.10,000 a month during training",
    "eligibility": [
-    "Resident of Madhya Pradesh",
-    "Age 18 to 29 years",
+    "Madhya Pradesh ka niwasi",
+    "Umra 18 se 29 varsh",
     "Class 12 pass, ITI pass, or higher (diploma or degree)",
     "Not already in a job; check the portal for the current rules"
    ],
@@ -16425,15 +16425,15 @@
     "ಆಧಾರ್ ಕಾರ್ಡ್",
     "Samagra ID",
     "MP ನಿವಾಸ (ಡೊಮಿಸೈಲ್) ಪ್ರಮಾಣಪತ್ರ",
-    "Mark sheets and certificates",
-    "Aadhaar-linked bank account"
+    "Mark sheets aur praman patra",
+    "आधार से जुड़ा बैंक खाता"
    ],
    "portalName": "Seekho Kamao Yojana portal",
    "demoFields": [
     {
      "label": "Samagra ID",
      "value": "999123456",
-     "hint": "Your family's Samagra ID."
+     "hint": "Aapke parivar ki Samagra ID."
     },
     {
      "label": "പേര്",
@@ -16443,27 +16443,27 @@
     {
      "label": "ಜನ್ಮ ದಿನಾಂಕ",
      "value": "18-04-2003",
-     "hint": "Age 18 to 29."
+     "hint": "Umra 18 se 29."
     },
     {
      "label": "Arhata",
      "value": "B.Com, 2024",
-     "hint": "Class 12, ITI, diploma or degree."
+     "hint": "Kaksha 12, ITI, diploma ya degree."
     },
     {
-     "label": "Preferred course / job role",
+     "label": "Pasandida course / job role",
      "value": "Accounts assistant",
      "hint": "Choose from the roles companies have posted."
     },
     {
-     "label": "Preferred district",
+     "label": "Pasandida zila",
      "value": "Sagar, Bhopal",
      "hint": "Where you can go for training."
     },
     {
      "label": "Bank account",
      "value": "Bank of India, Sagar, Aadhaar-seeded",
-     "hint": "The stipend comes here."
+     "hint": "Stipand yahan aata hai."
     }
    ],
    "demoSteps": [
@@ -16473,7 +16473,7 @@
     "Train at the company for the set period, marking attendance as required.",
     "The stipend comes into your bank account every month; at the end you get a certificate."
    ],
-   "helpline": "District Employment Office",
+   "helpline": "Zila Rojgar Karyalay",
    "lastVerified": "ಡಿಸೆಂಬರ್ 2026"
   },
   {
@@ -17220,10 +17220,10 @@
    "title": "Mukhyamantri Annapurna Yojana - 3 Free Gas Cylinders a Year, Maharashtra",
    "department": "Food, Civil Supplies & Consumer Protection Department, Maharashtra",
    "brief": "Three free 14.2 kg LPG refills a year for women of families covered by PM Ujjwala and for beneficiaries of the Majhi Ladki Bahin scheme. Only one woman per family (as per the ration card) gets it, and the gas connection must be in her own name. If the connection is in a man's name, she must first get it transferred to her name at the gas agency.",
-   "benefit": "3 free LPG refills a year",
+   "benefit": "Saal mein 3 muft LPG refills",
    "eligibility": [
     "A woman who is a PM Ujjwala beneficiary, or a beneficiary of Mukhyamantri Majhi Ladki Bahin Yojana",
-    "Resident of Maharashtra",
+    "Maharashtra ka niwasi",
     "The LPG connection must be in her own name",
     "Only one beneficiary per family, as per the ration card; only for 14.2 kg domestic cylinders"
    ],
@@ -17233,12 +17233,12 @@
     "ರೇಷನ್ ಕಾರ್ಡ್",
     "Ladki Bahin or Ujjwala beneficiary details"
    ],
-   "portalName": "Mahafood (Food & Civil Supplies) portal",
+   "portalName": "महाफूड (खाद्य एवं नागरिक आपूर्ति) पोर्टल",
    "submitAt": "Your LPG gas agency (distributor); for a name transfer, take Aadhaar and ration card to the same agency",
    "demoFields": [
     {
-     "label": "Consumer name",
-     "value": "Sushila Dnyaneshwar Pawar",
+     "label": "उपभोक्ता का नाम",
+     "value": "सुशीला ज्ञानेश्वर पवार",
      "hint": "The connection must be in her name."
     },
     {
@@ -17249,7 +17249,7 @@
     {
      "label": "ಆಧಾರ್ ಸಂಖ್ಯೆ",
      "value": "9999 2222 3333",
-     "hint": "Linked to her bank account."
+     "hint": "उनके बैंक खाते से जुड़ा हुआ।"
     },
     {
      "label": "ರೇಷನ್ ಕಾರ್ಡ್ ಸಂಖ್ಯೆ",
@@ -17258,12 +17258,12 @@
     },
     {
      "label": "योजना",
-     "value": "Majhi Ladki Bahin beneficiary",
-     "hint": "Or PM Ujjwala."
+     "value": "माझी लाड़की बहिन लाभार्थी",
+     "hint": "या पीएम उज्ज्वला।"
     },
     {
      "label": "Bank account",
-     "value": "Bank of Maharashtra, Aadhaar-seeded",
+     "value": "बैंक ऑफ महाराष्ट्र, आधार-सीडेड",
      "hint": "Any refill money is credited here."
     }
    ],
@@ -17273,7 +17273,7 @@
     "Book refills as usual; the scheme covers three refills in a year.",
     "If the agency asks you to pay, the amount is credited back to your bank account under the scheme."
    ],
-   "helpline": "Your LPG distributor; LPG emergency 1906",
+   "helpline": "आपका एलपीजी वितरक; एलपीजी आपातकालीन नंबर 1906",
    "lastVerified": "ಡಿಸೆಂಬರ್ 2026"
   },
   {
@@ -17382,12 +17382,12 @@
     "No-objection from co-owners, if the land is jointly owned",
     "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"
    ],
-   "portalName": "Mahavitaran solar pump portal",
+   "portalName": "महावितरण सोलर पंप पोर्टल",
    "demoFields": [
     {
      "label": "Farmer's name",
-     "value": "Sandip Rambhau Jadhav",
-     "hint": "As on the 7/12."
+     "value": "संदीप रामबाऊ जाधव",
+     "hint": "7/12 के अनुसार।"
     },
     {
      "label": "ಆಧಾರ್ ಸಂಖ್ಯೆ",
@@ -17395,24 +17395,24 @@
      "hint": "మీ స్వంత ఆధార్."
     },
     {
-     "label": "Survey / gat number",
+     "label": "सर्वे / गट नंबर",
      "value": "Gat no. 145, Village Shirur, Dist. Beed",
-     "hint": "From the 7/12 extract."
+     "hint": "7/12 उतारे से।"
     },
     {
-     "label": "Water source",
-     "value": "Borewell, 300 feet",
+     "label": "पानी का स्रोत",
+     "value": "बोरवेल, 300 फीट",
      "hint": "The source must be shown on the 7/12."
     },
     {
-     "label": "Pump capacity",
+     "label": "पंप की क्षमता",
      "value": "5 HP",
-     "hint": "3, 5 or 7.5 HP, depending on your land."
+     "hint": "अपनी जमीन के अनुसार 3, 5 या 7.5 एचपी।"
     },
     {
      "label": "ವರ್ಗ",
      "value": "ಸಾಮಾನ್ಯ",
-     "hint": "SC and ST farmers pay 5% instead of 10%."
+     "hint": "एससी और एसटी किसानों को 10% की जगह 5% देना होगा।"
     }
    ],
    "demoSteps": [
@@ -17422,7 +17422,7 @@
     "Pay your 10% (or 5%) online and choose a vendor from the list.",
     "The vendor installs the pump; repairs and insurance are free for 5 years."
    ],
-   "helpline": "Mahavitaran toll-free 1800-212-3435 or 1912",
+   "helpline": "महावितरण टोल-फ्री 1800-212-3435 या 1912",
    "lastVerified": "ಡಿಸೆಂಬರ್ 2026"
   },
   {
@@ -25010,52 +25010,52 @@
    "benefit": "Interest-free, guarantee-free loan up to Rs.5 lakh, plus 10% grant",
    "eligibility": [
     "Resident of Uttar Pradesh, aged 21 to 40",
-    "Minimum Class 8 pass",
+    "न्यूनतम कक्षा 8 पास",
     "Trained under Vishwakarma Shram Samman, ODOP, UP Skill Development Mission or similar, or holding a skill certificate, diploma or degree (else training after sanction)",
     "Must not be a bank defaulter or taking another government loan-subsidy scheme for the same business"
    ],
    "documents": [
     "ಆಧಾರ್ ಕಾರ್ಡ್",
     "পাসপোর্ট সাইজের ছবি",
-    "Uttar Pradesh domicile certificate",
-    "Educational and skill / training certificates",
-    "Project report and bank details",
+    "उत्तर प्रदेश का निवास प्रमाण पत्र",
+    "शैक्षणिक और कौशल / प्रशिक्षण प्रमाण पत्र",
+    "प्रोजेक्ट रिपोर्ट और बैंक विवरण",
     "ಅನ್ವಯಿಸಿದರೆ ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ"
    ],
-   "portalName": "UP MSME portal - CM-YUVA",
+   "portalName": "यूपी एमएसएमई पोर्टल - सीएम-युवा",
    "demoFields": [
     {
      "label": "ಅರ್ಜಿದಾರರ ಹೆಸರು",
-     "value": "Anil Kumar Maurya",
+     "value": "अनिल कुमार मौर्या",
      "hint": "ಆಧಾರ್‌ನಲ್ಲಿರುವಂತೆ."
     },
     {
      "label": "ಜನ್ಮ ದಿನಾಂಕ",
      "value": "11-11-1998",
-     "hint": "Age 21 to 40."
+     "hint": "उम्र 21 से 40 वर्ष।"
     },
     {
      "label": "ಶಿಕ್ಷಣ",
-     "value": "Class 12 pass; ITI Fitter",
-     "hint": "At least Class 8."
+     "value": "कक्षा 12 पास; आईटीआई फिटर",
+     "hint": "कम से कम कक्षा 8।"
     },
     {
-     "label": "Training / skill certificate",
-     "value": "UPSDM - Refrigeration & AC repair, 2024",
+     "label": "प्रशिक्षण / कौशल प्रमाण पत्र",
+     "value": "यूपीएसडीएम - रेफ्रिजरेटर और एसी रिपेयर, 2024",
      "hint": "If none, you will be trained on the CM YUVA app after sanction."
     },
     {
-     "label": "Proposed business",
-     "value": "AC and refrigerator repair shop",
-     "hint": "Industry or service activity."
+     "label": "प्रस्तावित व्यवसाय",
+     "value": "एसी और रेफ्रिजरेटर रिपेयर की दुकान",
+     "hint": "उद्योग या सेवा गतिविधि।"
     },
     {
      "label": "Project cost",
-     "value": "Rs.4,50,000",
-     "hint": "Up to Rs.5 lakh."
+     "value": "रु. 4,50,000",
+     "hint": "5 लाख रुपये तक।"
     },
     {
-     "label": "District and preferred bank",
+     "label": "जिला और पसंदीदा बैंक",
      "value": "Varanasi - Union Bank of India, Lanka branch",
      "hint": "The bank that will give the loan."
     }
@@ -25983,53 +25983,53 @@
   {
    "id": "uk-swarojgar",
    "title": "Mukhyamantri Swarojgar Yojana 2.0 - Self-Employment Loan, Uttarakhand",
-   "department": "Department of Industries, Uttarakhand",
+   "department": "उद्योग विभाग, उत्तराखंड",
    "brief": "A bank loan with a government subsidy for people of Uttarakhand who want to start a small manufacturing, service or trading business. Projects up to about Rs.25 lakh for manufacturing and Rs.10 lakh for service or trade are covered, and part of the cost is given as margin-money subsidy, more in hill and remote areas. Version 2.0 merged the old MSY and Nano scheme; ex-servicemen and Agniveers get an extra 5%.",
    "benefit": "Bank loan with margin-money subsidy for a new business",
    "eligibility": [
     "Resident of Uttarakhand, aged 18 or above",
     "Starting a new manufacturing, service or trading unit",
-    "Must not be a bank defaulter",
+    "बैंक डिफॉल्टर नहीं होना चाहिए",
     "Subsidy rate depends on the area (plains, hills, remote) and your category"
    ],
    "documents": [
     "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು PAN ಕಾರ್ಡ್",
-    "Uttarakhand domicile (permanent residence) certificate",
-    "Project report",
+    "उत्तराखंड निवास (स्थाई निवास) प्रमाण पत्र",
+    "प्रोजेक्ट रिपोर्ट",
     "Caste or ex-serviceman certificate, if applicable",
-    "Bank passbook and photos"
+    "बैंक पासबुक और फोटो"
    ],
-   "portalName": "Mukhyamantri Swarojgar Yojana portal",
+   "portalName": "मुख्यमंत्री स्वरोजगार योजना पोर्टल",
    "demoFields": [
     {
      "label": "ಅರ್ಜಿದಾರರ ಹೆಸರು",
-     "value": "Deepak Singh Negi",
+     "value": "दीपक सिंह नेगी",
      "hint": "ಆಧಾರ್‌ನಲ್ಲಿರುವಂತೆ."
     },
     {
      "label": "Activity",
-     "value": "Homestay and local food outlet",
-     "hint": "Manufacturing, service or trading."
+     "value": "होमस्टे और स्थानीय भोजन की दुकान",
+     "hint": "विनिर्माण, सेवा या व्यापार।"
     },
     {
-     "label": "Location",
-     "value": "Village Chopta, Dist. Rudraprayag",
+     "label": "स्थान",
+     "value": "गांव चोपता, जिला रुद्रप्रयाग",
      "hint": "Hill and remote areas get a higher subsidy."
     },
     {
      "label": "Project cost",
-     "value": "Rs.8,00,000",
+     "value": "रु. 8,00,000",
      "hint": "Within the limit for your activity."
     },
     {
      "label": "ವರ್ಗ",
-     "value": "Ex-serviceman",
+     "value": "भूतपूर्व सैनिक",
      "hint": "Ex-servicemen and Agniveers get an extra 5%."
     },
     {
-     "label": "Preferred bank",
-     "value": "State Bank of India, Ukhimath",
-     "hint": "The branch that will lend."
+     "label": "पसंदीदा बैंक",
+     "value": "स्टेट बैंक ऑफ इंडिया, ऊखीमठ",
+     "hint": "वह शाखा जो लोन देगी।"
     }
    ],
    "demoSteps": [
