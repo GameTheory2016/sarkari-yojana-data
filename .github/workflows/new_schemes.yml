@@ -1,0 +1,77 @@
+name: New schemes list (every 3 months)
+
+# 09:00 UTC on the 10th of January, April, July and October (14:30 in India).
+# Not the 1st, when the monthly update runs, and after Gemini's free quota
+# resets for the day. "Run workflow" on the Actions tab starts it by hand;
+# tick "dry run" to see the list in the run summary without opening an issue.
+on:
+  schedule:
+    - cron: "0 9 10 1,4,7,10 *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show the list in the run summary; open no issue"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: monthly-update
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      PYTHONDONTWRITEBYTECODE: "1"
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dry run - show the list
+        if: github.event_name == 'workflow_dispatch' && inputs.dry_run
+        run: |
+          python3 backend/new_schemes.py find --dry-run | tee "$RUNNER_TEMP/out.txt"
+          sed -n '/<!-- proposal:/,$p' "$RUNNER_TEMP/out.txt" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Find new schemes and draft them
+        if: github.event_name == 'schedule' || !inputs.dry_run
+        run: python3 backend/new_schemes.py find
+
+      # The proposal file must be in the repository before the issue exists,
+      # because the approve workflow reads it from there.
+      - name: Save the proposal
+        if: github.event_name == 'schedule' || !inputs.dry_run
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pipeline/backend/proposals pipeline/backend/state
+          git commit -m "New schemes proposal $(date +%Y-%m)" || echo "nothing to commit"
+          for i in 1 2 3; do
+            git push && break
+            git pull --rebase -q || { git rebase --abort; exit 1; }
+          done
+
+      - name: Open the issue (GitHub e-mails the owner)
+        if: github.event_name == 'schedule' || !inputs.dry_run
+        working-directory: .
+        run: |
+          gh label create new-schemes --color 0E8A16 --description "Quarterly list of new schemes" --force
+          month=$(date +%Y-%m)
+          # The mention makes sure GitHub e-mails the owner.
+          { cat "pipeline/backend/proposals/$month.md"; printf '\n@%s\n' "$GITHUB_REPOSITORY_OWNER"; } > "$RUNNER_TEMP/issue.md"
+          gh issue create --title "Navi sarkari yojanao - $(date +'%B %Y')" \
+            --label new-schemes --body-file "$RUNNER_TEMP/issue.md"

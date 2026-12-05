@@ -134,3 +134,25 @@ no money.
   run `python3 backend/sync_repo.py --from`, so the app bundles current data.
   After editing scripts or English records here, run `--to`, then commit and
   push the clone.
+
+## New schemes every 3 months
+
+`.github/workflows/new_schemes.yml` runs `backend/new_schemes.py find` at
+14:30 India time on the 10th of January, April, July and October. Gemini, with
+Google Search when the free key allows it, looks for schemes the app does not
+have, and for ones that were renamed, changed or ended. Each new scheme is
+drafted as a full record and must pass the same checks as
+`Data/merge_schemes.py`, with an official government link, before it is
+offered. The list is saved in `backend/proposals/YYYY-MM.json` and opened as a
+GitHub issue labelled `new-schemes`; GitHub e-mails the owner.
+
+The owner replies to the e-mail, or comments on the issue, with `apply 1 3` or
+`apply all` (Gujarati digits work too). `.github/workflows/approve_schemes.yml`
+then adds those records to `Data/work/_part_added_auto.json`, publishes, and
+answers on the issue. Only comments by the repository owner count. Changed or
+ended schemes are listed for information only; nothing is removed
+automatically. New schemes show in English until the daily translation run
+catches up.
+
+Both workflows have a "Run workflow" button with a dry-run option that shows
+the result without opening an issue or publishing.

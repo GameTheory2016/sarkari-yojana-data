@@ -1,0 +1,106 @@
+name: Add approved schemes
+
+# The owner replies "apply 1 3" (or "apply all") to the quarterly issue, by
+# e-mail or as a comment. Only the repository owner's comments count: the
+# repository is public and anyone can comment. "Run workflow" on the Actions
+# tab does the same by hand; leave "dry run" ticked to test without publishing.
+on:
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+    inputs:
+      proposal:
+        description: "Proposal file, e.g. backend/proposals/2027-01.json"
+        required: true
+      numbers:
+        description: "Numbers to add, e.g. 1 3 5, or all"
+        required: true
+      dry_run:
+        description: "Do everything except publish and push"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: monthly-update
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.issue.pull_request == null &&
+       contains(github.event.issue.labels.*.name, 'new-schemes') &&
+       github.event.comment.author_association == 'OWNER')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      # Passed as environment variables, never written into the script, so
+      # nothing in a comment can run as a command.
+      COMMENT: ${{ github.event.comment.body }}
+      ISSUE_BODY: ${{ github.event.issue.body }}
+      ISSUE: ${{ github.event.issue.number }}
+      IN_PROPOSAL: ${{ inputs.proposal }}
+      IN_NUMBERS: ${{ inputs.numbers }}
+      DRY: ${{ inputs.dry_run }}
+      GH_TOKEN: ${{ github.token }}
+      PYTHONDONTWRITEBYTECODE: "1"
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Add the approved schemes and publish
+        run: |
+          set -e
+          RESULT="$RUNNER_TEMP/result.md"; FLAG="$RUNNER_TEMP/changed"
+          PROP="$IN_PROPOSAL"
+          [ -n "$PROP" ] || PROP=$(python3 backend/new_schemes.py proposal-from-issue)
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            rm -f "$FLAG"
+            if [ -n "$IN_NUMBERS" ]; then
+              python3 backend/new_schemes.py apply --proposal "$PROP" --numbers "$IN_NUMBERS" --result "$RESULT" --flag "$FLAG"
+            else
+              python3 backend/new_schemes.py apply --proposal "$PROP" --comment-env COMMENT --result "$RESULT" --flag "$FLAG"
+            fi
+            [ -f "$FLAG" ] || exit 0
+            python3 backend/itr/scripts/itr.py apply --src Resources/data/schemes_en.json \
+              --keys title,department,brief,benefit,portalName,submitAt,helpline,lastVerified,eligibility,documents,demoSteps,label,value,hint \
+              --langs gu,hi,mr,bn,ta,te,kn,ml,pa,or,as,ur --tm backend/tm --work backend/work \
+              --out 'Resources/data/schemes_{lang}.json' --overlay
+            python3 backend/publish.py --min-coverage 0
+            for f in ../data/*.json ../manifest.json Resources/data/*.json; do
+              python3 -c "import json,sys; json.load(open(sys.argv[1]))" "$f"
+            done
+            if [ "$DRY" = "true" ]; then
+              echo "Dry run: not pushing."; git -C .. status --short; exit 0
+            fi
+            git -C .. add -A
+            git -C .. commit -q -m "Add approved schemes ($(cat "$FLAG"))"
+            if git -C .. push -q; then exit 0; fi
+            # Someone pushed first: start again from the live copy. apply is
+            # safe to repeat, so nothing is added twice.
+            git -C .. fetch -q && git -C .. reset -q --hard origin/main
+          done
+          echo "Push failed three times" > "$RESULT"
+          exit 1
+
+      - name: Reply on the issue
+        if: always() && github.event_name == 'issue_comment'
+        run: |
+          RESULT="$RUNNER_TEMP/result.md"
+          if [ "${{ job.status }}" != "success" ] || [ ! -f "$RESULT" ]; then
+            printf '❌ Kaik khotu thayu, kai umeryu nathi. Fari `apply ...` lakho, athva Claude ne aa link batavo: %s\n' \
+              "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" > "$RESULT"
+          fi
+          gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body-file "$RESULT"
