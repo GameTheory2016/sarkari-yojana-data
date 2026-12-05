@@ -1,0 +1,521 @@
+{
+ "schemes": [
+  {
+   "id": "gj-vrudh-sahay",
+   "title": "Vrudh Sahay Yojana - Old Age Pension (Niradhar Vruddh Pension), Gujarat",
+   "department": "Revenue Department and Social Justice & Empowerment Department, Gujarat",
+   "level": "State",
+   "state": "Gujarat",
+   "category": "Pension",
+   "mode": "offline",
+   "brief": "A monthly pension for poor senior citizens of Gujarat, paid into their bank or post office account. It combines the state's own old-age pension with the central Pradhan Mantri Vridhavastha Pension. Reports in 2026 give Rs.1,000 a month from age 60 and Rs.1,250 from age 80. The form is handed in at the taluka Mamlatdar's office or Jan Seva Kendra; the Talati verifies it in the village.",
+   "benefit": "Rs.1,000 a month (Rs.1,250 from age 80)",
+   "emoji": "👴",
+   "colorHex": "#E91E8C",
+   "eligibility": [
+    "Resident of Gujarat aged 60 or above",
+    "Family income within the limit for social pensions (reported as Rs.1,20,000 a year in villages and Rs.1,50,000 in towns), or a BPL family",
+    "Not getting another government pension",
+    "A life certificate has to be given every year for the pension to continue"
+   ],
+   "documents": [
+    "Application form from the Mamlatdar office or Jan Seva Kendra",
+    "Aadhaar card",
+    "Age proof - school leaving certificate, birth certificate, election card or a doctor's certificate",
+    "Income certificate, or BPL card",
+    "Ration card and residence proof",
+    "Bank or post office passbook in the applicant's name",
+    "Passport-size photos"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://www.digitalgujarat.gov.in/",
+   "portalName": "Digital Gujarat",
+   "formUrl": "",
+   "submitAt": "Mamlatdar office of your taluka, or the Jan Seva Kendra there; in cities, the Collector's or Mamlatdar's Jan Seva Kendra",
+   "demoFields": [
+    {
+     "label": "Applicant's name",
+     "value": "Ramjibhai Kalabhai Solanki",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Date of birth / age",
+     "value": "01-06-1958, age 68",
+     "hint": "Must be 60 or above. Give the age proof you have."
+    },
+    {
+     "label": "Aadhaar number",
+     "value": "9999 4433 2211",
+     "hint": "Seeded to the account where the pension will come."
+    },
+    {
+     "label": "Annual family income",
+     "value": "Rs.84,000",
+     "hint": "As on the income certificate from the Mamlatdar or Talati."
+    },
+    {
+     "label": "BPL number (if any)",
+     "value": "BPL 0-16 score, card no. 99/1234",
+     "hint": "Write it if your family is on the BPL list."
+    },
+    {
+     "label": "Village / town and taluka",
+     "value": "Village Bhimasar, Taluka Anjar, Dist. Kutch",
+     "hint": "Your present address."
+    },
+    {
+     "label": "Bank / post office account",
+     "value": "Kutch District Co-op Bank, a/c 99001122",
+     "hint": "In your own name."
+    }
+   ],
+   "demoSteps": [
+    "Get the Vrudh Sahay form from the Mamlatdar office or Jan Seva Kendra.",
+    "Fill it in and attach Aadhaar, age proof, income certificate, ration card, bank passbook and photos.",
+    "Hand it in and keep the receipt; the Talati checks your details in the village.",
+    "The Mamlatdar sanctions the pension and the order is sent to you.",
+    "The pension comes into your account every month. Give the life certificate every year."
+   ],
+   "helpline": "Mamlatdar office of your taluka",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "gj-sant-surdas",
+   "title": "Sant Surdas Yojana - Disability Pension, Gujarat",
+   "department": "Social Justice & Empowerment Department (Directorate of Social Defence), Gujarat",
+   "level": "State",
+   "state": "Gujarat",
+   "category": "Pension",
+   "mode": "online",
+   "brief": "A monthly pension of Rs.1,000 for persons with disabilities in Gujarat, paid straight into their bank account. In late 2025 the state lowered the disability needed from 80% to 60%, so many more people now qualify. Applications are made on the e-Samaj Kalyan portal, free of charge.",
+   "benefit": "Rs.1,000 a month",
+   "emoji": "♿",
+   "colorHex": "#6A1B9A",
+   "eligibility": [
+    "Permanent resident of Gujarat",
+    "Disability of 60% or more, as shown on the disability certificate or UDID card",
+    "Covers the disability types listed under the Rights of Persons with Disabilities Act",
+    "Check the portal for the current age and income conditions, which were relaxed recently"
+   ],
+   "documents": [
+    "Disability certificate or UDID card (60% or more)",
+    "Aadhaar card",
+    "Proof of residence in Gujarat",
+    "Bank passbook in the applicant's name",
+    "Passport-size photo",
+    "Income certificate or BPL card, if the portal asks for it"
+   ],
+   "applyUrl": "https://esamajkalyan.gujarat.gov.in/",
+   "portalUrl": "https://esamajkalyan.gujarat.gov.in/",
+   "applyKind": "service-login",
+   "portalName": "e-Samaj Kalyan portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Applicant's name",
+     "value": "Mehulkumar Bharatbhai Patel",
+     "hint": "As on Aadhaar and the disability certificate."
+    },
+    {
+     "label": "UDID / certificate number",
+     "value": "GJ0999919990000999",
+     "hint": "From the UDID card or the civil hospital certificate."
+    },
+    {
+     "label": "Type and percentage of disability",
+     "value": "Visual, 75%",
+     "hint": "Must be 60% or more."
+    },
+    {
+     "label": "Date of birth",
+     "value": "22-07-1990",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Address",
+     "value": "Ward 4, Dabhoi, Dist. Vadodara",
+     "hint": "Your Gujarat address."
+    },
+    {
+     "label": "Bank account and IFSC",
+     "value": "Bank of Baroda, 2999 0101 4545, BARB0DABHOI",
+     "hint": "The pension is paid here."
+    }
+   ],
+   "demoSteps": [
+    "Register on e-Samaj Kalyan with your mobile number and log in.",
+    "Choose Sant Surdas Yojana from the list of Social Defence schemes.",
+    "Fill in the form, upload the disability certificate, Aadhaar, residence proof and bank passbook, and submit. Note the application number.",
+    "The district Social Defence office checks it and sanctions the pension.",
+    "Rs.1,000 comes into your account every month; track the status on the portal."
+   ],
+   "helpline": "District Social Defence Officer",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "gj-gyan-sadhana",
+   "title": "Mukhyamantri Gyan Sadhana Merit Scholarship (Classes 9 to 12), Gujarat",
+   "department": "Education Department, Gujarat, with the State Examination Board",
+   "level": "State",
+   "state": "Gujarat",
+   "category": "Education",
+   "mode": "online",
+   "brief": "A scholarship for bright children who finished Class 8 in a government or grant-in-aid school (or under the RTE quota), chosen through a free merit test. Selected students get money every year from Class 9 to Class 12 by direct transfer. Most sources give up to Rs.20,000 a year for Classes 9-10 and Rs.25,000 for Classes 11-12; the amount can depend on the type of school. The test is usually held around April.",
+   "benefit": "Up to Rs.20,000 a year (Classes 9-10) and Rs.25,000 (Classes 11-12)",
+   "emoji": "📚",
+   "colorHex": "#1565C0",
+   "eligibility": [
+    "Studied Classes 1 to 8 in a government or grant-in-aid school in Gujarat, or in a private school under the RTE quota",
+    "Passed Class 8 and cleared the Gyan Sadhana merit test",
+    "Must keep passing every year; the scholarship stops if the student fails or leaves school",
+    "There is no fee for the test"
+   ],
+   "documents": [
+    "Class 8 result",
+    "Aadhaar card of the student",
+    "Bank account of the student or parent, linked to Aadhaar",
+    "Certificate from the school (school name and DISE / UDISE code)",
+    "Passport-size photo"
+   ],
+   "applyUrl": "https://www.sebexam.org/",
+   "portalUrl": "https://www.gssyguj.in/",
+   "applyKind": "form",
+   "portalName": "State Examination Board (sebexam.org) / Gyan Sadhana portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Student's name",
+     "value": "Khushi Rameshbhai Chauhan",
+     "hint": "As in the school record."
+    },
+    {
+     "label": "Aadhaar / UID",
+     "value": "9999 1212 3434",
+     "hint": "The student's own Aadhaar."
+    },
+    {
+     "label": "School and UDISE code",
+     "value": "Shri Primary School, Navagam - 24070999999",
+     "hint": "Your Class 8 school; the teacher can give the code."
+    },
+    {
+     "label": "School type",
+     "value": "Government",
+     "hint": "Government, grant-in-aid, or private under RTE."
+    },
+    {
+     "label": "Medium of test",
+     "value": "Gujarati",
+     "hint": "The language of the test paper."
+    },
+    {
+     "label": "Parent's mobile number",
+     "value": "98250 33445",
+     "hint": "Hall ticket and result messages come here."
+    }
+   ],
+   "demoSteps": [
+    "Watch for the Gyan Sadhana notice (usually early in the year) and apply on the State Examination Board site, or through your school.",
+    "Download the hall ticket and take the free merit test.",
+    "Check the merit list; selected students get admission in Class 9 and register on the Gyan Sadhana portal.",
+    "The scholarship comes every year by direct transfer while the student keeps passing, up to Class 12."
+   ],
+   "helpline": "Your school principal or the District Education Officer",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "gj-shravan-tirth",
+   "title": "Shravan Tirth Darshan Yojana - Pilgrimage Help for Senior Citizens, Gujarat",
+   "department": "Gujarat Pavitra Yatradham Vikas Board",
+   "level": "State",
+   "state": "Gujarat",
+   "category": "Other",
+   "mode": "online",
+   "brief": "Senior citizens of Gujarat who go on a group pilgrimage inside the state by a GSRTC bus have half the bus fare paid by the government. The trip can be up to 3 days and 2 nights, booked for a group. Apply online on the Yatradham portal before the trip.",
+   "benefit": "50% of the GSRTC bus fare for a pilgrimage within Gujarat",
+   "emoji": "🛕",
+   "colorHex": "#FF6B35",
+   "eligibility": [
+    "Resident of Gujarat aged 60 or above",
+    "Travel must be in a group, by a GSRTC (state transport) bus, to pilgrimage places within Gujarat",
+    "Trip of up to 3 days and 2 nights"
+   ],
+   "documents": [
+    "Aadhaar card of every traveller",
+    "Age proof",
+    "Bank passbook or cancelled cheque of the group leader",
+    "Trip plan and bus booking details"
+   ],
+   "applyUrl": "https://yatradham.gujarat.gov.in/ApplicantRegistration",
+   "portalUrl": "https://yatradham.gujarat.gov.in/",
+   "applyKind": "registration",
+   "portalName": "Gujarat Pavitra Yatradham Vikas Board portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Group leader's name",
+     "value": "Dhirubhai Govindbhai Patel",
+     "hint": "The person who registers and receives the money."
+    },
+    {
+     "label": "Mobile number",
+     "value": "99090 12345",
+     "hint": "For OTP and updates."
+    },
+    {
+     "label": "Number of pilgrims",
+     "value": "40",
+     "hint": "Add each traveller's name, age and Aadhaar."
+    },
+    {
+     "label": "Places to visit",
+     "value": "Ambaji, Shamlaji, Pavagadh",
+     "hint": "Pilgrimage places within Gujarat."
+    },
+    {
+     "label": "Travel dates",
+     "value": "10-01-2027 to 12-01-2027",
+     "hint": "Up to 3 days and 2 nights."
+    },
+    {
+     "label": "GSRTC depot",
+     "value": "Mehsana depot",
+     "hint": "Where the bus is booked."
+    }
+   ],
+   "demoSteps": [
+    "Plan the trip with your group and book a GSRTC bus at the depot.",
+    "Register on the Yatradham portal, add the pilgrims with their Aadhaar, and submit the application before the trip.",
+    "Go on the pilgrimage and keep the bus receipt.",
+    "After approval, the government's half of the fare is settled as stated in the approval; keep every bus receipt and follow the instructions in the approval message."
+   ],
+   "helpline": "Gujarat Pavitra Yatradham Vikas Board, Gandhinagar",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "mh-annapurna",
+   "title": "Mukhyamantri Annapurna Yojana - 3 Free Gas Cylinders a Year, Maharashtra",
+   "department": "Food, Civil Supplies & Consumer Protection Department, Maharashtra",
+   "level": "State",
+   "state": "Maharashtra",
+   "category": "Utilities",
+   "mode": "offline",
+   "brief": "Three free 14.2 kg LPG refills a year for women of families covered by PM Ujjwala and for beneficiaries of the Majhi Ladki Bahin scheme. Only one woman per family (as per the ration card) gets it, and the gas connection must be in her own name. If the connection is in a man's name, she must first get it transferred to her name at the gas agency.",
+   "benefit": "3 free LPG refills a year",
+   "emoji": "🔥",
+   "colorHex": "#28A745",
+   "eligibility": [
+    "A woman who is a PM Ujjwala beneficiary, or a beneficiary of Mukhyamantri Majhi Ladki Bahin Yojana",
+    "Resident of Maharashtra",
+    "The LPG connection must be in her own name",
+    "Only one beneficiary per family, as per the ration card; only for 14.2 kg domestic cylinders"
+   ],
+   "documents": [
+    "LPG connection papers (consumer number) in the woman's name",
+    "Aadhaar card, linked to her bank account",
+    "Ration card",
+    "Ladki Bahin or Ujjwala beneficiary details"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://rcms.mahafood.gov.in/",
+   "portalName": "Mahafood (Food & Civil Supplies) portal",
+   "formUrl": "",
+   "submitAt": "Your LPG gas agency (distributor); for a name transfer, take Aadhaar and ration card to the same agency",
+   "demoFields": [
+    {
+     "label": "Consumer name",
+     "value": "Sushila Dnyaneshwar Pawar",
+     "hint": "The connection must be in her name."
+    },
+    {
+     "label": "LPG consumer number",
+     "value": "HP-9999123456",
+     "hint": "On the gas book or bill."
+    },
+    {
+     "label": "Aadhaar number",
+     "value": "9999 2222 3333",
+     "hint": "Linked to her bank account."
+    },
+    {
+     "label": "Ration card number",
+     "value": "27-999-12345678",
+     "hint": "Only one woman per ration card."
+    },
+    {
+     "label": "Scheme",
+     "value": "Majhi Ladki Bahin beneficiary",
+     "hint": "Or PM Ujjwala."
+    },
+    {
+     "label": "Bank account",
+     "value": "Bank of Maharashtra, Aadhaar-seeded",
+     "hint": "Any refill money is credited here."
+    }
+   ],
+   "demoSteps": [
+    "Check that the gas connection is in the woman's name; if not, transfer it at the gas agency.",
+    "Make sure Aadhaar is linked to the gas connection and to the bank account (e-KYC at the agency).",
+    "Book refills as usual; the scheme covers three refills in a year.",
+    "If the agency asks you to pay, the amount is credited back to your bank account under the scheme."
+   ],
+   "helpline": "Your LPG distributor; LPG emergency 1906",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "mh-magel-tyala",
+   "title": "Magel Tyala Saur Krushi Pump Yojana - Solar Pump for Farmers, Maharashtra",
+   "department": "Maharashtra State Electricity Distribution Co. Ltd (MSEDCL / Mahavitaran)",
+   "level": "State",
+   "state": "Maharashtra",
+   "category": "Agriculture",
+   "mode": "online",
+   "brief": "An off-grid solar water pump of 3, 5 or 7.5 HP for a farmer who has a well, borewell or other water source. The farmer pays only 10% of the cost (5% for SC and ST farmers) and the rest is paid by the government. Repairs and insurance are free for 5 years. Apply online on the Mahavitaran solar pump portal.",
+   "benefit": "Solar pump for only 10% of the cost (5% for SC/ST)",
+   "emoji": "☀️",
+   "colorHex": "#2E7D32",
+   "eligibility": [
+    "Farmer in Maharashtra with agricultural land and an assured water source (well, borewell, farm pond or river)",
+    "Has not already got a pump under the Atal or Mukhyamantri Saur Krushi Pump schemes",
+    "Pump size depends on the land: larger farms can take a bigger pump",
+    "The farmer must pay his or her share after the site survey"
+   ],
+   "documents": [
+    "7/12 extract with the water source recorded",
+    "Aadhaar card",
+    "Caste certificate, for SC or ST farmers",
+    "No-objection from co-owners, if the land is jointly owned",
+    "Bank passbook"
+   ],
+   "applyUrl": "https://www.mahadiscom.in/solar_MTSKPY/",
+   "portalUrl": "https://www.mahadiscom.in/solar_MTSKPY/scheme_info.php",
+   "applyKind": "form",
+   "portalName": "Mahavitaran solar pump portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Farmer's name",
+     "value": "Sandip Rambhau Jadhav",
+     "hint": "As on the 7/12."
+    },
+    {
+     "label": "Aadhaar number",
+     "value": "9999 5656 7878",
+     "hint": "Your own Aadhaar."
+    },
+    {
+     "label": "Survey / gat number",
+     "value": "Gat no. 145, Village Shirur, Dist. Beed",
+     "hint": "From the 7/12 extract."
+    },
+    {
+     "label": "Water source",
+     "value": "Borewell, 300 feet",
+     "hint": "The source must be shown on the 7/12."
+    },
+    {
+     "label": "Pump capacity",
+     "value": "5 HP",
+     "hint": "3, 5 or 7.5 HP, depending on your land."
+    },
+    {
+     "label": "Category",
+     "value": "General",
+     "hint": "SC and ST farmers pay 5% instead of 10%."
+    }
+   ],
+   "demoSteps": [
+    "Open the Magel Tyala solar pump portal and fill in the application with your 7/12 details.",
+    "Upload the documents and submit; note the beneficiary ID.",
+    "Mahavitaran surveys your field and sends a message asking you to pay your share.",
+    "Pay your 10% (or 5%) online and choose a vendor from the list.",
+    "The vendor installs the pump; repairs and insurance are free for 5 years."
+   ],
+   "helpline": "Mahavitaran toll-free 1800-212-3435 or 1912",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "up-cm-yuva",
+   "title": "CM-YUVA - Mukhyamantri Yuva Udyami Vikas Abhiyan (Interest-Free Business Loan), Uttar Pradesh",
+   "department": "Directorate of Industries and Enterprise Promotion, MSME Department, Uttar Pradesh",
+   "level": "State",
+   "state": "Uttar Pradesh",
+   "category": "Business",
+   "mode": "online",
+   "brief": "An interest-free loan of up to Rs.5 lakh, with no guarantee, for young people of Uttar Pradesh who want to start an industry or service business. The government also gives 10% of the project cost as a margin-money grant. You need to be 21 to 40 years old, Class 8 pass and trained in a skill; if you have no training, you must take it on the CM YUVA app after the loan is sanctioned.",
+   "benefit": "Interest-free, guarantee-free loan up to Rs.5 lakh, plus 10% grant",
+   "emoji": "💼",
+   "colorHex": "#E65100",
+   "eligibility": [
+    "Resident of Uttar Pradesh, aged 21 to 40",
+    "Minimum Class 8 pass",
+    "Trained under Vishwakarma Shram Samman, ODOP, UP Skill Development Mission or similar, or holding a skill certificate, diploma or degree (else training after sanction)",
+    "Must not be a bank defaulter or taking another government loan-subsidy scheme for the same business"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Passport-size photo",
+    "Uttar Pradesh domicile certificate",
+    "Educational and skill / training certificates",
+    "Project report and bank details",
+    "Caste certificate, if applicable"
+   ],
+   "applyUrl": "https://msme.up.gov.in/Home/Scheme/cm-yuva",
+   "portalUrl": "https://msme.up.gov.in/",
+   "applyKind": "registration",
+   "portalName": "UP MSME portal - CM-YUVA",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Applicant's name",
+     "value": "Anil Kumar Maurya",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Date of birth",
+     "value": "11-11-1998",
+     "hint": "Age 21 to 40."
+    },
+    {
+     "label": "Education",
+     "value": "Class 12 pass; ITI Fitter",
+     "hint": "At least Class 8."
+    },
+    {
+     "label": "Training / skill certificate",
+     "value": "UPSDM - Refrigeration & AC repair, 2024",
+     "hint": "If none, you will be trained on the CM YUVA app after sanction."
+    },
+    {
+     "label": "Proposed business",
+     "value": "AC and refrigerator repair shop",
+     "hint": "Industry or service activity."
+    },
+    {
+     "label": "Project cost",
+     "value": "Rs.4,50,000",
+     "hint": "Up to Rs.5 lakh."
+    },
+    {
+     "label": "District and preferred bank",
+     "value": "Varanasi - Union Bank of India, Lanka branch",
+     "hint": "The bank that will give the loan."
+    }
+   ],
+   "demoSteps": [
+    "Open the CM-YUVA page on the UP MSME portal and register with Aadhaar and mobile number.",
+    "Fill in the form, upload documents and the project report, and submit.",
+    "The District Industries Centre checks the application and sends it to the bank.",
+    "The bank sanctions the interest-free loan; the 10% margin-money grant is added as per the rules.",
+    "Start the business and repay the principal in instalments; the government pays the interest."
+   ],
+   "helpline": "District Industries and Enterprise Promotion Centre (DIC) of your district",
+   "lastVerified": "December 2026"
+  }
+ ]
+}

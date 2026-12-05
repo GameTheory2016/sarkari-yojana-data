@@ -191,6 +191,224 @@
    "lastVerified": "December 2026"
   },
   {
+   "id": "pmmsy-fisheries",
+   "title": "Pradhan Mantri Matsya Sampada Yojana (PMMSY — Fish Farming Subsidy)",
+   "department": "Department of Fisheries, Ministry of Fisheries, Animal Husbandry & Dairying",
+   "level": "Central",
+   "state": "",
+   "category": "Agriculture",
+   "mode": "offline",
+   "brief": "Help for fish farmers and fishers to build fish ponds, cages, biofloc and recirculating tanks, buy boats and nets, set up fish kiosks, ice boxes and vehicles. The government pays 40% of the unit cost, and 60% for women, Scheduled Caste and Scheduled Tribe beneficiaries. Projects are chosen every year by your state's fisheries department, so you apply through the district fisheries office.",
+   "benefit": "40% of the cost as subsidy; 60% for women, SC and ST",
+   "emoji": "🐟",
+   "colorHex": "#00838F",
+   "eligibility": [
+    "Fish farmers, fishers, fish vendors, self-help groups, fisher co-operatives and fish farmer producer organisations",
+    "You must have the land, pond or water body for the activity (own or leased)",
+    "Women, SC and ST beneficiaries get the higher 60% subsidy",
+    "Selection is as per the state's yearly plan and targets for each activity"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Land or pond ownership or lease papers",
+    "Caste certificate, for SC or ST",
+    "Project report or estimate for the unit",
+    "Bank passbook",
+    "Passport-size photos"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://nfdp.dof.gov.in/nfdp/index.html",
+   "portalName": "National Fisheries Digital Platform",
+   "formUrl": "",
+   "submitAt": "District Fisheries Office (Assistant Director / Fisheries Development Officer) of your district; some states also take the form online on their fisheries portal",
+   "demoFields": [
+    {
+     "label": "Name of applicant",
+     "value": "Kamala Bai Nishad",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Category",
+     "value": "Woman, SC",
+     "hint": "Decides whether you get 40% or 60%."
+    },
+    {
+     "label": "Activity applied for",
+     "value": "New fish pond, 0.5 hectare",
+     "hint": "Pick from the list the fisheries office gives for this year."
+    },
+    {
+     "label": "Location of the pond",
+     "value": "Khasra 312, Village Pipariya, Dist. Raipur",
+     "hint": "Attach the land or lease paper."
+    },
+    {
+     "label": "Unit cost",
+     "value": "Rs.4,00,000",
+     "hint": "As fixed in the scheme for that activity."
+    },
+    {
+     "label": "Subsidy sought",
+     "value": "Rs.2,40,000 (60%)",
+     "hint": "40% for others."
+    },
+    {
+     "label": "Bank account",
+     "value": "Bank of India, 8999 2233 4455",
+     "hint": "Subsidy is paid here."
+    }
+   ],
+   "demoSteps": [
+    "Register yourself on the National Fisheries Digital Platform (NFDP) or with your fisheries office, so you can get fisheries benefits.",
+    "Ask the district fisheries office which PMMSY activities are open this year and collect the form.",
+    "Submit the form with land papers and the estimate; the office checks the site.",
+    "If selected, start the work with your own money or a bank loan.",
+    "The subsidy is released in stages after the officer inspects the completed work."
+   ],
+   "helpline": "District Fisheries Office; Department of Fisheries, Government of India",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "soil-health-card",
+   "title": "Soil Health Card — Free Soil Test for Your Farm",
+   "department": "Ministry of Agriculture & Farmers Welfare, through State Agriculture Departments",
+   "level": "Central",
+   "state": "",
+   "category": "Agriculture",
+   "mode": "offline",
+   "brief": "A free test of your farm's soil. The card tells you which nutrients the soil has and which it lacks, and how much fertiliser and manure to use for each crop, so you spend less on fertiliser. Soil samples are taken by the agriculture department, and the card can be seen and downloaded on the Soil Health Card portal.",
+   "benefit": "Free soil test and a card with the right fertiliser dose",
+   "emoji": "🌱",
+   "colorHex": "#558B2F",
+   "eligibility": [
+    "Every farmer, owner or tenant",
+    "Samples are taken village by village in the department's yearly programme; you can also ask the agriculture officer to sample your field",
+    "The test is free"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Land record or khasra / survey number of the field",
+    "Mobile number, to receive the card details"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://soilhealth.dac.gov.in/",
+   "portalName": "Soil Health Card portal",
+   "formUrl": "",
+   "submitAt": "Village agriculture worker or block agriculture officer, the Krishi Vigyan Kendra (KVK), or the nearest soil testing lab",
+   "demoFields": [
+    {
+     "label": "Farmer's name",
+     "value": "Baldev Singh",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Mobile number",
+     "value": "94170 99887",
+     "hint": "The card details come by SMS."
+    },
+    {
+     "label": "Village and survey number",
+     "value": "Village Raipur Kalan, khasra 45/2",
+     "hint": "The field from which soil is taken."
+    },
+    {
+     "label": "Area of the field",
+     "value": "1.2 hectare",
+     "hint": "From your land record."
+    },
+    {
+     "label": "Crop to be sown",
+     "value": "Wheat (rabi)",
+     "hint": "The card gives the fertiliser dose for this crop."
+    },
+    {
+     "label": "Irrigation",
+     "value": "Tube well",
+     "hint": "Irrigated or rain-fed."
+    }
+   ],
+   "demoSteps": [
+    "Contact the village agriculture worker, block office or KVK and give your field details.",
+    "The soil sample is taken from your field (usually after harvest) and sent to the lab with a sample number.",
+    "The lab tests it for nitrogen, phosphorus, potassium and other nutrients.",
+    "Get the card from the agriculture office, or search it on the Soil Health Card portal with your mobile number or sample number.",
+    "Use the fertiliser dose written on the card for your next crop."
+   ],
+   "helpline": "Kisan Call Centre 1800-180-1551",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "rseti-training",
+   "title": "RSETI — Free Self-Employment Training at Bank Institutes",
+   "department": "Ministry of Rural Development, run by lead banks in every district",
+   "level": "Central",
+   "state": "",
+   "category": "Employment",
+   "mode": "offline",
+   "brief": "Free short courses at the Rural Self Employment Training Institute (RSETI) of your district, run by a big bank such as SBI, Bank of Baroda or Canara Bank. Courses from 6 to 45 days teach tailoring, dairy, poultry, mushroom farming, beauty parlour, mobile repair, two-wheeler repair, photography and more. Food and stay are free during training, and afterwards the institute helps you get a bank loan to start your own work.",
+   "benefit": "Free residential training and help to get a bank loan",
+   "emoji": "🧵",
+   "colorHex": "#E65100",
+   "eligibility": [
+    "Age 18 to 45 years",
+    "Rural youth, with priority to poor families",
+    "Able to read and write; some courses need a minimum class",
+    "Interested in starting your own work rather than a job"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Ration card or BPL card",
+    "Passport-size photos",
+    "Educational certificate, if the course asks for it"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://www.nirdpr.org.in/",
+   "portalName": "NIRDPR (RSETI programme)",
+   "formUrl": "",
+   "submitAt": "The RSETI of your district (ask at any bank branch, the Lead District Manager or the block office for its address)",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Geeta Kumari",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Age",
+     "value": "26",
+     "hint": "18 to 45."
+    },
+    {
+     "label": "Address",
+     "value": "Village Sohsarai, Dist. Nalanda",
+     "hint": "Your home address."
+    },
+    {
+     "label": "Course wanted",
+     "value": "Women's tailoring (30 days)",
+     "hint": "Pick from the course calendar at the institute."
+    },
+    {
+     "label": "Family card",
+     "value": "BPL ration card",
+     "hint": "Poor families get priority."
+    },
+    {
+     "label": "Bank account",
+     "value": "Punjab National Bank, Sohsarai",
+     "hint": "Needed later for the loan."
+    }
+   ],
+   "demoSteps": [
+    "Visit the RSETI of your district, or ask the Lead District Manager or a bank branch for its course calendar.",
+    "Fill in the simple form for the course you want and attend the short selection interview.",
+    "Stay at the institute and complete the free training.",
+    "Get the certificate; the institute helps you prepare a plan and apply for a bank loan.",
+    "RSETI staff follow up for two years to help your business settle."
+   ],
+   "helpline": "Lead District Manager (LDM) of your district",
+   "lastVerified": "December 2026"
+  },
+  {
    "id": "mgnrega",
    "title": "VB-G RAM G Rural Work Guarantee (Gramin Rozgar Guarantee Card)",
    "department": "Ministry of Rural Development — Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025",
@@ -607,6 +825,77 @@
     "Tell the family where the acknowledgement is kept. An accident claim has to be intimated to the bank within 30 days of the accident, with the FIR or post-mortem report for a death claim, or the doctor's disability certificate for a disability claim; settlement normally follows within 30 days of a complete claim."
    ],
    "helpline": "1800-180-1111 / 1800-110-001 (Jan Suraksha)",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "rashtriya-arogya-nidhi",
+   "title": "Rashtriya Arogya Nidhi — Money for Serious Illness Treatment",
+   "department": "Ministry of Health & Family Welfare",
+   "level": "Central",
+   "state": "",
+   "category": "Health",
+   "mode": "offline",
+   "brief": "One-time financial help for a poor patient with a life-threatening illness such as cancer, heart or kidney disease, being treated at a government super-specialty hospital. Help of up to Rs.15 lakh is given, and more for some rare diseases. The money is paid to the hospital, not to the patient, and the application goes through the hospital where you are being treated.",
+   "benefit": "Up to Rs.15 lakh for treatment at a government hospital",
+   "emoji": "🏥",
+   "colorHex": "#C62828",
+   "eligibility": [
+    "Patient from a family below the poverty line, as defined by the state",
+    "Suffering from a life-threatening disease",
+    "Treatment must be at a government super-specialty hospital or institute; private hospitals are not covered",
+    "Government and PSU employees are not eligible, and you must not be getting help for the same treatment from another scheme"
+   ],
+   "documents": [
+    "Application form, signed by the treating doctor and the Medical Superintendent",
+    "Income or BPL certificate",
+    "Ration card or Aadhaar as address proof",
+    "Cost estimate from the hospital",
+    "Patient's photographs"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://www.mohfw.gov.in/?q=en/Major-Programmes/poor-patients-financial-support",
+   "portalName": "Ministry of Health — financial support for poor patients",
+   "formUrl": "",
+   "submitAt": "The Medical Superintendent's office of the government hospital where the patient is being treated",
+   "demoFields": [
+    {
+     "label": "Patient's name",
+     "value": "Manoj Kumar Sahu",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Disease",
+     "value": "Chronic kidney disease - kidney transplant needed",
+     "hint": "As written by the treating doctor."
+    },
+    {
+     "label": "Hospital",
+     "value": "AIIMS Raipur, Department of Nephrology",
+     "hint": "Must be a government super-specialty hospital."
+    },
+    {
+     "label": "Estimated cost",
+     "value": "Rs.6,50,000",
+     "hint": "From the hospital's estimate."
+    },
+    {
+     "label": "Family income / BPL",
+     "value": "BPL card no. CG-99-12345",
+     "hint": "Attach the certificate."
+    },
+    {
+     "label": "Other help received",
+     "value": "None",
+     "hint": "Help from another scheme for the same treatment rules you out."
+    }
+   ],
+   "demoSteps": [
+    "Ask the treating doctor or the hospital's social welfare officer for the Rashtriya Arogya Nidhi form.",
+    "Fill it in, attach the BPL or income certificate and photos, and get it signed by the doctor and the Medical Superintendent.",
+    "The hospital sends the application to the committee for approval.",
+    "Once approved, the money goes to the hospital and the treatment is given without you paying that amount."
+   ],
+   "helpline": "Social welfare officer or Medical Superintendent of your hospital",
    "lastVerified": "December 2026"
   },
   {
@@ -1509,6 +1798,78 @@
    "lastVerified": "December 2026"
   },
   {
+   "id": "scss-senior-savings",
+   "title": "Senior Citizens Savings Scheme (SCSS)",
+   "department": "Department of Economic Affairs, Ministry of Finance — at post offices and banks",
+   "level": "Central",
+   "state": "",
+   "category": "Pension",
+   "mode": "offline",
+   "brief": "A safe government savings account for people aged 60 and above. You deposit a lump sum of Rs.1,000 to Rs.30 lakh for 5 years and get interest every three months; the rate is 8.2% a year for October to December 2026, and the rate you start with stays fixed for your 5 years. The account can be extended by 3 years. Open it at any post office or bank.",
+   "benefit": "8.2% a year interest, paid every three months",
+   "emoji": "💰",
+   "colorHex": "#5D4037",
+   "eligibility": [
+    "Age 60 or above",
+    "Retired civilian employees aged 55 to 60 can open it within one month of getting retirement money; retired defence personnel from age 50",
+    "Deposit from Rs.1,000 up to Rs.30 lakh in total, in multiples of Rs.1,000",
+    "Can be opened alone or jointly with your spouse"
+   ],
+   "documents": [
+    "Account opening form (Form A)",
+    "Aadhaar card and PAN card",
+    "Age proof",
+    "Passport-size photos",
+    "Savings account details for the interest"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://www.indiapost.gov.in/",
+   "portalName": "India Post",
+   "formUrl": "",
+   "submitAt": "Any post office, or a branch of a bank that offers SCSS (most public sector banks)",
+   "demoFields": [
+    {
+     "label": "Name of depositor",
+     "value": "Prabhakar Joshi",
+     "hint": "As on Aadhaar and PAN."
+    },
+    {
+     "label": "Date of birth",
+     "value": "10-10-1964",
+     "hint": "60 or above."
+    },
+    {
+     "label": "Single or joint",
+     "value": "Joint with wife, Sumati Joshi",
+     "hint": "Only with your spouse."
+    },
+    {
+     "label": "Amount deposited",
+     "value": "Rs.10,00,000",
+     "hint": "Rs.1,000 to Rs.30 lakh."
+    },
+    {
+     "label": "Interest to be credited to",
+     "value": "Post office savings account no. 0999123456",
+     "hint": "Interest comes every quarter."
+    },
+    {
+     "label": "Nominee",
+     "value": "Rahul Prabhakar Joshi (son)",
+     "hint": "Always add a nominee."
+    }
+   ],
+   "demoSteps": [
+    "Take Form A, Aadhaar, PAN and photos to the post office or bank.",
+    "Fill in the form and deposit the amount by cheque (cash only up to a small limit).",
+    "Get the passbook or account receipt.",
+    "Interest is credited to your savings account on the first working day of April, July, October and January.",
+    "After 5 years, close the account or extend it for 3 more years."
+   ],
+   "helpline": "India Post 1800-266-6868",
+   "lastVerified": "December 2026"
+  },
+  {
    "id": "day-nrlm-shg",
    "title": "DAY-NRLM Self-Help Group (Aajeevika SHG / Lakhpati Didi)",
    "department": "Ministry of Rural Development — Deendayal Antyodaya Yojana-National Rural Livelihoods Mission, through each State Rural Livelihoods Mission",
@@ -1782,6 +2143,176 @@
     "At 21 years from opening, or at her marriage after 18, fill the closure form and the full amount is paid into her bank account."
    ],
    "helpline": "1800-266-6868 (India Post customer care); your bank branch if the account is with a bank",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "smam-farm-machinery",
+   "title": "Farm Machinery Subsidy (SMAM — Sub-Mission on Agricultural Mechanization)",
+   "department": "Ministry of Agriculture & Farmers Welfare, through State Agriculture Departments",
+   "level": "Central",
+   "state": "",
+   "category": "Agriculture",
+   "mode": "online",
+   "brief": "A subsidy on tractors, power tillers, rotavators, seed drills, sprayers, threshers and other farm machines bought from approved dealers. Small and marginal farmers, women, SC and ST farmers get the highest rate, usually about half the price; others get a little less. The national DBT portal opened for 2026-27 applications in July 2026. Some states take applications on their own portal instead (for example iKhedut in Gujarat), so check which one your state uses.",
+   "benefit": "About 40% to 50% of the machine's price as subsidy",
+   "emoji": "🚜",
+   "colorHex": "#2E7D32",
+   "eligibility": [
+    "Any farmer with land in his or her own name",
+    "Higher subsidy for small and marginal farmers, women, SC and ST farmers",
+    "Not for a machine on which you already got a subsidy from another government scheme",
+    "A farmer who got a tractor subsidy in the last several years usually cannot get one again",
+    "The machine and the dealer must be on the approved list; when applications are more than the target, a lottery decides"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Land record (7/12, khatauni or RoR) in your name",
+    "Bank passbook with IFSC, linked to Aadhaar",
+    "Caste certificate, for SC or ST farmers",
+    "Passport-size photo",
+    "Dealer's quotation and, after purchase, the bill"
+   ],
+   "applyUrl": "https://agrimachinery.nic.in/index/FarmerRegistration",
+   "portalUrl": "https://agrimachinery.nic.in/",
+   "applyKind": "registration",
+   "portalName": "DBT in Agriculture Mechanization portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "State and district",
+     "value": "Madhya Pradesh, Vidisha",
+     "hint": "Choose where your land is."
+    },
+    {
+     "label": "Farmer's name",
+     "value": "Mahendra Singh Kushwaha",
+     "hint": "As on Aadhaar and the land record."
+    },
+    {
+     "label": "Aadhaar number",
+     "value": "9999 6620 1453",
+     "hint": "Must be linked to your bank account."
+    },
+    {
+     "label": "Farmer category",
+     "value": "Small farmer (1.6 hectare)",
+     "hint": "Marginal is below 1 hectare, small is 1 to 2 hectares; this decides your subsidy rate."
+    },
+    {
+     "label": "Social category",
+     "value": "OBC",
+     "hint": "General, OBC, SC or ST."
+    },
+    {
+     "label": "Machine applied for",
+     "value": "Rotavator, 6 feet",
+     "hint": "Pick the machine from the list for the current year."
+    },
+    {
+     "label": "Bank account and IFSC",
+     "value": "State Bank of India, 3999 1122 334, SBIN0009999",
+     "hint": "The subsidy is paid here."
+    },
+    {
+     "label": "Land details",
+     "value": "Khasra no. 214, Village Gyaraspur",
+     "hint": "From your land record."
+    }
+   ],
+   "demoSteps": [
+    "Register as a farmer on the DBT portal with Aadhaar, or use your state's own portal if it has one.",
+    "Apply for the machine you want during the open window and note the application number.",
+    "If you are selected (by lottery when there are many applicants), you get a permit or sanction letter on the portal.",
+    "Buy the machine from an approved dealer within the time given, paying the full price, and upload the bill and photos.",
+    "The agriculture officer checks the machine with you; the subsidy then comes into your bank account. Track it with Application Tracking on the portal."
+   ],
+   "helpline": "Your block or district agriculture officer; Kisan Call Centre 1800-180-1551",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "nlm-livestock",
+   "title": "National Livestock Mission — Poultry, Goat, Sheep and Pig Farm Subsidy",
+   "department": "Department of Animal Husbandry & Dairying, with SIDBI and State Animal Husbandry Departments",
+   "level": "Central",
+   "state": "",
+   "category": "Agriculture",
+   "mode": "online",
+   "brief": "A 50% capital subsidy for setting up a poultry, goat and sheep, pig or fodder unit. The subsidy can reach Rs.25 lakh for a poultry breeding farm, Rs.50 lakh for a goat or sheep farm and Rs.30 lakh for a pig farm, paid in two parts as the farm is built. Individuals, self-help groups, farmer producer organisations and similar groups can apply online.",
+   "benefit": "50% of the project cost as subsidy, up to Rs.25 to Rs.50 lakh",
+   "emoji": "🐐",
+   "colorHex": "#8D6E63",
+   "eligibility": [
+    "Individuals, self-help groups (SHGs), farmer producer organisations (FPOs), joint liability groups and Section 8 companies",
+    "You must have your own or leased land for the farm",
+    "You need a bank loan sanction, or proof that you can fund your share yourself",
+    "Training or experience in the activity, or willingness to be trained",
+    "Unit size as per the scheme, for example 500 goats plus 25 bucks, or 100 sows plus 10 boars"
+   ],
+   "documents": [
+    "Aadhaar card and PAN card",
+    "Detailed project report",
+    "Land papers or registered lease deed",
+    "Bank loan sanction letter or proof of own funds",
+    "Training or experience certificate",
+    "Bank passbook and photo"
+   ],
+   "applyUrl": "https://nlm.udyamimitra.in/",
+   "portalUrl": "https://nlm.udyamimitra.in/",
+   "applyKind": "registration",
+   "portalName": "NLM Udyamimitra portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Applicant type",
+     "value": "Individual",
+     "hint": "Individual, SHG, FPO, JLG or Section 8 company."
+    },
+    {
+     "label": "Name",
+     "value": "Lakshmi Bai Meena",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Activity",
+     "value": "Goat breeding farm - 500 does and 25 bucks",
+     "hint": "Poultry, sheep and goat, pig, or fodder and feed."
+    },
+    {
+     "label": "Farm location",
+     "value": "Survey no. 88, Village Bassi, Dist. Jaipur",
+     "hint": "Owned or leased land; upload the papers."
+    },
+    {
+     "label": "Project cost",
+     "value": "Rs.96,00,000",
+     "hint": "From the project report."
+    },
+    {
+     "label": "Subsidy claimed",
+     "value": "Rs.48,00,000 (50%)",
+     "hint": "Half the cost, up to the cap for your activity."
+    },
+    {
+     "label": "Bank",
+     "value": "Punjab National Bank, Bassi branch - loan sanctioned",
+     "hint": "Upload the sanction letter, or choose self-funding."
+    },
+    {
+     "label": "Experience / training",
+     "value": "5 years goat rearing; KVK training 2025",
+     "hint": "Upload the certificate."
+    }
+   ],
+   "demoSteps": [
+    "Register on the NLM portal, choose the activity and fill in the application with the project report and documents.",
+    "The State Animal Husbandry Department checks it and recommends it to the central committee.",
+    "After approval, take the bank loan (or show your own funds) and start building the farm.",
+    "The first half of the subsidy is released through SIDBI to your bank once the project starts.",
+    "The second half is released after the farm is completed and inspected."
+   ],
+   "helpline": "Your district Animal Husbandry officer",
    "lastVerified": "December 2026"
   },
   {
@@ -2281,6 +2812,183 @@
    "applyKind": "service-page"
   },
   {
+   "id": "pmegp",
+   "title": "PMEGP — Prime Minister's Employment Generation Programme",
+   "department": "Ministry of MSME, through KVIC, State KVIBs and District Industries Centres",
+   "level": "Central",
+   "state": "",
+   "category": "Business",
+   "mode": "online",
+   "brief": "Money to start your own small factory, workshop or service business. The bank gives a loan and the government pays 15% to 35% of the project cost as a subsidy that you do not have to repay. Projects up to Rs.50 lakh for manufacturing and Rs.20 lakh for service or business units qualify. Applications moved to a new PMEGP 2.0 portal in June 2026.",
+   "benefit": "Subsidy of 15% to 35% of the project cost on a bank loan",
+   "emoji": "🏭",
+   "colorHex": "#E65100",
+   "eligibility": [
+    "Any Indian aged 18 or above; there is no income limit",
+    "Class 8 pass for manufacturing projects above Rs.10 lakh and service projects above Rs.5 lakh",
+    "Only a new unit; an existing business or one that already got a government subsidy cannot apply",
+    "Subsidy: General category 15% in a city and 25% in a village; SC, ST, OBC, minority, women, ex-servicemen, divyang, transgender and North-East or hill applicants 25% in a city and 35% in a village",
+    "You put in 10% of the cost yourself (5% for the special categories); the bank lends the rest"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "PAN card",
+    "Project report with the cost of machines and working capital",
+    "Caste, minority or ex-serviceman certificate, if you claim the higher subsidy",
+    "Education certificate (Class 8 or higher)",
+    "Rural area certificate from the Gram Panchayat, for the village rate",
+    "Bank passbook and passport-size photo"
+   ],
+   "applyUrl": "https://pmegp.msme.gov.in/",
+   "portalUrl": "https://pmegp.msme.gov.in/",
+   "applyKind": "registration",
+   "portalName": "PMEGP 2.0 portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Aadhaar number",
+     "value": "9999 4512 3308",
+     "hint": "Your own Aadhaar; the OTP comes on the linked mobile."
+    },
+    {
+     "label": "Applicant's name",
+     "value": "Ramesh Kumar Yadav",
+     "hint": "Exactly as on Aadhaar."
+    },
+    {
+     "label": "Social category",
+     "value": "OBC",
+     "hint": "General, SC, ST, OBC or minority. Women, ex-servicemen and divyang applicants also tick their special category."
+    },
+    {
+     "label": "Implementing agency",
+     "value": "DIC",
+     "hint": "KVIC, KVIB or DIC. Choose the District Industries Centre if you are unsure."
+    },
+    {
+     "label": "Unit location",
+     "value": "Rural - Village Kherwa, Dist. Sitapur",
+     "hint": "Village units get the higher subsidy; keep the Gram Panchayat certificate ready."
+    },
+    {
+     "label": "Activity",
+     "value": "Flour mill and spice grinding",
+     "hint": "What the unit will make or what service it will give."
+    },
+    {
+     "label": "Project cost",
+     "value": "Rs.8,50,000 (machines Rs.6,00,000 + working capital Rs.2,50,000)",
+     "hint": "Land is not counted. Keep it within Rs.50 lakh for manufacturing or Rs.20 lakh for service."
+    },
+    {
+     "label": "Preferred bank and branch",
+     "value": "Bank of Baroda, Kherwa branch",
+     "hint": "The branch near your unit that will give the loan."
+    },
+    {
+     "label": "EDP training",
+     "value": "Online EDP chosen",
+     "hint": "A short business training is compulsory before the subsidy is released; it can be done online."
+    }
+   ],
+   "demoSteps": [
+    "Open the PMEGP 2.0 portal, choose New Application and verify your Aadhaar with the OTP.",
+    "Fill in your details, the activity, the place and the project cost, and upload the project report and certificates. Note the application ID.",
+    "A task force at the district checks your application and calls you for a short interview, then sends it to your chosen bank.",
+    "The bank inspects the plan and sanctions the loan. You put in your own 10% (or 5%).",
+    "Finish the EDP business training, online or at a centre.",
+    "The subsidy is placed in your loan account for 3 years and then adjusted against the loan once the unit is found running. Register the unit on the Udyam portal."
+   ],
+   "helpline": "Your District Industries Centre (DIC) or the KVIC / KVIB office in your district",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "stand-up-india",
+   "title": "Stand-Up India Loan (for SC, ST and Women Entrepreneurs)",
+   "department": "Department of Financial Services, Ministry of Finance, with SIDBI",
+   "level": "Central",
+   "state": "",
+   "category": "Business",
+   "mode": "online",
+   "brief": "A bank loan of Rs.10 lakh to Rs.1 crore for a Scheduled Caste or Scheduled Tribe person, or any woman, who is starting a first-ever business in manufacturing, services, trading or farm-linked work. The loan covers up to 75% of the project cost and is repaid over up to 7 years, with up to 18 months before repayment starts. The scheme has been extended for five more years, and a bigger version has been announced.",
+   "benefit": "Bank loan from Rs.10 lakh to Rs.1 crore for a new business",
+   "emoji": "🚀",
+   "colorHex": "#6A1B9A",
+   "eligibility": [
+    "A Scheduled Caste or Scheduled Tribe person, or a woman, aged 18 or above",
+    "Only for a new (greenfield) business, your first venture",
+    "For a partnership or company, at least 51% of the shares must be with an SC, ST or woman owner",
+    "You must not be a defaulter with any bank",
+    "You bring at least 10% of the project cost yourself"
+   ],
+   "documents": [
+    "Aadhaar card and PAN card",
+    "Caste certificate, for SC or ST applicants",
+    "Project report with cost and expected income",
+    "Quotations for machines or equipment",
+    "Address proof of the business place (rent agreement or ownership papers)",
+    "Bank statement and passport-size photos"
+   ],
+   "applyUrl": "https://www.standupmitra.in/Login/Register",
+   "portalUrl": "https://www.standupmitra.in/",
+   "applyKind": "registration",
+   "portalName": "Stand-Up Mitra portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Sunita Devi Paswan",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Category",
+     "value": "Woman, SC",
+     "hint": "Tick woman, SC or ST - one is enough."
+    },
+    {
+     "label": "Mobile and e-mail",
+     "value": "98765 01234, sunita.paswan@example.com",
+     "hint": "An OTP comes here to verify you."
+    },
+    {
+     "label": "Business type",
+     "value": "Manufacturing - paper plates and cups",
+     "hint": "Manufacturing, services, trading or farm-linked activity."
+    },
+    {
+     "label": "Location of the business",
+     "value": "Ward 7, Hajipur, Vaishali, Bihar",
+     "hint": "Where the unit will run."
+    },
+    {
+     "label": "Project cost",
+     "value": "Rs.18,00,000",
+     "hint": "Machines, building work and working capital together."
+    },
+    {
+     "label": "Your own contribution",
+     "value": "Rs.2,00,000",
+     "hint": "At least 10% of the project cost."
+    },
+    {
+     "label": "Do you need handholding?",
+     "value": "Yes - project report help",
+     "hint": "The portal can link you to agencies that help with the project report, training and paperwork."
+    }
+   ],
+   "demoSteps": [
+    "Register on the Stand-Up Mitra portal with your mobile number and answer the questions about yourself and your business idea.",
+    "If you are ready, the portal sends your request to banks near you; if not, it links you to a handholding agency for training and a project report.",
+    "The bank branch calls you, checks your documents and the project, and visits the site.",
+    "The bank sanctions the loan, usually as a term loan plus working capital; a RuPay debit card may be given for the working capital.",
+    "Start the unit and repay in monthly instalments over up to 7 years, after the moratorium."
+   ],
+   "helpline": "Your bank branch or the Lead District Manager (LDM) of your district",
+   "lastVerified": "December 2026"
+  },
+  {
    "id": "udyam",
    "title": "Udyam Registration (MSME)",
    "department": "Ministry of Micro, Small & Medium Enterprises",
@@ -2380,6 +3088,83 @@
    "lastVerified": "December 2026",
    "portalUrl": "https://udyamregistration.gov.in/",
    "applyKind": "form"
+  },
+  {
+   "id": "jnvst-navodaya",
+   "title": "Jawahar Navodaya Vidyalaya Admission (JNVST Class 6)",
+   "department": "Navodaya Vidyalaya Samiti, Ministry of Education",
+   "level": "Central",
+   "state": "",
+   "category": "Education",
+   "mode": "online",
+   "brief": "Free residential schooling from Class 6 to Class 12 at the Navodaya Vidyalaya of your district, with books, uniform, food and hostel. Children studying in Class 5 sit a simple entrance test; three quarters of the seats are for children from village schools and at least a third go to girls. Registration is online and free, usually from June to August, and the test is held in winter. The 2027-28 round has closed; the next one opens around mid-2027.",
+   "benefit": "Free schooling, food and hostel from Class 6 to 12",
+   "emoji": "🏫",
+   "colorHex": "#2B52E0",
+   "eligibility": [
+    "Child studying in Class 5 in a government or recognised school in the same district",
+    "Age within the range given in that year's notice (about 10 to 12 years)",
+    "75% seats for children who studied Classes 3 to 5 in rural schools; at least one-third seats for girls; reserved seats for SC, ST, OBC and divyang children",
+    "A child can take the test only once"
+   ],
+   "documents": [
+    "Certificate from the head teacher of the Class 5 school (in the NVS format), with the child's photo",
+    "Photo of the child and signatures of the child and parent",
+    "Aadhaar card or residence certificate of the district",
+    "Caste and disability certificates, if claiming reservation"
+   ],
+   "applyUrl": "https://cbseitms.rcil.gov.in/nvs/",
+   "portalUrl": "https://navodaya.gov.in/",
+   "applyKind": "registration",
+   "portalName": "NVS JNVST admission portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Child's name",
+     "value": "Pooja Kumari",
+     "hint": "As in the school record."
+    },
+    {
+     "label": "Date of birth",
+     "value": "14-02-2016",
+     "hint": "Must fall in the dates given in the year's notice."
+    },
+    {
+     "label": "Parent's name",
+     "value": "Shankar Prasad",
+     "hint": "Father's or mother's name."
+    },
+    {
+     "label": "Class 5 school and district",
+     "value": "Govt. Primary School, Rampur, Dist. Nalanda",
+     "hint": "The district where the child studies in Class 5."
+    },
+    {
+     "label": "Rural / urban",
+     "value": "Rural (Classes 3, 4 and 5 in a village school)",
+     "hint": "Decides the rural quota."
+    },
+    {
+     "label": "Category",
+     "value": "OBC",
+     "hint": "General, OBC, SC or ST."
+    },
+    {
+     "label": "Medium of test",
+     "value": "Hindi",
+     "hint": "The language in which the child will write the test."
+    }
+   ],
+   "demoSteps": [
+    "Watch for the JNVST notice on navodaya.gov.in around June; registration is free.",
+    "Get the certificate from the Class 5 head teacher in the NVS format, with the child's photo.",
+    "Register on the admission portal, fill in the details, upload the photo, signatures and certificate, and submit. Note the registration number.",
+    "Download the admit card a few weeks before the test and take the child to the test centre.",
+    "Check the result on the NVS site; selected children report to the district's Navodaya Vidyalaya with documents for admission."
+   ],
+   "helpline": "The Principal of your district's Jawahar Navodaya Vidyalaya",
+   "lastVerified": "December 2026"
   },
   {
    "id": "nsp",
@@ -2680,6 +3465,309 @@
    "lastVerified": "December 2026",
    "portalUrl": "https://pmvidyalaxmi.co.in/",
    "applyKind": "registration"
+  },
+  {
+   "id": "agniveer",
+   "title": "Agniveer — Join the Army, Navy or Air Force (Agnipath)",
+   "department": "Ministry of Defence",
+   "level": "Central",
+   "state": "",
+   "category": "Employment",
+   "mode": "online",
+   "brief": "Young men and women can join the armed forces as Agniveers for four years, with monthly pay starting at Rs.30,000 and a tax-free Seva Nidhi package of about Rs.10 lakh at the end. For the Army's 2026-27 recruitment the age limit is 17.5 to 22 years. In November 2026 the government approved changes letting many Agniveers serve longer and join the regular forces; check the latest notification. Registration is online, followed by a written test and a physical test.",
+   "benefit": "4-year service with Rs.30,000+ monthly pay and about Rs.10 lakh Seva Nidhi",
+   "emoji": "🎖️",
+   "colorHex": "#455A64",
+   "eligibility": [
+    "Unmarried Indian man or woman",
+    "Army 2026-27: age 17.5 to 22 years (Navy and Air Force give their own limits)",
+    "Class 10 pass for General Duty; Class 12 or other qualifications for technical and clerk posts",
+    "Must meet the physical and medical standards"
+   ],
+   "documents": [
+    "Class 10 and 12 mark sheets",
+    "Aadhaar card",
+    "Domicile and caste certificates",
+    "Character certificate from the village head or police",
+    "Passport-size photos",
+    "Bank passbook"
+   ],
+   "applyUrl": "https://joinindianarmy.nic.in/",
+   "portalUrl": "https://joinindianarmy.nic.in/",
+   "applyKind": "registration",
+   "portalName": "Join Indian Army (also joinindiannavy.gov.in and the IAF Agniveer Vayu site)",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Vikram Singh Rathore",
+     "hint": "As on the Class 10 certificate."
+    },
+    {
+     "label": "Date of birth",
+     "value": "15-08-2007",
+     "hint": "Must be within the age dates in the notification."
+    },
+    {
+     "label": "Category applied",
+     "value": "Agniveer General Duty",
+     "hint": "GD, Technical, Clerk/Store Keeper or Tradesman."
+    },
+    {
+     "label": "Class 10 marks",
+     "value": "68%",
+     "hint": "GD needs 45% overall and 33% in each subject."
+    },
+    {
+     "label": "Recruiting office",
+     "value": "ARO Jodhpur",
+     "hint": "Decided by your district."
+    },
+    {
+     "label": "Exam centre choice",
+     "value": "Jodhpur, Jaipur",
+     "hint": "For the online written test."
+    }
+   ],
+   "demoSteps": [
+    "Register on the Join Indian Army site when the yearly notification comes out (usually early in the year) and fill in the form.",
+    "Pay the exam fee and choose your exam centres.",
+    "Take the online common entrance exam.",
+    "If you pass, attend the recruitment rally for the physical test and medical check.",
+    "Selected candidates get a joining letter and report for training."
+   ],
+   "helpline": "Army Recruiting Office (ARO) of your area",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "naps-apprenticeship",
+   "title": "Apprenticeship with Stipend (NAPS) — for Class 10, 12 and ITI Pass Youth",
+   "department": "Ministry of Skill Development & Entrepreneurship",
+   "level": "Central",
+   "state": "",
+   "category": "Employment",
+   "mode": "online",
+   "brief": "Learn a trade on the job in a real company or factory for 6 months to 3 years, and get a monthly stipend while you learn. The company pays the stipend and the government shares part of it under the National Apprenticeship Promotion Scheme. At the end you get a national apprenticeship certificate that helps in getting a job. You register and apply to openings on the Apprenticeship India portal.",
+   "benefit": "Monthly stipend during on-the-job training, plus a national certificate",
+   "emoji": "🔧",
+   "colorHex": "#EF6C00",
+   "eligibility": [
+    "Age 14 or above (18 for hazardous trades)",
+    "Class 5 to 12 pass, ITI pass, or a graduate or diploma holder in a non-engineering stream, as the trade requires",
+    "Medically fit for the trade",
+    "Must not be doing another apprenticeship at the same time"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Mark sheets and certificates (Class 10, 12 or ITI)",
+    "Bank account linked to Aadhaar, for the stipend",
+    "Passport-size photo",
+    "Mobile number and e-mail"
+   ],
+   "applyUrl": "https://www.apprenticeshipindia.gov.in/candidate-registration",
+   "portalUrl": "https://www.apprenticeshipindia.gov.in/",
+   "applyKind": "registration",
+   "portalName": "Apprenticeship India portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Arjun Vasava",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Date of birth",
+     "value": "20-09-2006",
+     "hint": "At least 14 years old."
+    },
+    {
+     "label": "Highest qualification",
+     "value": "ITI - Electrician, 2025",
+     "hint": "Upload the certificate."
+    },
+    {
+     "label": "Preferred trade",
+     "value": "Electrician",
+     "hint": "Trades that match your qualification are shown."
+    },
+    {
+     "label": "Preferred locations",
+     "value": "Vadodara, Bharuch",
+     "hint": "Cities where you can go for training."
+    },
+    {
+     "label": "Bank account",
+     "value": "Bank of Baroda, 9999 0011 2233, BARB0VJBHAR",
+     "hint": "Aadhaar-linked, for the stipend."
+    },
+    {
+     "label": "Registration number",
+     "value": "A092025999999",
+     "hint": "Given after you register; keep it safe."
+    }
+   ],
+   "demoSteps": [
+    "Register on the Apprenticeship India portal with Aadhaar, mobile and e-mail, and complete your profile with your qualification.",
+    "Search the apprenticeship openings near you and apply; you can apply to several.",
+    "The company shortlists you and may call you for a test or interview, then sends an offer on the portal.",
+    "Accept the offer; an apprenticeship contract is made on the portal.",
+    "Train on the job and get the stipend in your bank account every month; at the end, pass the assessment to get the certificate."
+   ],
+   "helpline": "Regional Directorate of Skill Development and Entrepreneurship (RDSDE) of your state",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "ddu-gky",
+   "title": "DDU-GKY — Free Job Training with Placement for Village Youth",
+   "department": "Ministry of Rural Development, through State Rural Livelihood Missions",
+   "level": "Central",
+   "state": "",
+   "category": "Employment",
+   "mode": "online",
+   "brief": "Free skill training of 3 to 12 months for young people from poor village families, in trades such as retail, hospitality, healthcare, electrician, tailoring and computer work, followed by a job. Residential courses include free food and stay, and you get uniform, books and help after placement. Women, SC, ST and divyang candidates can join up to age 45.",
+   "benefit": "Free training, food and stay, and a job placement",
+   "emoji": "🧑‍🏭",
+   "colorHex": "#FF6B35",
+   "eligibility": [
+    "From a rural poor family (MGNREGA worker family, SECC-listed, BPL, Antyodaya or SHG family)",
+    "Age 15 to 35 years; up to 45 for women, SC, ST, divyang and other special groups",
+    "Literate; the course decides the minimum class",
+    "Willing to take a job after training, even outside the district"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Proof of being from a poor rural family (job card, BPL or ration card, or SHG membership)",
+    "Age proof and last mark sheet",
+    "Bank passbook",
+    "Passport-size photos"
+   ],
+   "applyUrl": "https://kaushalbharat.gov.in/candidate-registration",
+   "portalUrl": "https://kaushalbharat.gov.in/",
+   "applyKind": "registration",
+   "portalName": "Kaushal Bharat (Kaushal Panjee) portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Ravi Munda",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Date of birth",
+     "value": "03-01-2005",
+     "hint": "15 to 35 years (45 for special groups)."
+    },
+    {
+     "label": "Village, block, district",
+     "value": "Village Tamar, Block Tamar, Dist. Ranchi",
+     "hint": "Your home address."
+    },
+    {
+     "label": "Proof of poor family",
+     "value": "MGNREGA job card JH-01-999-001/123",
+     "hint": "Job card, ration card or SHG membership."
+    },
+    {
+     "label": "Education",
+     "value": "Class 10 pass",
+     "hint": "Your highest class."
+    },
+    {
+     "label": "Trades of interest",
+     "value": "Electrician, Mobile repair",
+     "hint": "Pick up to three."
+    },
+    {
+     "label": "Willing to relocate for job",
+     "value": "Yes",
+     "hint": "Many jobs are in cities."
+    }
+   ],
+   "demoSteps": [
+    "Register on the Kaushal Bharat portal, or at the block office or a village mobilisation camp run by the training agency.",
+    "Choose the trade; the training partner counsels you and checks your documents.",
+    "Join the free course; residential courses give free food and hostel.",
+    "Pass the final assessment to get the certificate.",
+    "Get placed in a job; the training partner follows up and gives post-placement support."
+   ],
+   "helpline": "Your block's Rural Livelihood Mission office",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "nats-apprenticeship",
+   "title": "NATS — Paid Apprenticeship for Graduates and Diploma Holders",
+   "department": "Ministry of Education, through the Boards of Apprenticeship Training (BOAT / BOPT)",
+   "level": "Central",
+   "state": "",
+   "category": "Employment",
+   "mode": "online",
+   "brief": "A paid one-year training in a company, PSU or government office for young people who have finished a degree or diploma. From 1 April 2026 the minimum stipend is Rs.12,300 a month for graduates, Rs.10,900 for diploma holders and Rs.9,600 for vocational apprentices, and the government pays half of it straight to your bank. You get a certificate from the Government of India at the end.",
+   "benefit": "Stipend of Rs.9,600 to Rs.12,300 a month for up to one year",
+   "emoji": "🎓",
+   "colorHex": "#1565C0",
+   "eligibility": [
+    "Graduate (engineering, arts, science, commerce and others) or diploma holder, or a vocational certificate holder",
+    "Passed the course within the last few years (as given on the portal), and not already employed",
+    "Must not have done an apprenticeship earlier",
+    "Students in the final year can register in advance"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Degree or diploma certificate and mark sheets",
+    "Aadhaar-linked bank account",
+    "Passport-size photo",
+    "Mobile number and e-mail"
+   ],
+   "applyUrl": "https://nats.education.gov.in/student_register.php",
+   "portalUrl": "https://nats.education.gov.in/",
+   "applyKind": "registration",
+   "portalName": "NATS 2.0 portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Sneha Kulkarni",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Qualification",
+     "value": "B.Com, 2025",
+     "hint": "Your degree or diploma and passing year."
+    },
+    {
+     "label": "Institute",
+     "value": "Shivaji University, Kolhapur",
+     "hint": "Where you studied."
+    },
+    {
+     "label": "Preferred location",
+     "value": "Pune, Kolhapur",
+     "hint": "Where you can do the training."
+    },
+    {
+     "label": "Bank account and IFSC",
+     "value": "Bank of Maharashtra, 6999 1234 5678, MAHB0009999",
+     "hint": "Aadhaar-linked, for the government's share of the stipend."
+    },
+    {
+     "label": "Enrolment number",
+     "value": "WMHSGC000999",
+     "hint": "Given after your registration is approved."
+    }
+   ],
+   "demoSteps": [
+    "Register on the NATS portal as a student and fill in your education details; your institute or the Board approves it and you get an enrolment number.",
+    "Search apprenticeship openings and apply to the companies you like.",
+    "The company selects you and issues an offer; accept it on the portal and sign the contract.",
+    "Train for up to one year; the company pays its part of the stipend and the government pays half directly to your bank every month.",
+    "At the end, get the Certificate of Proficiency from the Government of India."
+   ],
+   "helpline": "Board of Apprenticeship Training of your region (Mumbai, Kolkata, Chennai or Kanpur)",
+   "lastVerified": "December 2026"
   },
   {
    "id": "ncs",
@@ -3165,6 +4253,79 @@
    "applyKind": "form"
   },
   {
+   "id": "adip-divyang-aids",
+   "title": "ADIP Scheme — Free Aids and Devices for Divyangjan",
+   "department": "Department of Empowerment of Persons with Disabilities (DEPwD), with ALIMCO",
+   "level": "Central",
+   "state": "",
+   "category": "Health",
+   "mode": "online",
+   "brief": "Free or half-price aids for persons with disabilities: tricycles, wheelchairs, crutches, artificial limbs, hearing aids, smart canes, Braille kits and more, chosen after a medical check. People whose income is up to Rs.22,500 a month get the device free; up to Rs.30,000 a month, half the cost is paid. You register on the ARJUN portal and are called to an assessment camp.",
+   "benefit": "Free aids and appliances (half cost above Rs.22,500 a month income)",
+   "emoji": "♿",
+   "colorHex": "#1565C0",
+   "eligibility": [
+    "Indian citizen with 40% or more disability, as shown on the disability certificate or UDID card",
+    "Monthly income up to Rs.22,500 for a free device, and up to Rs.30,000 for half the cost",
+    "Must not have got the same device from the government in the last 3 years (1 year for children)",
+    "The device is decided by the doctors at the camp"
+   ],
+   "documents": [
+    "UDID card or disability certificate",
+    "Aadhaar card",
+    "Income certificate",
+    "Passport-size photo",
+    "Mobile number"
+   ],
+   "applyUrl": "https://adip.depwd.gov.in/",
+   "portalUrl": "https://adip.depwd.gov.in/",
+   "applyKind": "registration",
+   "portalName": "ARJUN (ADIP & RVY) portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "UDID / enrolment number",
+     "value": "GJ9999999999999999",
+     "hint": "From your UDID card. If you have none, apply on the Swavlamban UDID portal first."
+    },
+    {
+     "label": "Name",
+     "value": "Hemant Rathod",
+     "hint": "As on the UDID card."
+    },
+    {
+     "label": "Type and percentage of disability",
+     "value": "Locomotor, 70%",
+     "hint": "As written on the certificate."
+    },
+    {
+     "label": "Monthly family income",
+     "value": "Rs.12,000",
+     "hint": "Up to Rs.22,500 means the device is free."
+    },
+    {
+     "label": "Device needed",
+     "value": "Motorised tricycle",
+     "hint": "Your choice; the camp doctors make the final decision."
+    },
+    {
+     "label": "State and district",
+     "value": "Gujarat, Bhavnagar",
+     "hint": "You will be called to a camp in or near your district."
+    }
+   ],
+   "demoSteps": [
+    "Make sure you have a UDID card or enrolment number; apply for it on the Swavlamban portal if you do not.",
+    "Register on the ARJUN portal with your UDID number or mobile number and fill in your details and the device you need.",
+    "Wait for the SMS or call about an assessment camp near you; go with your documents.",
+    "Doctors check you and decide the right device; measurements are taken for limbs and callipers.",
+    "Collect the device at the distribution camp. Free maintenance is given for one year."
+   ],
+   "helpline": "ALIMCO toll-free 1800-180-5129",
+   "lastVerified": "December 2026"
+  },
+  {
    "id": "pmjay",
    "title": "Ayushman Bharat PM-JAY (Ayushman Card)",
    "department": "National Health Authority, Ministry of Health & Family Welfare",
@@ -3353,6 +4514,78 @@
    ],
    "helpline": "14555 / 1800-111-565 (Ayushman Bharat helpline)",
    "lastVerified": "October 2026"
+  },
+  {
+   "id": "rvy-senior-aids",
+   "title": "Rashtriya Vayoshri Yojana — Free Aids for Senior Citizens",
+   "department": "Ministry of Social Justice & Empowerment (under Atal Vayo Abhyuday Yojana), with ALIMCO",
+   "level": "Central",
+   "state": "",
+   "category": "Health",
+   "mode": "online",
+   "brief": "Free walking sticks, walkers, crutches, wheelchairs, hearing aids, spectacles and dentures for poor senior citizens who have trouble walking, hearing, seeing or chewing. Devices are given at camps after a check-up. You can register on the ARJUN portal, at a CSC, or at the camp itself.",
+   "benefit": "Free assisted-living devices for senior citizens",
+   "emoji": "🦯",
+   "colorHex": "#6A1B9A",
+   "eligibility": [
+    "Senior citizen aged 60 or above",
+    "From a BPL family, or with income up to Rs.15,000 a month",
+    "Has an age-related problem such as weak eyesight, hearing loss, loss of teeth or difficulty walking",
+    "The device is decided at the assessment camp"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Age proof (Aadhaar or other)",
+    "BPL card, ration card or income certificate",
+    "Passport-size photo",
+    "Mobile number"
+   ],
+   "applyUrl": "https://adip.depwd.gov.in/",
+   "portalUrl": "https://adip.depwd.gov.in/",
+   "applyKind": "registration",
+   "portalName": "ARJUN (ADIP & RVY) portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Shantaben Parmar",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Date of birth",
+     "value": "05-06-1952",
+     "hint": "Must be 60 or above."
+    },
+    {
+     "label": "Aadhaar number",
+     "value": "9999 3141 5926",
+     "hint": "Your own Aadhaar."
+    },
+    {
+     "label": "BPL / income",
+     "value": "BPL card no. GJ-BPL-99-1234",
+     "hint": "Or income up to Rs.15,000 a month."
+    },
+    {
+     "label": "Problem",
+     "value": "Difficulty walking, weak hearing",
+     "hint": "Tick every problem you have."
+    },
+    {
+     "label": "Devices needed",
+     "value": "Walker, hearing aid",
+     "hint": "The camp doctors decide the final list."
+    }
+   ],
+   "demoSteps": [
+    "Register on the ARJUN portal under RVY, or ask at a CSC or the district social welfare office to register you.",
+    "Wait for the message about the assessment camp in your district, and go with your documents.",
+    "A doctor checks your eyes, ears, teeth and walking and decides the devices.",
+    "Collect the devices free at the distribution camp."
+   ],
+   "helpline": "Elder Line 14567; ALIMCO 1800-180-5129",
+   "lastVerified": "December 2026"
   },
   {
    "id": "pmay-u",
@@ -3646,6 +4879,76 @@
    "lastVerified": "September 2026",
    "portalUrl": "https://myaadhaar.uidai.gov.in/",
    "applyKind": "service-page"
+  },
+  {
+   "id": "artisan-pehchan-card",
+   "title": "Artisan Pehchan Card — Handicraft Artisan ID",
+   "department": "Office of the Development Commissioner (Handicrafts), Ministry of Textiles",
+   "level": "Central",
+   "state": "",
+   "category": "Identity",
+   "mode": "online",
+   "brief": "An identity card for handicraft artisans — potters, weavers of carpets, embroiderers, wood and stone carvers, metal workers, jewellery and toy makers and others. The card is needed for handicraft schemes: tool kits, training, credit, insurance, stalls at exhibitions and awards. Registration is free and done online with Aadhaar, after which the Handicrafts Service Centre verifies you.",
+   "benefit": "Free artisan ID that opens handicraft schemes and fairs",
+   "emoji": "🏺",
+   "colorHex": "#7B2FBE",
+   "eligibility": [
+    "Indian citizen aged 18 or above",
+    "Earns a living from a handicraft listed by the Development Commissioner (Handicrafts)",
+    "Must be verified by the Handicrafts Service Centre or a cluster agency"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Passport-size photo",
+    "Bank passbook",
+    "Photo of your craft work, if asked"
+   ],
+   "applyUrl": "https://indian.handicrafts.gov.in/en/users/new-artisans-registration",
+   "portalUrl": "https://indian.handicrafts.gov.in/",
+   "applyKind": "registration",
+   "portalName": "Indian Handicrafts — artisan registration",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Aadhaar number",
+     "value": "9999 2718 2818",
+     "hint": "Verified by OTP."
+    },
+    {
+     "label": "Name",
+     "value": "Abdul Rashid Khatri",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Craft",
+     "value": "Bandhani (tie and dye)",
+     "hint": "Choose your craft from the list."
+    },
+    {
+     "label": "Years in the craft",
+     "value": "18",
+     "hint": "How long you have been doing it."
+    },
+    {
+     "label": "Address",
+     "value": "Khatri Chowk, Bhuj, Dist. Kutch",
+     "hint": "Where you work."
+    },
+    {
+     "label": "Bank account",
+     "value": "Bank of Baroda, 5999 7777 1212",
+     "hint": "For scheme benefits."
+    }
+   ],
+   "demoSteps": [
+    "Open the artisan registration page and verify yourself with Aadhaar OTP.",
+    "Fill in your craft, experience, address and bank details and upload a photo.",
+    "The Handicrafts Service Centre of your area verifies you, sometimes with a visit.",
+    "Download the Pehchan card from the portal once approved, and use it to apply for handicraft schemes and fairs."
+   ],
+   "helpline": "Handicrafts Service Centre of your area",
+   "lastVerified": "December 2026"
   },
   {
    "id": "birth-certificate",
@@ -4326,6 +5629,83 @@
    "lastVerified": "October 2026",
    "portalUrl": "https://jeevanpramaan.gov.in/v2.0/",
    "applyKind": "service-page"
+  },
+  {
+   "id": "nps-vatsalya",
+   "title": "NPS Vatsalya — Pension Account for Children",
+   "department": "PFRDA and NPS Trust, Ministry of Finance",
+   "level": "Central",
+   "state": "",
+   "category": "Pension",
+   "mode": "online",
+   "brief": "Parents can open a pension savings account for a child under 18 and put money in every year; it grows in the National Pension System. The account can be opened with as little as Rs.250, and Rs.250 a year keeps it running. When the child turns 18, the account becomes the child's own NPS account. It can be opened online or at a bank or post office.",
+   "benefit": "Long-term pension savings for a child, from Rs.250 a year",
+   "emoji": "👶",
+   "colorHex": "#5D4037",
+   "eligibility": [
+    "Any Indian child below 18 years of age",
+    "Opened and run by a parent or legal guardian",
+    "Only one NPS Vatsalya account per child",
+    "If the yearly minimum is not paid, the account is frozen until money is put in again"
+   ],
+   "documents": [
+    "Child's birth certificate or other date-of-birth proof",
+    "Parent's or guardian's Aadhaar and PAN card",
+    "Parent's or guardian's address proof",
+    "Bank account details for the payment"
+   ],
+   "applyUrl": "https://npstrust.org.in/open-nps-vatsalya",
+   "portalUrl": "https://npstrust.org.in/",
+   "applyKind": "service-page",
+   "portalName": "NPS Trust — Open NPS Vatsalya",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Guardian's PAN",
+     "value": "ABCPD9999K",
+     "hint": "The parent or guardian who will run the account."
+    },
+    {
+     "label": "Guardian's mobile and e-mail",
+     "value": "97250 11223, priya.desai@example.com",
+     "hint": "OTP verification."
+    },
+    {
+     "label": "Child's name",
+     "value": "Aarav Hitesh Desai",
+     "hint": "As on the birth certificate."
+    },
+    {
+     "label": "Child's date of birth",
+     "value": "12-03-2021",
+     "hint": "Must be under 18."
+    },
+    {
+     "label": "Relationship",
+     "value": "Mother",
+     "hint": "Father, mother or legal guardian."
+    },
+    {
+     "label": "Pension fund and investment choice",
+     "value": "Auto choice - moderate",
+     "hint": "If unsure, the default choice is fine."
+    },
+    {
+     "label": "First contribution",
+     "value": "Rs.1,000",
+     "hint": "At least Rs.250."
+    }
+   ],
+   "demoSteps": [
+    "Open the NPS Vatsalya page on the NPS Trust site and choose an online channel (eNPS), or go to a bank or post office branch that offers NPS.",
+    "Verify the guardian with PAN and OTP, then fill in the child's details.",
+    "Upload the child's date-of-birth proof and choose the investment option.",
+    "Pay the first contribution; a PRAN (account number) is generated for the child.",
+    "Add money every year, at least Rs.250, online or at the branch."
+   ],
+   "helpline": "NPS helpline 1800-110-708",
+   "lastVerified": "December 2026"
   },
   {
    "id": "pm-sym",
@@ -5639,6 +7019,74 @@
    "lastVerified": "December 2026"
   },
   {
+   "id": "ap-stree-shakti",
+   "title": "Stree Shakti - Free Bus Travel for Women, Andhra Pradesh",
+   "department": "Transport Department and APSRTC, Andhra Pradesh",
+   "level": "State",
+   "state": "Andhra Pradesh",
+   "category": "Women",
+   "mode": "offline",
+   "brief": "Girls, women and transgender persons who live in Andhra Pradesh travel free in most APSRTC buses inside the state - Palle Velugu, Ultra Palle Velugu, City Ordinary, Metro Express and Express buses. There is no form: show a valid photo ID with your Andhra Pradesh address to the conductor and you get a zero-fare ticket. Luxury and inter-state buses are not covered.",
+   "benefit": "Free travel in APSRTC ordinary and express buses within the state",
+   "emoji": "🚌",
+   "colorHex": "#AD1457",
+   "eligibility": [
+    "Girls, women and transgender persons with Andhra Pradesh domicile",
+    "Covers Palle Velugu, Ultra Palle Velugu, City Ordinary, Metro Express and Express buses",
+    "Only for travel within Andhra Pradesh; not on luxury, AC or inter-state services"
+   ],
+   "documents": [
+    "Aadhaar card with an Andhra Pradesh address",
+    "Or Voter ID, ration card, driving licence or passport",
+    "Or any other government photo ID showing that you live in Andhra Pradesh"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://apsrtc.ap.gov.in/",
+   "portalName": "APSRTC",
+   "formUrl": "",
+   "submitAt": "No application - show your ID to the bus conductor to get a zero-fare ticket",
+   "demoFields": [
+    {
+     "label": "Passenger",
+     "value": "Lakshmi Devi",
+     "hint": "Any girl, woman or transgender person from Andhra Pradesh."
+    },
+    {
+     "label": "ID shown",
+     "value": "Aadhaar card with Guntur address",
+     "hint": "The ID must show your Andhra Pradesh address."
+    },
+    {
+     "label": "From",
+     "value": "Guntur",
+     "hint": "Your boarding stop."
+    },
+    {
+     "label": "To",
+     "value": "Vijayawada",
+     "hint": "Destination inside the state."
+    },
+    {
+     "label": "Bus type",
+     "value": "Express",
+     "hint": "Palle Velugu, Ultra Palle Velugu, City Ordinary, Metro Express or Express."
+    },
+    {
+     "label": "Ticket",
+     "value": "Zero-fare ticket",
+     "hint": "The conductor issues it after seeing your ID."
+    }
+   ],
+   "demoSteps": [
+    "Carry your Aadhaar or another government photo ID with your Andhra Pradesh address.",
+    "Board a Palle Velugu, Ultra Palle Velugu, City Ordinary, Metro Express or Express bus.",
+    "Show the ID to the conductor.",
+    "Take the zero-fare ticket and keep it till the end of the journey."
+   ],
+   "helpline": "Enquiry counter at your APSRTC bus station or depot",
+   "lastVerified": "December 2026"
+  },
+  {
    "id": "ap-meebhoomi",
    "title": "Meebhoomi — AP Land Records, Adangal and e-Pattadar Passbook",
    "department": "Revenue Department, Government of Andhra Pradesh",
@@ -6557,6 +8005,77 @@
    "lastVerified": "December 2026"
   },
   {
+   "id": "as-mmua",
+   "title": "Mukhya Mantri Mahila Udyamita Abhiyan (MMUA) - Business Money for SHG Women, Assam",
+   "department": "Assam State Rural Livelihoods Mission (ASRLM), Panchayat & Rural Development, Assam",
+   "level": "State",
+   "state": "Assam",
+   "category": "Women",
+   "mode": "offline",
+   "brief": "Money for women in self-help groups to start or grow a small business. In the first year a woman gets Rs.10,000 as seed money; if she uses it well, she can get Rs.25,000 in the second year (part grant, part bank loan) and Rs.50,000 in the third. Conditions include having no more than three children and sending girls in the family to school.",
+   "benefit": "Rs.10,000 in year one, then Rs.25,000 and Rs.50,000",
+   "emoji": "👩‍🌾",
+   "colorHex": "#C2185B",
+   "eligibility": [
+    "Woman member of a self-help group registered with ASRLM (rural) or the urban mission",
+    "Not more than three children (some groups have relaxations)",
+    "Girl children of school age must be going to school",
+    "Must not be a loan defaulter; must use the money for a business"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "SHG membership details",
+    "Aadhaar-linked savings bank account",
+    "Ration card",
+    "Business plan (simple form)"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://asrlms.assam.gov.in/",
+   "portalName": "Assam State Rural Livelihoods Mission",
+   "formUrl": "",
+   "submitAt": "Through your SHG and Village Organisation; forms are available at the Gram Panchayat office (villages) or the Municipal Board office (towns)",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Rina Boro",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "SHG name and code",
+     "value": "Jonaki SHG, code AS-999-12345",
+     "hint": "From your SHG book."
+    },
+    {
+     "label": "Village and Gram Panchayat",
+     "value": "Village Dhuliagaon, GP Kumarikata, Dist. Baksa",
+     "hint": "Your address."
+    },
+    {
+     "label": "Number of children",
+     "value": "2",
+     "hint": "Not more than three."
+    },
+    {
+     "label": "Business planned",
+     "value": "Weaving gamosa for sale",
+     "hint": "How you will use the money."
+    },
+    {
+     "label": "Bank account",
+     "value": "Assam Gramin Vikash Bank, a/c 7999 1234",
+     "hint": "Aadhaar-linked."
+    }
+   ],
+   "demoSteps": [
+    "Talk to your SHG and Village Organisation; collect the form at the Gram Panchayat or Municipal Board office.",
+    "Fill in the form with a simple business plan and submit it through the SHG.",
+    "After verification, the Rs.10,000 is given at a government event or credited to your account.",
+    "Use it for the business; after a review of how it was used, apply for the next stage."
+   ],
+   "helpline": "Block Mission Management Unit of ASRLM",
+   "lastVerified": "December 2026"
+  },
+  {
    "id": "as-orunodoi",
    "title": "Orunodoi 3.0 (Orunodoi Scheme)",
    "department": "Finance (Institutional Finance) Department, Government of Assam",
@@ -7331,6 +8850,84 @@
     "The approved amount is paid into your Aadhaar-linked bank account by DBT and an SMS tells you. Use Print and Status on the portal with your registration number to follow it."
    ],
    "helpline": "DBT / PM-Kisan call centre, Agriculture Department Bihar: 0612-2233555 (10:30 am to 5 pm, working days); Kisan Call Centre: 1800-180-1551",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "br-mm-udyami",
+   "title": "Mukhyamantri Udyami Yojana - Rs.10 Lakh for a New Business, Bihar",
+   "department": "Department of Industries, Bihar",
+   "level": "State",
+   "state": "Bihar",
+   "category": "Business",
+   "mode": "online",
+   "brief": "Up to Rs.10 lakh to start a new business in Bihar: half as a grant you do not repay and half as a loan repaid in easy instalments. Separate categories cover SC and ST, extremely backward classes, women, youth and minorities. Applications open once a year on the Udyami portal (in 2026, from late February to March) and selection is by an online lottery, followed by training.",
+   "benefit": "Up to Rs.10 lakh - half grant, half easy loan",
+   "emoji": "🏪",
+   "colorHex": "#E65100",
+   "eligibility": [
+    "Permanent resident of Bihar, aged 18 to 50",
+    "Class 12, ITI, polytechnic or equivalent pass",
+    "Applying for a new unit, in the category you belong to (SC/ST, EBC, women, youth, minority)",
+    "The firm must be a proprietorship, partnership or private company registered as required"
+   ],
+   "documents": [
+    "Aadhaar card and PAN card",
+    "Residence and caste certificates",
+    "Class 12 or equivalent certificate",
+    "Bank account (current account for the business) and cancelled cheque",
+    "Passport-size photo and signature"
+   ],
+   "applyUrl": "https://udyami.bihar.gov.in/",
+   "portalUrl": "https://udyami.bihar.gov.in/",
+   "applyKind": "form",
+   "portalName": "Udyami Bihar portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Category",
+     "value": "Mukhyamantri Mahila Udyami Yojana",
+     "hint": "Pick the scheme for your category."
+    },
+    {
+     "label": "Name",
+     "value": "Rinku Kumari",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Date of birth",
+     "value": "07-07-1994",
+     "hint": "Age 18 to 50."
+    },
+    {
+     "label": "Qualification",
+     "value": "Class 12 pass",
+     "hint": "Upload the certificate."
+    },
+    {
+     "label": "Proposed project",
+     "value": "Readymade garments unit",
+     "hint": "Choose from the list of approved projects."
+    },
+    {
+     "label": "District",
+     "value": "Muzaffarpur",
+     "hint": "Where the unit will be set up."
+    },
+    {
+     "label": "Bank account",
+     "value": "Current account, Bank of India, Muzaffarpur",
+     "hint": "The money is released here in instalments."
+    }
+   ],
+   "demoSteps": [
+    "Watch for the yearly notice (usually around February) and register on the Udyami portal with Aadhaar and mobile number.",
+    "Choose your category scheme and project, fill in the form and upload the documents.",
+    "Selection is done by an online lottery; check the result on the portal.",
+    "Selected applicants attend the training, then receive the money in three instalments as the unit is set up.",
+    "Repay the loan part in instalments; the grant part is not repaid."
+   ],
+   "helpline": "Udyami helpline 1800-345-6214",
    "lastVerified": "December 2026"
   },
   {
@@ -8470,6 +10067,77 @@
    "lastVerified": "December 2026"
   },
   {
+   "id": "cg-bhumiheen-mazdoor",
+   "title": "Deendayal Upadhyay Bhumiheen Krishi Mazdoor Kalyan Yojana - Rs.10,000 a Year, Chhattisgarh",
+   "department": "Revenue & Disaster Management Department, Chhattisgarh",
+   "level": "State",
+   "state": "Chhattisgarh",
+   "category": "Employment",
+   "mode": "offline",
+   "brief": "Rs.10,000 a year for landless farm-labour families in the villages of Chhattisgarh, paid straight into the bank account. It replaced the earlier Rajiv Gandhi Bhumiheen scheme, which paid Rs.7,000; families already registered under the old scheme are carried over and need not apply again. Baiga and Gunia families are given priority. In March 2026 nearly 5 lakh families received the payment.",
+   "benefit": "Rs.10,000 a year by direct bank transfer",
+   "emoji": "🌾",
+   "colorHex": "#8D6E63",
+   "eligibility": [
+    "Rural family of Chhattisgarh that owns no farm land",
+    "Earns its living mainly from farm labour",
+    "Priority to Baiga and Gunia communities",
+    "Families registered under the old Rajiv Gandhi Bhumiheen scheme continue without a new application"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Ration card",
+    "Proof that the family owns no agricultural land (from the Patwari or Gram Panchayat)",
+    "Residence proof of Chhattisgarh",
+    "Bank passbook"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://revenue.cg.nic.in/ddubkmky/",
+   "portalName": "Chhattisgarh Revenue Department - scheme portal",
+   "formUrl": "",
+   "submitAt": "Gram Panchayat secretary or Patwari of your village (Nagar Panchayat office in small towns)",
+   "demoFields": [
+    {
+     "label": "Head of family",
+     "value": "Dukhuram Baiga",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Village, Gram Panchayat, block",
+     "value": "Village Tilaiya, GP Bendri, Block Pandariya",
+     "hint": "Your address."
+    },
+    {
+     "label": "Land owned",
+     "value": "None",
+     "hint": "The family must own no farm land."
+    },
+    {
+     "label": "Main work",
+     "value": "Farm labour",
+     "hint": "How the family earns."
+    },
+    {
+     "label": "Ration card number",
+     "value": "CG-99-123456",
+     "hint": "Family ration card."
+    },
+    {
+     "label": "Bank account",
+     "value": "Kabirdham District Co-op Bank, a/c 9911223344",
+     "hint": "The money is paid here."
+    }
+   ],
+   "demoSteps": [
+    "Ask the Gram Panchayat secretary or Patwari whether your family is already on the list (old beneficiaries are carried over).",
+    "If not, fill in the form at the Gram Panchayat with Aadhaar, ration card and bank details.",
+    "The Patwari confirms that the family owns no land; the list is approved at the tehsil.",
+    "Rs.10,000 is credited to your bank account when the state releases the yearly payment."
+   ],
+   "helpline": "Tehsil office of your area",
+   "lastVerified": "December 2026"
+  },
+  {
    "id": "cg-ayushman-svnsay",
    "title": "Shaheed Veer Narayan Singh Ayushman Swasthya Yojana (Ayushman Card)",
    "department": "State Nodal Agency, Directorate of Health Services, Health & Family Welfare Department, Government of Chhattisgarh, with the National Health Authority",
@@ -9039,6 +10707,69 @@
    "lastVerified": "October 2026",
    "portalUrl": "https://sugam.dddgov.in/",
    "applyKind": "service-login"
+  },
+  {
+   "id": "dl-pink-saheli",
+   "title": "Pink Saheli Smart Card - Free Bus Travel for Women, Delhi",
+   "department": "Transport Department and Delhi Transport Corporation (DTC), Delhi",
+   "level": "State",
+   "state": "Delhi",
+   "category": "Women",
+   "mode": "offline",
+   "brief": "Women and transgender residents of Delhi aged 12 and above travel free in DTC and cluster buses with a Pink Saheli smart card. Free travel is now given only through this card, so get one made. The first card is free; it is issued at DTC card centres against Aadhaar with a Delhi address, and some centres let you start the request online first. A lost card is replaced for Rs.59.",
+   "benefit": "Free travel in DTC and cluster buses",
+   "emoji": "🚌",
+   "colorHex": "#E91E8C",
+   "eligibility": [
+    "Woman or transgender person living in Delhi",
+    "Age 12 or above",
+    "Aadhaar card with a Delhi address, and the Aadhaar-linked mobile number"
+   ],
+   "documents": [
+    "Aadhaar card with a Delhi address",
+    "Mobile phone linked to Aadhaar (for OTP)",
+    "Passport-size photo, if the centre asks"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://dtc.delhi.gov.in/",
+   "portalName": "Delhi Transport Corporation",
+   "formUrl": "",
+   "submitAt": "A DTC Pink Saheli card centre (at DTC depots, bus terminals and DM / SDM offices)",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Neha Sharma",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Aadhaar number",
+     "value": "9999 8080 7070",
+     "hint": "Must show a Delhi address."
+    },
+    {
+     "label": "Mobile number",
+     "value": "98111 22334",
+     "hint": "Aadhaar-linked; an OTP comes here."
+    },
+    {
+     "label": "Date of birth",
+     "value": "21-12-1999",
+     "hint": "12 years or above."
+    },
+    {
+     "label": "Card collection centre",
+     "value": "DTC Rohini Sector 37 depot",
+     "hint": "Pick the centre nearest to you."
+    }
+   ],
+   "demoSteps": [
+    "Go to a DTC Pink Saheli card centre with your Aadhaar and Aadhaar-linked mobile phone (or start the request online if your centre allows it).",
+    "Your Aadhaar is verified with an OTP and your photo is taken.",
+    "Collect the free card, which carries your name and photo.",
+    "Tap the card on the machine when you board a DTC or cluster bus; the ride is free."
+   ],
+   "helpline": "DTC helpline 011-23370236; bus pass helpline 08744073213",
+   "lastVerified": "December 2026"
   },
   {
    "id": "dl-ayushman-bharat",
@@ -10185,6 +11916,85 @@
    "lastVerified": "September 2026"
   },
   {
+   "id": "gj-vrudh-sahay",
+   "title": "Vrudh Sahay Yojana - Old Age Pension (Niradhar Vruddh Pension), Gujarat",
+   "department": "Revenue Department and Social Justice & Empowerment Department, Gujarat",
+   "level": "State",
+   "state": "Gujarat",
+   "category": "Pension",
+   "mode": "offline",
+   "brief": "A monthly pension for poor senior citizens of Gujarat, paid into their bank or post office account. It combines the state's own old-age pension with the central Pradhan Mantri Vridhavastha Pension. Reports in 2026 give Rs.1,000 a month from age 60 and Rs.1,250 from age 80. The form is handed in at the taluka Mamlatdar's office or Jan Seva Kendra; the Talati verifies it in the village.",
+   "benefit": "Rs.1,000 a month (Rs.1,250 from age 80)",
+   "emoji": "👴",
+   "colorHex": "#E91E8C",
+   "eligibility": [
+    "Resident of Gujarat aged 60 or above",
+    "Family income within the limit for social pensions (reported as Rs.1,20,000 a year in villages and Rs.1,50,000 in towns), or a BPL family",
+    "Not getting another government pension",
+    "A life certificate has to be given every year for the pension to continue"
+   ],
+   "documents": [
+    "Application form from the Mamlatdar office or Jan Seva Kendra",
+    "Aadhaar card",
+    "Age proof - school leaving certificate, birth certificate, election card or a doctor's certificate",
+    "Income certificate, or BPL card",
+    "Ration card and residence proof",
+    "Bank or post office passbook in the applicant's name",
+    "Passport-size photos"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://www.digitalgujarat.gov.in/",
+   "portalName": "Digital Gujarat",
+   "formUrl": "",
+   "submitAt": "Mamlatdar office of your taluka, or the Jan Seva Kendra there; in cities, the Collector's or Mamlatdar's Jan Seva Kendra",
+   "demoFields": [
+    {
+     "label": "Applicant's name",
+     "value": "Ramjibhai Kalabhai Solanki",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Date of birth / age",
+     "value": "01-06-1958, age 68",
+     "hint": "Must be 60 or above. Give the age proof you have."
+    },
+    {
+     "label": "Aadhaar number",
+     "value": "9999 4433 2211",
+     "hint": "Seeded to the account where the pension will come."
+    },
+    {
+     "label": "Annual family income",
+     "value": "Rs.84,000",
+     "hint": "As on the income certificate from the Mamlatdar or Talati."
+    },
+    {
+     "label": "BPL number (if any)",
+     "value": "BPL 0-16 score, card no. 99/1234",
+     "hint": "Write it if your family is on the BPL list."
+    },
+    {
+     "label": "Village / town and taluka",
+     "value": "Village Bhimasar, Taluka Anjar, Dist. Kutch",
+     "hint": "Your present address."
+    },
+    {
+     "label": "Bank / post office account",
+     "value": "Kutch District Co-op Bank, a/c 99001122",
+     "hint": "In your own name."
+    }
+   ],
+   "demoSteps": [
+    "Get the Vrudh Sahay form from the Mamlatdar office or Jan Seva Kendra.",
+    "Fill it in and attach Aadhaar, age proof, income certificate, ration card, bank passbook and photos.",
+    "Hand it in and keep the receipt; the Talati checks your details in the village.",
+    "The Mamlatdar sanctions the pension and the order is sent to you.",
+    "The pension comes into your account every month. Give the life certificate every year."
+   ],
+   "helpline": "Mamlatdar office of your taluka",
+   "lastVerified": "December 2026"
+  },
+  {
    "id": "gj-namo-shri",
    "title": "Namo Shri Yojana (Rs.12,000 for Pregnant Women)",
    "department": "Health & Family Welfare Department, Gujarat",
@@ -10379,6 +12189,78 @@
    "lastVerified": "September 2026",
    "portalUrl": "https://ikhedut.gujarat.gov.in/",
    "applyKind": "service-login"
+  },
+  {
+   "id": "gj-gyan-sadhana",
+   "title": "Mukhyamantri Gyan Sadhana Merit Scholarship (Classes 9 to 12), Gujarat",
+   "department": "Education Department, Gujarat, with the State Examination Board",
+   "level": "State",
+   "state": "Gujarat",
+   "category": "Education",
+   "mode": "online",
+   "brief": "A scholarship for bright children who finished Class 8 in a government or grant-in-aid school (or under the RTE quota), chosen through a free merit test. Selected students get money every year from Class 9 to Class 12 by direct transfer. Most sources give up to Rs.20,000 a year for Classes 9-10 and Rs.25,000 for Classes 11-12; the amount can depend on the type of school. The test is usually held around April.",
+   "benefit": "Up to Rs.20,000 a year (Classes 9-10) and Rs.25,000 (Classes 11-12)",
+   "emoji": "📚",
+   "colorHex": "#1565C0",
+   "eligibility": [
+    "Studied Classes 1 to 8 in a government or grant-in-aid school in Gujarat, or in a private school under the RTE quota",
+    "Passed Class 8 and cleared the Gyan Sadhana merit test",
+    "Must keep passing every year; the scholarship stops if the student fails or leaves school",
+    "There is no fee for the test"
+   ],
+   "documents": [
+    "Class 8 result",
+    "Aadhaar card of the student",
+    "Bank account of the student or parent, linked to Aadhaar",
+    "Certificate from the school (school name and DISE / UDISE code)",
+    "Passport-size photo"
+   ],
+   "applyUrl": "https://www.sebexam.org/",
+   "portalUrl": "https://www.gssyguj.in/",
+   "applyKind": "form",
+   "portalName": "State Examination Board (sebexam.org) / Gyan Sadhana portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Student's name",
+     "value": "Khushi Rameshbhai Chauhan",
+     "hint": "As in the school record."
+    },
+    {
+     "label": "Aadhaar / UID",
+     "value": "9999 1212 3434",
+     "hint": "The student's own Aadhaar."
+    },
+    {
+     "label": "School and UDISE code",
+     "value": "Shri Primary School, Navagam - 24070999999",
+     "hint": "Your Class 8 school; the teacher can give the code."
+    },
+    {
+     "label": "School type",
+     "value": "Government",
+     "hint": "Government, grant-in-aid, or private under RTE."
+    },
+    {
+     "label": "Medium of test",
+     "value": "Gujarati",
+     "hint": "The language of the test paper."
+    },
+    {
+     "label": "Parent's mobile number",
+     "value": "98250 33445",
+     "hint": "Hall ticket and result messages come here."
+    }
+   ],
+   "demoSteps": [
+    "Watch for the Gyan Sadhana notice (usually early in the year) and apply on the State Examination Board site, or through your school.",
+    "Download the hall ticket and take the free merit test.",
+    "Check the merit list; selected students get admission in Class 9 and register on the Gyan Sadhana portal.",
+    "The scholarship comes every year by direct transfer while the student keeps passing, up to Class 12."
+   ],
+   "helpline": "Your school principal or the District Education Officer",
+   "lastVerified": "December 2026"
   },
   {
    "id": "gj-mysy",
@@ -11069,6 +12951,76 @@
    "applyKind": "form"
   },
   {
+   "id": "gj-shravan-tirth",
+   "title": "Shravan Tirth Darshan Yojana - Pilgrimage Help for Senior Citizens, Gujarat",
+   "department": "Gujarat Pavitra Yatradham Vikas Board",
+   "level": "State",
+   "state": "Gujarat",
+   "category": "Other",
+   "mode": "online",
+   "brief": "Senior citizens of Gujarat who go on a group pilgrimage inside the state by a GSRTC bus have half the bus fare paid by the government. The trip can be up to 3 days and 2 nights, booked for a group. Apply online on the Yatradham portal before the trip.",
+   "benefit": "50% of the GSRTC bus fare for a pilgrimage within Gujarat",
+   "emoji": "🛕",
+   "colorHex": "#FF6B35",
+   "eligibility": [
+    "Resident of Gujarat aged 60 or above",
+    "Travel must be in a group, by a GSRTC (state transport) bus, to pilgrimage places within Gujarat",
+    "Trip of up to 3 days and 2 nights"
+   ],
+   "documents": [
+    "Aadhaar card of every traveller",
+    "Age proof",
+    "Bank passbook or cancelled cheque of the group leader",
+    "Trip plan and bus booking details"
+   ],
+   "applyUrl": "https://yatradham.gujarat.gov.in/ApplicantRegistration",
+   "portalUrl": "https://yatradham.gujarat.gov.in/",
+   "applyKind": "registration",
+   "portalName": "Gujarat Pavitra Yatradham Vikas Board portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Group leader's name",
+     "value": "Dhirubhai Govindbhai Patel",
+     "hint": "The person who registers and receives the money."
+    },
+    {
+     "label": "Mobile number",
+     "value": "99090 12345",
+     "hint": "For OTP and updates."
+    },
+    {
+     "label": "Number of pilgrims",
+     "value": "40",
+     "hint": "Add each traveller's name, age and Aadhaar."
+    },
+    {
+     "label": "Places to visit",
+     "value": "Ambaji, Shamlaji, Pavagadh",
+     "hint": "Pilgrimage places within Gujarat."
+    },
+    {
+     "label": "Travel dates",
+     "value": "10-01-2027 to 12-01-2027",
+     "hint": "Up to 3 days and 2 nights."
+    },
+    {
+     "label": "GSRTC depot",
+     "value": "Mehsana depot",
+     "hint": "Where the bus is booked."
+    }
+   ],
+   "demoSteps": [
+    "Plan the trip with your group and book a GSRTC bus at the depot.",
+    "Register on the Yatradham portal, add the pilgrims with their Aadhaar, and submit the application before the trip.",
+    "Go on the pilgrimage and keep the bus receipt.",
+    "After approval, the government's half of the fare is settled as stated in the approval; keep every bus receipt and follow the instructions in the approval message."
+   ],
+   "helpline": "Gujarat Pavitra Yatradham Vikas Board, Gandhinagar",
+   "lastVerified": "December 2026"
+  },
+  {
    "id": "gj-enagar",
    "title": "e-Nagar - Birth Certificate, Property Tax & Municipal Services",
    "department": "Urban Development & Urban Housing Department, Gujarat",
@@ -11255,6 +13207,80 @@
    "lastVerified": "October 2026",
    "portalUrl": "https://esamajkalyan.gujarat.gov.in/",
    "applyKind": "service-page"
+  },
+  {
+   "id": "gj-sant-surdas",
+   "title": "Sant Surdas Yojana - Disability Pension, Gujarat",
+   "department": "Social Justice & Empowerment Department (Directorate of Social Defence), Gujarat",
+   "level": "State",
+   "state": "Gujarat",
+   "category": "Pension",
+   "mode": "online",
+   "brief": "A monthly pension of Rs.1,000 for persons with disabilities in Gujarat, paid straight into their bank account. In late 2025 the state lowered the disability needed from 80% to 60%, so many more people now qualify. Applications are made on the e-Samaj Kalyan portal, free of charge.",
+   "benefit": "Rs.1,000 a month",
+   "emoji": "♿",
+   "colorHex": "#6A1B9A",
+   "eligibility": [
+    "Permanent resident of Gujarat",
+    "Disability of 60% or more, as shown on the disability certificate or UDID card",
+    "Covers the disability types listed under the Rights of Persons with Disabilities Act",
+    "Check the portal for the current age and income conditions, which were relaxed recently"
+   ],
+   "documents": [
+    "Disability certificate or UDID card (60% or more)",
+    "Aadhaar card",
+    "Proof of residence in Gujarat",
+    "Bank passbook in the applicant's name",
+    "Passport-size photo",
+    "Income certificate or BPL card, if the portal asks for it"
+   ],
+   "applyUrl": "https://esamajkalyan.gujarat.gov.in/",
+   "portalUrl": "https://esamajkalyan.gujarat.gov.in/",
+   "applyKind": "service-login",
+   "portalName": "e-Samaj Kalyan portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Applicant's name",
+     "value": "Mehulkumar Bharatbhai Patel",
+     "hint": "As on Aadhaar and the disability certificate."
+    },
+    {
+     "label": "UDID / certificate number",
+     "value": "GJ0999919990000999",
+     "hint": "From the UDID card or the civil hospital certificate."
+    },
+    {
+     "label": "Type and percentage of disability",
+     "value": "Visual, 75%",
+     "hint": "Must be 60% or more."
+    },
+    {
+     "label": "Date of birth",
+     "value": "22-07-1990",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Address",
+     "value": "Ward 4, Dabhoi, Dist. Vadodara",
+     "hint": "Your Gujarat address."
+    },
+    {
+     "label": "Bank account and IFSC",
+     "value": "Bank of Baroda, 2999 0101 4545, BARB0DABHOI",
+     "hint": "The pension is paid here."
+    }
+   ],
+   "demoSteps": [
+    "Register on e-Samaj Kalyan with your mobile number and log in.",
+    "Choose Sant Surdas Yojana from the list of Social Defence schemes.",
+    "Fill in the form, upload the disability certificate, Aadhaar, residence proof and bank passbook, and submit. Note the application number.",
+    "The district Social Defence office checks it and sanctions the pension.",
+    "Rs.1,000 comes into your account every month; track the status on the portal."
+   ],
+   "helpline": "District Social Defence Officer",
+   "lastVerified": "December 2026"
   },
   {
    "id": "gj-kunvarbai",
@@ -16379,6 +18405,84 @@
    "lastVerified": "October 2026"
   },
   {
+   "id": "mp-seekho-kamao",
+   "title": "Mukhyamantri Seekho Kamao Yojana - Paid On-the-Job Training, Madhya Pradesh",
+   "department": "Technical Education, Skill Development & Employment Department, Madhya Pradesh",
+   "level": "State",
+   "state": "Madhya Pradesh",
+   "category": "Employment",
+   "mode": "online",
+   "brief": "Young people of Madhya Pradesh learn a job inside a real company for one year and get a monthly stipend from the state government while they learn. The stipend depends on your education - about Rs.8,000 a month for Class 12 pass, rising to about Rs.10,000 for graduates. Both candidates and companies register on the scheme portal; revised rules came out in June 2026.",
+   "benefit": "Stipend of about Rs.8,000 to Rs.10,000 a month during training",
+   "emoji": "🛠️",
+   "colorHex": "#FF6B35",
+   "eligibility": [
+    "Resident of Madhya Pradesh",
+    "Age 18 to 29 years",
+    "Class 12 pass, ITI pass, or higher (diploma or degree)",
+    "Not already in a job; check the portal for the current rules"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Samagra ID",
+    "MP domicile certificate",
+    "Mark sheets and certificates",
+    "Aadhaar-linked bank account"
+   ],
+   "applyUrl": "https://mmsky.mp.gov.in/",
+   "portalUrl": "https://mmsky.mp.gov.in/",
+   "applyKind": "registration",
+   "portalName": "Seekho Kamao Yojana portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Samagra ID",
+     "value": "999123456",
+     "hint": "Your family's Samagra ID."
+    },
+    {
+     "label": "Name",
+     "value": "Pooja Ahirwar",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Date of birth",
+     "value": "18-04-2003",
+     "hint": "Age 18 to 29."
+    },
+    {
+     "label": "Qualification",
+     "value": "B.Com, 2024",
+     "hint": "Class 12, ITI, diploma or degree."
+    },
+    {
+     "label": "Preferred course / job role",
+     "value": "Accounts assistant",
+     "hint": "Choose from the roles companies have posted."
+    },
+    {
+     "label": "Preferred district",
+     "value": "Sagar, Bhopal",
+     "hint": "Where you can go for training."
+    },
+    {
+     "label": "Bank account",
+     "value": "Bank of India, Sagar, Aadhaar-seeded",
+     "hint": "The stipend comes here."
+    }
+   ],
+   "demoSteps": [
+    "Register on the Seekho Kamao portal with your Samagra ID and Aadhaar and fill in your profile.",
+    "See the training places posted by companies and apply for the ones you want.",
+    "The company selects you; sign the training contract on the portal.",
+    "Train at the company for the set period, marking attendance as required.",
+    "The stipend comes into your bank account every month; at the end you get a certificate."
+   ],
+   "helpline": "District Employment Office",
+   "lastVerified": "December 2026"
+  },
+  {
    "id": "mp-ayushman-niramayam",
    "title": "Ayushman Bharat Niramayam (MP Ayushman Card)",
    "department": "State Health Agency (Deendayal Swasthya Suraksha Parishad), Public Health and Family Welfare Department, Madhya Pradesh",
@@ -17209,6 +19313,76 @@
    "lastVerified": "December 2026"
   },
   {
+   "id": "mh-annapurna",
+   "title": "Mukhyamantri Annapurna Yojana - 3 Free Gas Cylinders a Year, Maharashtra",
+   "department": "Food, Civil Supplies & Consumer Protection Department, Maharashtra",
+   "level": "State",
+   "state": "Maharashtra",
+   "category": "Utilities",
+   "mode": "offline",
+   "brief": "Three free 14.2 kg LPG refills a year for women of families covered by PM Ujjwala and for beneficiaries of the Majhi Ladki Bahin scheme. Only one woman per family (as per the ration card) gets it, and the gas connection must be in her own name. If the connection is in a man's name, she must first get it transferred to her name at the gas agency.",
+   "benefit": "3 free LPG refills a year",
+   "emoji": "🔥",
+   "colorHex": "#28A745",
+   "eligibility": [
+    "A woman who is a PM Ujjwala beneficiary, or a beneficiary of Mukhyamantri Majhi Ladki Bahin Yojana",
+    "Resident of Maharashtra",
+    "The LPG connection must be in her own name",
+    "Only one beneficiary per family, as per the ration card; only for 14.2 kg domestic cylinders"
+   ],
+   "documents": [
+    "LPG connection papers (consumer number) in the woman's name",
+    "Aadhaar card, linked to her bank account",
+    "Ration card",
+    "Ladki Bahin or Ujjwala beneficiary details"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://rcms.mahafood.gov.in/",
+   "portalName": "Mahafood (Food & Civil Supplies) portal",
+   "formUrl": "",
+   "submitAt": "Your LPG gas agency (distributor); for a name transfer, take Aadhaar and ration card to the same agency",
+   "demoFields": [
+    {
+     "label": "Consumer name",
+     "value": "Sushila Dnyaneshwar Pawar",
+     "hint": "The connection must be in her name."
+    },
+    {
+     "label": "LPG consumer number",
+     "value": "HP-9999123456",
+     "hint": "On the gas book or bill."
+    },
+    {
+     "label": "Aadhaar number",
+     "value": "9999 2222 3333",
+     "hint": "Linked to her bank account."
+    },
+    {
+     "label": "Ration card number",
+     "value": "27-999-12345678",
+     "hint": "Only one woman per ration card."
+    },
+    {
+     "label": "Scheme",
+     "value": "Majhi Ladki Bahin beneficiary",
+     "hint": "Or PM Ujjwala."
+    },
+    {
+     "label": "Bank account",
+     "value": "Bank of Maharashtra, Aadhaar-seeded",
+     "hint": "Any refill money is credited here."
+    }
+   ],
+   "demoSteps": [
+    "Check that the gas connection is in the woman's name; if not, transfer it at the gas agency.",
+    "Make sure Aadhaar is linked to the gas connection and to the bank account (e-KYC at the agency).",
+    "Book refills as usual; the scheme covers three refills in a year.",
+    "If the agency asks you to pay, the amount is credited back to your bank account under the scheme."
+   ],
+   "helpline": "Your LPG distributor; LPG emergency 1906",
+   "lastVerified": "December 2026"
+  },
+  {
    "id": "mh-lek-ladki",
    "title": "Lek Ladki Yojana",
    "department": "Women and Child Development Department, Government of Maharashtra (ICDS Commissionerate)",
@@ -17302,6 +19476,79 @@
     "If the family moves to another district, apply for the remaining instalments to the ICDS office of the new district."
    ],
    "helpline": "Your anganwadi sevika or the taluka CDPO office; 181 (women's helpline)",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "mh-magel-tyala",
+   "title": "Magel Tyala Saur Krushi Pump Yojana - Solar Pump for Farmers, Maharashtra",
+   "department": "Maharashtra State Electricity Distribution Co. Ltd (MSEDCL / Mahavitaran)",
+   "level": "State",
+   "state": "Maharashtra",
+   "category": "Agriculture",
+   "mode": "online",
+   "brief": "An off-grid solar water pump of 3, 5 or 7.5 HP for a farmer who has a well, borewell or other water source. The farmer pays only 10% of the cost (5% for SC and ST farmers) and the rest is paid by the government. Repairs and insurance are free for 5 years. Apply online on the Mahavitaran solar pump portal.",
+   "benefit": "Solar pump for only 10% of the cost (5% for SC/ST)",
+   "emoji": "☀️",
+   "colorHex": "#2E7D32",
+   "eligibility": [
+    "Farmer in Maharashtra with agricultural land and an assured water source (well, borewell, farm pond or river)",
+    "Has not already got a pump under the Atal or Mukhyamantri Saur Krushi Pump schemes",
+    "Pump size depends on the land: larger farms can take a bigger pump",
+    "The farmer must pay his or her share after the site survey"
+   ],
+   "documents": [
+    "7/12 extract with the water source recorded",
+    "Aadhaar card",
+    "Caste certificate, for SC or ST farmers",
+    "No-objection from co-owners, if the land is jointly owned",
+    "Bank passbook"
+   ],
+   "applyUrl": "https://www.mahadiscom.in/solar_MTSKPY/",
+   "portalUrl": "https://www.mahadiscom.in/solar_MTSKPY/scheme_info.php",
+   "applyKind": "form",
+   "portalName": "Mahavitaran solar pump portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Farmer's name",
+     "value": "Sandip Rambhau Jadhav",
+     "hint": "As on the 7/12."
+    },
+    {
+     "label": "Aadhaar number",
+     "value": "9999 5656 7878",
+     "hint": "Your own Aadhaar."
+    },
+    {
+     "label": "Survey / gat number",
+     "value": "Gat no. 145, Village Shirur, Dist. Beed",
+     "hint": "From the 7/12 extract."
+    },
+    {
+     "label": "Water source",
+     "value": "Borewell, 300 feet",
+     "hint": "The source must be shown on the 7/12."
+    },
+    {
+     "label": "Pump capacity",
+     "value": "5 HP",
+     "hint": "3, 5 or 7.5 HP, depending on your land."
+    },
+    {
+     "label": "Category",
+     "value": "General",
+     "hint": "SC and ST farmers pay 5% instead of 10%."
+    }
+   ],
+   "demoSteps": [
+    "Open the Magel Tyala solar pump portal and fill in the application with your 7/12 details.",
+    "Upload the documents and submit; note the beneficiary ID.",
+    "Mahavitaran surveys your field and sends a message asking you to pay your share.",
+    "Pay your 10% (or 5%) online and choose a vendor from the list.",
+    "The vendor installs the pump; repairs and insurance are free for 5 years."
+   ],
+   "helpline": "Mahavitaran toll-free 1800-212-3435 or 1912",
    "lastVerified": "December 2026"
   },
   {
@@ -25791,6 +28038,85 @@
    "lastVerified": "December 2026"
   },
   {
+   "id": "up-cm-yuva",
+   "title": "CM-YUVA - Mukhyamantri Yuva Udyami Vikas Abhiyan (Interest-Free Business Loan), Uttar Pradesh",
+   "department": "Directorate of Industries and Enterprise Promotion, MSME Department, Uttar Pradesh",
+   "level": "State",
+   "state": "Uttar Pradesh",
+   "category": "Business",
+   "mode": "online",
+   "brief": "An interest-free loan of up to Rs.5 lakh, with no guarantee, for young people of Uttar Pradesh who want to start an industry or service business. The government also gives 10% of the project cost as a margin-money grant. You need to be 21 to 40 years old, Class 8 pass and trained in a skill; if you have no training, you must take it on the CM YUVA app after the loan is sanctioned.",
+   "benefit": "Interest-free, guarantee-free loan up to Rs.5 lakh, plus 10% grant",
+   "emoji": "💼",
+   "colorHex": "#E65100",
+   "eligibility": [
+    "Resident of Uttar Pradesh, aged 21 to 40",
+    "Minimum Class 8 pass",
+    "Trained under Vishwakarma Shram Samman, ODOP, UP Skill Development Mission or similar, or holding a skill certificate, diploma or degree (else training after sanction)",
+    "Must not be a bank defaulter or taking another government loan-subsidy scheme for the same business"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Passport-size photo",
+    "Uttar Pradesh domicile certificate",
+    "Educational and skill / training certificates",
+    "Project report and bank details",
+    "Caste certificate, if applicable"
+   ],
+   "applyUrl": "https://msme.up.gov.in/Home/Scheme/cm-yuva",
+   "portalUrl": "https://msme.up.gov.in/",
+   "applyKind": "registration",
+   "portalName": "UP MSME portal - CM-YUVA",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Applicant's name",
+     "value": "Anil Kumar Maurya",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Date of birth",
+     "value": "11-11-1998",
+     "hint": "Age 21 to 40."
+    },
+    {
+     "label": "Education",
+     "value": "Class 12 pass; ITI Fitter",
+     "hint": "At least Class 8."
+    },
+    {
+     "label": "Training / skill certificate",
+     "value": "UPSDM - Refrigeration & AC repair, 2024",
+     "hint": "If none, you will be trained on the CM YUVA app after sanction."
+    },
+    {
+     "label": "Proposed business",
+     "value": "AC and refrigerator repair shop",
+     "hint": "Industry or service activity."
+    },
+    {
+     "label": "Project cost",
+     "value": "Rs.4,50,000",
+     "hint": "Up to Rs.5 lakh."
+    },
+    {
+     "label": "District and preferred bank",
+     "value": "Varanasi - Union Bank of India, Lanka branch",
+     "hint": "The bank that will give the loan."
+    }
+   ],
+   "demoSteps": [
+    "Open the CM-YUVA page on the UP MSME portal and register with Aadhaar and mobile number.",
+    "Fill in the form, upload documents and the project report, and submit.",
+    "The District Industries Centre checks the application and sends it to the bank.",
+    "The bank sanctions the interest-free loan; the 10% margin-money grant is added as per the rules.",
+    "Start the business and repay the principal in instalments; the government pays the interest."
+   ],
+   "helpline": "District Industries and Enterprise Promotion Centre (DIC) of your district",
+   "lastVerified": "December 2026"
+  },
+  {
    "id": "up-scholarship",
    "title": "UP Scholarship and fee reimbursement",
    "department": "Social Welfare Department, Government of Uttar Pradesh",
@@ -26814,6 +29140,78 @@
    "lastVerified": "September 2026",
    "portalUrl": "https://bhulekh.uk.gov.in/",
    "applyKind": "form"
+  },
+  {
+   "id": "uk-swarojgar",
+   "title": "Mukhyamantri Swarojgar Yojana 2.0 - Self-Employment Loan, Uttarakhand",
+   "department": "Department of Industries, Uttarakhand",
+   "level": "State",
+   "state": "Uttarakhand",
+   "category": "Business",
+   "mode": "online",
+   "brief": "A bank loan with a government subsidy for people of Uttarakhand who want to start a small manufacturing, service or trading business. Projects up to about Rs.25 lakh for manufacturing and Rs.10 lakh for service or trade are covered, and part of the cost is given as margin-money subsidy, more in hill and remote areas. Version 2.0 merged the old MSY and Nano scheme; ex-servicemen and Agniveers get an extra 5%.",
+   "benefit": "Bank loan with margin-money subsidy for a new business",
+   "emoji": "⛰️",
+   "colorHex": "#1565C0",
+   "eligibility": [
+    "Resident of Uttarakhand, aged 18 or above",
+    "Starting a new manufacturing, service or trading unit",
+    "Must not be a bank defaulter",
+    "Subsidy rate depends on the area (plains, hills, remote) and your category"
+   ],
+   "documents": [
+    "Aadhaar card and PAN card",
+    "Uttarakhand domicile (permanent residence) certificate",
+    "Project report",
+    "Caste or ex-serviceman certificate, if applicable",
+    "Bank passbook and photos"
+   ],
+   "applyUrl": "https://msy.uk.gov.in/",
+   "portalUrl": "https://msy.uk.gov.in/",
+   "applyKind": "registration",
+   "portalName": "Mukhyamantri Swarojgar Yojana portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Applicant's name",
+     "value": "Deepak Singh Negi",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Activity",
+     "value": "Homestay and local food outlet",
+     "hint": "Manufacturing, service or trading."
+    },
+    {
+     "label": "Location",
+     "value": "Village Chopta, Dist. Rudraprayag",
+     "hint": "Hill and remote areas get a higher subsidy."
+    },
+    {
+     "label": "Project cost",
+     "value": "Rs.8,00,000",
+     "hint": "Within the limit for your activity."
+    },
+    {
+     "label": "Category",
+     "value": "Ex-serviceman",
+     "hint": "Ex-servicemen and Agniveers get an extra 5%."
+    },
+    {
+     "label": "Preferred bank",
+     "value": "State Bank of India, Ukhimath",
+     "hint": "The branch that will lend."
+    }
+   ],
+   "demoSteps": [
+    "Register on the MSY portal, or visit the District Industries Centre for help.",
+    "Fill in the form, upload the project report and documents, and submit.",
+    "The District Industries Centre checks it and forwards it to the bank.",
+    "The bank sanctions the loan; the margin-money subsidy is adjusted in the loan after the unit is running."
+   ],
+   "helpline": "District Industries Centre (DIC) of your district",
+   "lastVerified": "December 2026"
   },
   {
    "id": "uk-atal-ayushman",

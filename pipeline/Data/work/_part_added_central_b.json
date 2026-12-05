@@ -1,0 +1,668 @@
+{
+ "schemes": [
+  {
+   "id": "jnvst-navodaya",
+   "title": "Jawahar Navodaya Vidyalaya Admission (JNVST Class 6)",
+   "department": "Navodaya Vidyalaya Samiti, Ministry of Education",
+   "level": "Central",
+   "state": "",
+   "category": "Education",
+   "mode": "online",
+   "brief": "Free residential schooling from Class 6 to Class 12 at the Navodaya Vidyalaya of your district, with books, uniform, food and hostel. Children studying in Class 5 sit a simple entrance test; three quarters of the seats are for children from village schools and at least a third go to girls. Registration is online and free, usually from June to August, and the test is held in winter. The 2027-28 round has closed; the next one opens around mid-2027.",
+   "benefit": "Free schooling, food and hostel from Class 6 to 12",
+   "emoji": "🏫",
+   "colorHex": "#2B52E0",
+   "eligibility": [
+    "Child studying in Class 5 in a government or recognised school in the same district",
+    "Age within the range given in that year's notice (about 10 to 12 years)",
+    "75% seats for children who studied Classes 3 to 5 in rural schools; at least one-third seats for girls; reserved seats for SC, ST, OBC and divyang children",
+    "A child can take the test only once"
+   ],
+   "documents": [
+    "Certificate from the head teacher of the Class 5 school (in the NVS format), with the child's photo",
+    "Photo of the child and signatures of the child and parent",
+    "Aadhaar card or residence certificate of the district",
+    "Caste and disability certificates, if claiming reservation"
+   ],
+   "applyUrl": "https://cbseitms.rcil.gov.in/nvs/",
+   "portalUrl": "https://navodaya.gov.in/",
+   "applyKind": "registration",
+   "portalName": "NVS JNVST admission portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Child's name",
+     "value": "Pooja Kumari",
+     "hint": "As in the school record."
+    },
+    {
+     "label": "Date of birth",
+     "value": "14-02-2016",
+     "hint": "Must fall in the dates given in the year's notice."
+    },
+    {
+     "label": "Parent's name",
+     "value": "Shankar Prasad",
+     "hint": "Father's or mother's name."
+    },
+    {
+     "label": "Class 5 school and district",
+     "value": "Govt. Primary School, Rampur, Dist. Nalanda",
+     "hint": "The district where the child studies in Class 5."
+    },
+    {
+     "label": "Rural / urban",
+     "value": "Rural (Classes 3, 4 and 5 in a village school)",
+     "hint": "Decides the rural quota."
+    },
+    {
+     "label": "Category",
+     "value": "OBC",
+     "hint": "General, OBC, SC or ST."
+    },
+    {
+     "label": "Medium of test",
+     "value": "Hindi",
+     "hint": "The language in which the child will write the test."
+    }
+   ],
+   "demoSteps": [
+    "Watch for the JNVST notice on navodaya.gov.in around June; registration is free.",
+    "Get the certificate from the Class 5 head teacher in the NVS format, with the child's photo.",
+    "Register on the admission portal, fill in the details, upload the photo, signatures and certificate, and submit. Note the registration number.",
+    "Download the admit card a few weeks before the test and take the child to the test centre.",
+    "Check the result on the NVS site; selected children report to the district's Navodaya Vidyalaya with documents for admission."
+   ],
+   "helpline": "The Principal of your district's Jawahar Navodaya Vidyalaya",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "naps-apprenticeship",
+   "title": "Apprenticeship with Stipend (NAPS) — for Class 10, 12 and ITI Pass Youth",
+   "department": "Ministry of Skill Development & Entrepreneurship",
+   "level": "Central",
+   "state": "",
+   "category": "Employment",
+   "mode": "online",
+   "brief": "Learn a trade on the job in a real company or factory for 6 months to 3 years, and get a monthly stipend while you learn. The company pays the stipend and the government shares part of it under the National Apprenticeship Promotion Scheme. At the end you get a national apprenticeship certificate that helps in getting a job. You register and apply to openings on the Apprenticeship India portal.",
+   "benefit": "Monthly stipend during on-the-job training, plus a national certificate",
+   "emoji": "🔧",
+   "colorHex": "#EF6C00",
+   "eligibility": [
+    "Age 14 or above (18 for hazardous trades)",
+    "Class 5 to 12 pass, ITI pass, or a graduate or diploma holder in a non-engineering stream, as the trade requires",
+    "Medically fit for the trade",
+    "Must not be doing another apprenticeship at the same time"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Mark sheets and certificates (Class 10, 12 or ITI)",
+    "Bank account linked to Aadhaar, for the stipend",
+    "Passport-size photo",
+    "Mobile number and e-mail"
+   ],
+   "applyUrl": "https://www.apprenticeshipindia.gov.in/candidate-registration",
+   "portalUrl": "https://www.apprenticeshipindia.gov.in/",
+   "applyKind": "registration",
+   "portalName": "Apprenticeship India portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Arjun Vasava",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Date of birth",
+     "value": "20-09-2006",
+     "hint": "At least 14 years old."
+    },
+    {
+     "label": "Highest qualification",
+     "value": "ITI - Electrician, 2025",
+     "hint": "Upload the certificate."
+    },
+    {
+     "label": "Preferred trade",
+     "value": "Electrician",
+     "hint": "Trades that match your qualification are shown."
+    },
+    {
+     "label": "Preferred locations",
+     "value": "Vadodara, Bharuch",
+     "hint": "Cities where you can go for training."
+    },
+    {
+     "label": "Bank account",
+     "value": "Bank of Baroda, 9999 0011 2233, BARB0VJBHAR",
+     "hint": "Aadhaar-linked, for the stipend."
+    },
+    {
+     "label": "Registration number",
+     "value": "A092025999999",
+     "hint": "Given after you register; keep it safe."
+    }
+   ],
+   "demoSteps": [
+    "Register on the Apprenticeship India portal with Aadhaar, mobile and e-mail, and complete your profile with your qualification.",
+    "Search the apprenticeship openings near you and apply; you can apply to several.",
+    "The company shortlists you and may call you for a test or interview, then sends an offer on the portal.",
+    "Accept the offer; an apprenticeship contract is made on the portal.",
+    "Train on the job and get the stipend in your bank account every month; at the end, pass the assessment to get the certificate."
+   ],
+   "helpline": "Regional Directorate of Skill Development and Entrepreneurship (RDSDE) of your state",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "nats-apprenticeship",
+   "title": "NATS — Paid Apprenticeship for Graduates and Diploma Holders",
+   "department": "Ministry of Education, through the Boards of Apprenticeship Training (BOAT / BOPT)",
+   "level": "Central",
+   "state": "",
+   "category": "Employment",
+   "mode": "online",
+   "brief": "A paid one-year training in a company, PSU or government office for young people who have finished a degree or diploma. From 1 April 2026 the minimum stipend is Rs.12,300 a month for graduates, Rs.10,900 for diploma holders and Rs.9,600 for vocational apprentices, and the government pays half of it straight to your bank. You get a certificate from the Government of India at the end.",
+   "benefit": "Stipend of Rs.9,600 to Rs.12,300 a month for up to one year",
+   "emoji": "🎓",
+   "colorHex": "#1565C0",
+   "eligibility": [
+    "Graduate (engineering, arts, science, commerce and others) or diploma holder, or a vocational certificate holder",
+    "Passed the course within the last few years (as given on the portal), and not already employed",
+    "Must not have done an apprenticeship earlier",
+    "Students in the final year can register in advance"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Degree or diploma certificate and mark sheets",
+    "Aadhaar-linked bank account",
+    "Passport-size photo",
+    "Mobile number and e-mail"
+   ],
+   "applyUrl": "https://nats.education.gov.in/student_register.php",
+   "portalUrl": "https://nats.education.gov.in/",
+   "applyKind": "registration",
+   "portalName": "NATS 2.0 portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Sneha Kulkarni",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Qualification",
+     "value": "B.Com, 2025",
+     "hint": "Your degree or diploma and passing year."
+    },
+    {
+     "label": "Institute",
+     "value": "Shivaji University, Kolhapur",
+     "hint": "Where you studied."
+    },
+    {
+     "label": "Preferred location",
+     "value": "Pune, Kolhapur",
+     "hint": "Where you can do the training."
+    },
+    {
+     "label": "Bank account and IFSC",
+     "value": "Bank of Maharashtra, 6999 1234 5678, MAHB0009999",
+     "hint": "Aadhaar-linked, for the government's share of the stipend."
+    },
+    {
+     "label": "Enrolment number",
+     "value": "WMHSGC000999",
+     "hint": "Given after your registration is approved."
+    }
+   ],
+   "demoSteps": [
+    "Register on the NATS portal as a student and fill in your education details; your institute or the Board approves it and you get an enrolment number.",
+    "Search apprenticeship openings and apply to the companies you like.",
+    "The company selects you and issues an offer; accept it on the portal and sign the contract.",
+    "Train for up to one year; the company pays its part of the stipend and the government pays half directly to your bank every month.",
+    "At the end, get the Certificate of Proficiency from the Government of India."
+   ],
+   "helpline": "Board of Apprenticeship Training of your region (Mumbai, Kolkata, Chennai or Kanpur)",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "ddu-gky",
+   "title": "DDU-GKY — Free Job Training with Placement for Village Youth",
+   "department": "Ministry of Rural Development, through State Rural Livelihood Missions",
+   "level": "Central",
+   "state": "",
+   "category": "Employment",
+   "mode": "online",
+   "brief": "Free skill training of 3 to 12 months for young people from poor village families, in trades such as retail, hospitality, healthcare, electrician, tailoring and computer work, followed by a job. Residential courses include free food and stay, and you get uniform, books and help after placement. Women, SC, ST and divyang candidates can join up to age 45.",
+   "benefit": "Free training, food and stay, and a job placement",
+   "emoji": "🧑‍🏭",
+   "colorHex": "#FF6B35",
+   "eligibility": [
+    "From a rural poor family (MGNREGA worker family, SECC-listed, BPL, Antyodaya or SHG family)",
+    "Age 15 to 35 years; up to 45 for women, SC, ST, divyang and other special groups",
+    "Literate; the course decides the minimum class",
+    "Willing to take a job after training, even outside the district"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Proof of being from a poor rural family (job card, BPL or ration card, or SHG membership)",
+    "Age proof and last mark sheet",
+    "Bank passbook",
+    "Passport-size photos"
+   ],
+   "applyUrl": "https://kaushalbharat.gov.in/candidate-registration",
+   "portalUrl": "https://kaushalbharat.gov.in/",
+   "applyKind": "registration",
+   "portalName": "Kaushal Bharat (Kaushal Panjee) portal",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Ravi Munda",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Date of birth",
+     "value": "03-01-2005",
+     "hint": "15 to 35 years (45 for special groups)."
+    },
+    {
+     "label": "Village, block, district",
+     "value": "Village Tamar, Block Tamar, Dist. Ranchi",
+     "hint": "Your home address."
+    },
+    {
+     "label": "Proof of poor family",
+     "value": "MGNREGA job card JH-01-999-001/123",
+     "hint": "Job card, ration card or SHG membership."
+    },
+    {
+     "label": "Education",
+     "value": "Class 10 pass",
+     "hint": "Your highest class."
+    },
+    {
+     "label": "Trades of interest",
+     "value": "Electrician, Mobile repair",
+     "hint": "Pick up to three."
+    },
+    {
+     "label": "Willing to relocate for job",
+     "value": "Yes",
+     "hint": "Many jobs are in cities."
+    }
+   ],
+   "demoSteps": [
+    "Register on the Kaushal Bharat portal, or at the block office or a village mobilisation camp run by the training agency.",
+    "Choose the trade; the training partner counsels you and checks your documents.",
+    "Join the free course; residential courses give free food and hostel.",
+    "Pass the final assessment to get the certificate.",
+    "Get placed in a job; the training partner follows up and gives post-placement support."
+   ],
+   "helpline": "Your block's Rural Livelihood Mission office",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "rseti-training",
+   "title": "RSETI — Free Self-Employment Training at Bank Institutes",
+   "department": "Ministry of Rural Development, run by lead banks in every district",
+   "level": "Central",
+   "state": "",
+   "category": "Employment",
+   "mode": "offline",
+   "brief": "Free short courses at the Rural Self Employment Training Institute (RSETI) of your district, run by a big bank such as SBI, Bank of Baroda or Canara Bank. Courses from 6 to 45 days teach tailoring, dairy, poultry, mushroom farming, beauty parlour, mobile repair, two-wheeler repair, photography and more. Food and stay are free during training, and afterwards the institute helps you get a bank loan to start your own work.",
+   "benefit": "Free residential training and help to get a bank loan",
+   "emoji": "🧵",
+   "colorHex": "#E65100",
+   "eligibility": [
+    "Age 18 to 45 years",
+    "Rural youth, with priority to poor families",
+    "Able to read and write; some courses need a minimum class",
+    "Interested in starting your own work rather than a job"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Ration card or BPL card",
+    "Passport-size photos",
+    "Educational certificate, if the course asks for it"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://www.nirdpr.org.in/",
+   "portalName": "NIRDPR (RSETI programme)",
+   "formUrl": "",
+   "submitAt": "The RSETI of your district (ask at any bank branch, the Lead District Manager or the block office for its address)",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Geeta Kumari",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Age",
+     "value": "26",
+     "hint": "18 to 45."
+    },
+    {
+     "label": "Address",
+     "value": "Village Sohsarai, Dist. Nalanda",
+     "hint": "Your home address."
+    },
+    {
+     "label": "Course wanted",
+     "value": "Women's tailoring (30 days)",
+     "hint": "Pick from the course calendar at the institute."
+    },
+    {
+     "label": "Family card",
+     "value": "BPL ration card",
+     "hint": "Poor families get priority."
+    },
+    {
+     "label": "Bank account",
+     "value": "Punjab National Bank, Sohsarai",
+     "hint": "Needed later for the loan."
+    }
+   ],
+   "demoSteps": [
+    "Visit the RSETI of your district, or ask the Lead District Manager or a bank branch for its course calendar.",
+    "Fill in the simple form for the course you want and attend the short selection interview.",
+    "Stay at the institute and complete the free training.",
+    "Get the certificate; the institute helps you prepare a plan and apply for a bank loan.",
+    "RSETI staff follow up for two years to help your business settle."
+   ],
+   "helpline": "Lead District Manager (LDM) of your district",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "artisan-pehchan-card",
+   "title": "Artisan Pehchan Card — Handicraft Artisan ID",
+   "department": "Office of the Development Commissioner (Handicrafts), Ministry of Textiles",
+   "level": "Central",
+   "state": "",
+   "category": "Identity",
+   "mode": "online",
+   "brief": "An identity card for handicraft artisans — potters, weavers of carpets, embroiderers, wood and stone carvers, metal workers, jewellery and toy makers and others. The card is needed for handicraft schemes: tool kits, training, credit, insurance, stalls at exhibitions and awards. Registration is free and done online with Aadhaar, after which the Handicrafts Service Centre verifies you.",
+   "benefit": "Free artisan ID that opens handicraft schemes and fairs",
+   "emoji": "🏺",
+   "colorHex": "#7B2FBE",
+   "eligibility": [
+    "Indian citizen aged 18 or above",
+    "Earns a living from a handicraft listed by the Development Commissioner (Handicrafts)",
+    "Must be verified by the Handicrafts Service Centre or a cluster agency"
+   ],
+   "documents": [
+    "Aadhaar card",
+    "Passport-size photo",
+    "Bank passbook",
+    "Photo of your craft work, if asked"
+   ],
+   "applyUrl": "https://indian.handicrafts.gov.in/en/users/new-artisans-registration",
+   "portalUrl": "https://indian.handicrafts.gov.in/",
+   "applyKind": "registration",
+   "portalName": "Indian Handicrafts — artisan registration",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Aadhaar number",
+     "value": "9999 2718 2818",
+     "hint": "Verified by OTP."
+    },
+    {
+     "label": "Name",
+     "value": "Abdul Rashid Khatri",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Craft",
+     "value": "Bandhani (tie and dye)",
+     "hint": "Choose your craft from the list."
+    },
+    {
+     "label": "Years in the craft",
+     "value": "18",
+     "hint": "How long you have been doing it."
+    },
+    {
+     "label": "Address",
+     "value": "Khatri Chowk, Bhuj, Dist. Kutch",
+     "hint": "Where you work."
+    },
+    {
+     "label": "Bank account",
+     "value": "Bank of Baroda, 5999 7777 1212",
+     "hint": "For scheme benefits."
+    }
+   ],
+   "demoSteps": [
+    "Open the artisan registration page and verify yourself with Aadhaar OTP.",
+    "Fill in your craft, experience, address and bank details and upload a photo.",
+    "The Handicrafts Service Centre of your area verifies you, sometimes with a visit.",
+    "Download the Pehchan card from the portal once approved, and use it to apply for handicraft schemes and fairs."
+   ],
+   "helpline": "Handicrafts Service Centre of your area",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "rashtriya-arogya-nidhi",
+   "title": "Rashtriya Arogya Nidhi — Money for Serious Illness Treatment",
+   "department": "Ministry of Health & Family Welfare",
+   "level": "Central",
+   "state": "",
+   "category": "Health",
+   "mode": "offline",
+   "brief": "One-time financial help for a poor patient with a life-threatening illness such as cancer, heart or kidney disease, being treated at a government super-specialty hospital. Help of up to Rs.15 lakh is given, and more for some rare diseases. The money is paid to the hospital, not to the patient, and the application goes through the hospital where you are being treated.",
+   "benefit": "Up to Rs.15 lakh for treatment at a government hospital",
+   "emoji": "🏥",
+   "colorHex": "#C62828",
+   "eligibility": [
+    "Patient from a family below the poverty line, as defined by the state",
+    "Suffering from a life-threatening disease",
+    "Treatment must be at a government super-specialty hospital or institute; private hospitals are not covered",
+    "Government and PSU employees are not eligible, and you must not be getting help for the same treatment from another scheme"
+   ],
+   "documents": [
+    "Application form, signed by the treating doctor and the Medical Superintendent",
+    "Income or BPL certificate",
+    "Ration card or Aadhaar as address proof",
+    "Cost estimate from the hospital",
+    "Patient's photographs"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://www.mohfw.gov.in/?q=en/Major-Programmes/poor-patients-financial-support",
+   "portalName": "Ministry of Health — financial support for poor patients",
+   "formUrl": "",
+   "submitAt": "The Medical Superintendent's office of the government hospital where the patient is being treated",
+   "demoFields": [
+    {
+     "label": "Patient's name",
+     "value": "Manoj Kumar Sahu",
+     "hint": "As on Aadhaar."
+    },
+    {
+     "label": "Disease",
+     "value": "Chronic kidney disease - kidney transplant needed",
+     "hint": "As written by the treating doctor."
+    },
+    {
+     "label": "Hospital",
+     "value": "AIIMS Raipur, Department of Nephrology",
+     "hint": "Must be a government super-specialty hospital."
+    },
+    {
+     "label": "Estimated cost",
+     "value": "Rs.6,50,000",
+     "hint": "From the hospital's estimate."
+    },
+    {
+     "label": "Family income / BPL",
+     "value": "BPL card no. CG-99-12345",
+     "hint": "Attach the certificate."
+    },
+    {
+     "label": "Other help received",
+     "value": "None",
+     "hint": "Help from another scheme for the same treatment rules you out."
+    }
+   ],
+   "demoSteps": [
+    "Ask the treating doctor or the hospital's social welfare officer for the Rashtriya Arogya Nidhi form.",
+    "Fill it in, attach the BPL or income certificate and photos, and get it signed by the doctor and the Medical Superintendent.",
+    "The hospital sends the application to the committee for approval.",
+    "Once approved, the money goes to the hospital and the treatment is given without you paying that amount."
+   ],
+   "helpline": "Social welfare officer or Medical Superintendent of your hospital",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "agniveer",
+   "title": "Agniveer — Join the Army, Navy or Air Force (Agnipath)",
+   "department": "Ministry of Defence",
+   "level": "Central",
+   "state": "",
+   "category": "Employment",
+   "mode": "online",
+   "brief": "Young men and women can join the armed forces as Agniveers for four years, with monthly pay starting at Rs.30,000 and a tax-free Seva Nidhi package of about Rs.10 lakh at the end. For the Army's 2026-27 recruitment the age limit is 17.5 to 22 years. In November 2026 the government approved changes letting many Agniveers serve longer and join the regular forces; check the latest notification. Registration is online, followed by a written test and a physical test.",
+   "benefit": "4-year service with Rs.30,000+ monthly pay and about Rs.10 lakh Seva Nidhi",
+   "emoji": "🎖️",
+   "colorHex": "#455A64",
+   "eligibility": [
+    "Unmarried Indian man or woman",
+    "Army 2026-27: age 17.5 to 22 years (Navy and Air Force give their own limits)",
+    "Class 10 pass for General Duty; Class 12 or other qualifications for technical and clerk posts",
+    "Must meet the physical and medical standards"
+   ],
+   "documents": [
+    "Class 10 and 12 mark sheets",
+    "Aadhaar card",
+    "Domicile and caste certificates",
+    "Character certificate from the village head or police",
+    "Passport-size photos",
+    "Bank passbook"
+   ],
+   "applyUrl": "https://joinindianarmy.nic.in/",
+   "portalUrl": "https://joinindianarmy.nic.in/",
+   "applyKind": "registration",
+   "portalName": "Join Indian Army (also joinindiannavy.gov.in and the IAF Agniveer Vayu site)",
+   "formUrl": "",
+   "submitAt": "",
+   "demoFields": [
+    {
+     "label": "Name",
+     "value": "Vikram Singh Rathore",
+     "hint": "As on the Class 10 certificate."
+    },
+    {
+     "label": "Date of birth",
+     "value": "15-08-2007",
+     "hint": "Must be within the age dates in the notification."
+    },
+    {
+     "label": "Category applied",
+     "value": "Agniveer General Duty",
+     "hint": "GD, Technical, Clerk/Store Keeper or Tradesman."
+    },
+    {
+     "label": "Class 10 marks",
+     "value": "68%",
+     "hint": "GD needs 45% overall and 33% in each subject."
+    },
+    {
+     "label": "Recruiting office",
+     "value": "ARO Jodhpur",
+     "hint": "Decided by your district."
+    },
+    {
+     "label": "Exam centre choice",
+     "value": "Jodhpur, Jaipur",
+     "hint": "For the online written test."
+    }
+   ],
+   "demoSteps": [
+    "Register on the Join Indian Army site when the yearly notification comes out (usually early in the year) and fill in the form.",
+    "Pay the exam fee and choose your exam centres.",
+    "Take the online common entrance exam.",
+    "If you pass, attend the recruitment rally for the physical test and medical check.",
+    "Selected candidates get a joining letter and report for training."
+   ],
+   "helpline": "Army Recruiting Office (ARO) of your area",
+   "lastVerified": "December 2026"
+  },
+  {
+   "id": "scss-senior-savings",
+   "title": "Senior Citizens Savings Scheme (SCSS)",
+   "department": "Department of Economic Affairs, Ministry of Finance — at post offices and banks",
+   "level": "Central",
+   "state": "",
+   "category": "Pension",
+   "mode": "offline",
+   "brief": "A safe government savings account for people aged 60 and above. You deposit a lump sum of Rs.1,000 to Rs.30 lakh for 5 years and get interest every three months; the rate is 8.2% a year for October to December 2026, and the rate you start with stays fixed for your 5 years. The account can be extended by 3 years. Open it at any post office or bank.",
+   "benefit": "8.2% a year interest, paid every three months",
+   "emoji": "💰",
+   "colorHex": "#5D4037",
+   "eligibility": [
+    "Age 60 or above",
+    "Retired civilian employees aged 55 to 60 can open it within one month of getting retirement money; retired defence personnel from age 50",
+    "Deposit from Rs.1,000 up to Rs.30 lakh in total, in multiples of Rs.1,000",
+    "Can be opened alone or jointly with your spouse"
+   ],
+   "documents": [
+    "Account opening form (Form A)",
+    "Aadhaar card and PAN card",
+    "Age proof",
+    "Passport-size photos",
+    "Savings account details for the interest"
+   ],
+   "applyUrl": "",
+   "portalUrl": "https://www.indiapost.gov.in/",
+   "portalName": "India Post",
+   "formUrl": "",
+   "submitAt": "Any post office, or a branch of a bank that offers SCSS (most public sector banks)",
+   "demoFields": [
+    {
+     "label": "Name of depositor",
+     "value": "Prabhakar Joshi",
+     "hint": "As on Aadhaar and PAN."
+    },
+    {
+     "label": "Date of birth",
+     "value": "10-10-1964",
+     "hint": "60 or above."
+    },
+    {
+     "label": "Single or joint",
+     "value": "Joint with wife, Sumati Joshi",
+     "hint": "Only with your spouse."
+    },
+    {
+     "label": "Amount deposited",
+     "value": "Rs.10,00,000",
+     "hint": "Rs.1,000 to Rs.30 lakh."
+    },
+    {
+     "label": "Interest to be credited to",
+     "value": "Post office savings account no. 0999123456",
+     "hint": "Interest comes every quarter."
+    },
+    {
+     "label": "Nominee",
+     "value": "Rahul Prabhakar Joshi (son)",
+     "hint": "Always add a nominee."
+    }
+   ],
+   "demoSteps": [
+    "Take Form A, Aadhaar, PAN and photos to the post office or bank.",
+    "Fill in the form and deposit the amount by cheque (cash only up to a small limit).",
+    "Get the passbook or account receipt.",
+    "Interest is credited to your savings account on the first working day of April, July, October and January.",
+    "After 5 years, close the account or extend it for 3 more years."
+   ],
+   "helpline": "India Post 1800-266-6868",
+   "lastVerified": "December 2026"
+  }
+ ]
+}
