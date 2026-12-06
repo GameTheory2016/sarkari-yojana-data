@@ -106,16 +106,21 @@ def ask(prompt):
                 GROUNDED += 1
             return "".join(p.get("text", "") for p in cand["content"]["parts"])
         except urllib.error.HTTPError as e:
-            msg = e.read()[:2000]
-            if SEARCH_OK and e.code in (400, 403) and re.search(rb"(?i)search|tool|ground", msg):
-                print("  Google Search is not available on this key; asking without it")
+            msg = e.read()
+            quota = sorted(set(re.findall(rb'"quotaId":\s*"([^"]+)"', msg)))
+            print(f"  Gemini HTTP {e.code} on {AU.MODEL} (try {attempt + 1})"
+                  + (f" quota: {b', '.join(quota).decode()}" if quota else f": {msg[:200]!r}"))
+            if SEARCH_OK and e.code in (400, 403, 429) and re.search(rb"(?i)search|ground", msg):
+                print("  Google Search is not available (or used up) on this key; asking without it")
                 SEARCH_OK = False
                 continue
-            if e.code == 404 or (e.code == 429 and (b"limit: 0" in msg or b"PerDay" in msg)):
+            if e.code in (404, 429):
+                # Retired, or this model's free quota is used up (per day or
+                # per minute): every model has its own, so move on rather than
+                # wait. When none is left, the run ends quickly.
                 AU.MODEL = AU.next_model(AU.MODEL) or "none"
-                print(f"  Gemini HTTP {e.code}; switching to {AU.MODEL}")
+                print(f"  switching to {AU.MODEL}")
                 continue
-            print(f"  Gemini HTTP {e.code} on {AU.MODEL} (try {attempt + 1}): {msg[:200]!r}")
             if e.code in (500, 503) and attempt >= 1:
                 # Busy for a while: another model has its own capacity.
                 AU.MODEL = AU.next_model(AU.MODEL) or "none"
