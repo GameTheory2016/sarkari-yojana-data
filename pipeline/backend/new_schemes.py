@@ -110,8 +110,11 @@ def ask(prompt):
             quota = sorted(set(re.findall(rb'"quotaId":\s*"([^"]+)"', msg)))
             print(f"  Gemini HTTP {e.code} on {AU.MODEL} (try {attempt + 1})"
                   + (f" quota: {b', '.join(quota).decode()}" if quota else f": {msg[:200]!r}"))
-            if SEARCH_OK and e.code in (400, 403, 429) and re.search(rb"(?i)search|ground", msg):
-                print("  Google Search is not available (or used up) on this key; asking without it")
+            if SEARCH_OK and e.code in (400, 403, 429):
+                # Search grounding has its own quota, which is zero on many
+                # free keys, and the error then reads like an ordinary quota
+                # error. Ask the same model again without it before moving on.
+                print("  asking again without Google Search")
                 SEARCH_OK = False
                 continue
             if e.code in (404, 429):
