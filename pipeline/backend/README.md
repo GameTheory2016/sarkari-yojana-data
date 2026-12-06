@@ -138,12 +138,16 @@ no money.
 ## New schemes every 3 months
 
 `.github/workflows/new_schemes.yml` runs `backend/new_schemes.py find` at
-14:30 India time on the 10th of January, April, July and October. Gemini, with
-Google Search when the free key allows it, looks for schemes the app does not
-have, and for ones that were renamed, changed or ended. Each new scheme is
-drafted as a full record and must pass the same checks as
-`Data/merge_schemes.py`, with an official government link, before it is
-offered. The list is saved in `backend/proposals/YYYY-MM.json` and opened as a
+14:30 India time on the 10th of January, April, July and October. It reads the
+last four months of Google News headlines about government schemes (one search
+for the Centre and one per state, free and keyless), and Gemini picks out the
+schemes the app does not have, and the ones that were renamed, changed or
+ended. For each new scheme it reads news articles (Bing News RSS gives their
+direct links) and Gemini drafts a record from that text only. A draft is
+dropped if an amount in it is not in the articles, if a link is not in the
+articles or is not a government site, or if it fails the checks of
+`Data/merge_schemes.py`. The free Gemini key has no Google Search, which is
+why the news is fetched by the script. The list is saved in `backend/proposals/YYYY-MM.json` and opened as a
 GitHub issue labelled `new-schemes`; GitHub e-mails the owner.
 
 The owner replies to the e-mail, or comments on the issue, with `apply 1 3` or

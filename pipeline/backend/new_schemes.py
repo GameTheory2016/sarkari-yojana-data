@@ -6,11 +6,16 @@
     python3 backend/new_schemes.py apply --proposal backend/proposals/2027-01.json --numbers "1 3"
     python3 backend/new_schemes.py apply --proposal ... --comment-env COMMENT   # numbers from a reply
 
-`find` asks Gemini (free tier, with Google Search when the key allows it) for
-schemes that are missing from the app, or that were renamed, changed or ended.
-Every new scheme is drafted as a full record and checked against the same rules
-as Data/merge_schemes.py before it is offered, so nothing the owner approves
-can break the data. The result is saved as a proposal file plus the text of a
+`find` reads recent Indian news headlines about government schemes (Google
+News RSS, free and keyless), asks Gemini (free tier) which of them announce a
+scheme the app does not have, or say one of ours was renamed, changed or ended,
+then fetches news articles about each new scheme (Bing News RSS gives their
+direct links) and has Gemini draft a record from that article text only. A
+draft whose amounts are not in the articles, or that has no official
+government link, is dropped. Every draft is also checked against the same rules
+as Data/merge_schemes.py, so nothing the owner approves can break the data.
+The free Gemini key has no Google Search, which is why the news is fetched
+here instead. The result is saved as a proposal file plus the text of a
 GitHub issue; the workflow opens the issue, and GitHub e-mails the owner.
 
 `apply` adds the approved records to Data/work/_part_added_auto.json. It is
@@ -39,7 +44,7 @@ CATEGORIES = ["Agriculture", "Health", "Education", "Women", "Housing", "Employm
 MAX_NEW = 20            # keep one issue readable
 MAX_PER_REGION = 6
 STATES_PER_ASK = 4
-SEARCH_OK = True        # turned off if the key cannot use Google Search
+SEARCH_OK = os.environ.get("NEW_SCHEMES_SEARCH") == "1"   # paid keys only
 GROUNDED = 0
 REQUESTS = 0
 MAX_REQUESTS = int(os.environ.get("NEW_SCHEMES_MAX_REQUESTS", "60"))
@@ -99,12 +104,17 @@ def ask(prompt):
             data=json.dumps(body).encode(),
             headers={"Content-Type": "application/json", "x-goog-api-key": AU.KEY})
         try:
-            with urllib.request.urlopen(req, timeout=180) as r:
+            with urllib.request.urlopen(req, timeout=300) as r:
                 data = json.load(r)
             cand = data["candidates"][0]
             if (cand.get("groundingMetadata") or {}).get("groundingChunks"):
                 GROUNDED += 1
-            return "".join(p.get("text", "") for p in cand["content"]["parts"])
+            text = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", [])
+                           if not p.get("thought"))
+            if not text.strip():
+                print(f"  empty answer from {AU.MODEL} (finishReason {cand.get('finishReason')})")
+                continue
+            return text
         except urllib.error.HTTPError as e:
             msg = e.read()
             quota = sorted(set(re.findall(rb'"quotaId":\s*"([^"]+)"', msg)))
@@ -135,6 +145,10 @@ def ask(prompt):
             return None
         except Exception as e:
             print(f"  Gemini failed on {AU.MODEL} (try {attempt + 1}): {e!r}")
+            if attempt >= 1:
+                # Two slow answers in a row: this model is overloaded.
+                AU.MODEL = AU.next_model(AU.MODEL) or "none"
+                print(f"  switching to {AU.MODEL}")
             time.sleep(15)
         finally:
             time.sleep(7)
@@ -230,7 +244,7 @@ def problems(r, states, hosts):
         u = r.get(k, "")
         if u and not official(u, hosts):
             out.append(f"{k} is not an official government address: {u}")
-    if not (r.get("applyUrl") or r.get("portalUrl")):
+    if r.get("mode") == "online" and not (r.get("applyUrl") or r.get("portalUrl")):
         out.append("no official link at all")
     for k, lo in (("eligibility", 2), ("documents", 3), ("demoSteps", 3)):
         if not isinstance(r.get(k), list) or len(r[k]) < lo:
@@ -243,68 +257,145 @@ def problems(r, states, hosts):
 
 # ---- find ------------------------------------------------------------------
 
-FIND = """Today is {today}. You help keep a free phone app accurate. The app explains Indian
-government schemes that ORDINARY CITIZENS can apply for (money, pensions, health cards,
-scholarships, loans, subsidies, ID cards), in plain words.
+# ---- news ------------------------------------------------------------------
 
-Region: {region}
+NEWS_DAYS = int(os.environ.get("NEW_SCHEMES_NEWS_DAYS", "120"))
+CENTRAL_QUERIES = [
+    "new government scheme launched apply online India",
+    "yojana launched apply online portal",
+    "Union Cabinet approves new scheme beneficiaries",
+    "PIB scheme launched registration beneficiaries",
+    "central scheme renamed OR discontinued OR extended",
+]
+STATE_QUERY = '"{state}" government new scheme launched apply'
 
-Use Google Search and prefer official sources (gov.in, nic.in, PIB, the state government's
-own sites, myscheme.gov.in). Find:
-1. "new": schemes in this region that a citizen can apply for today and that are NOT in our
-   list below. Give priority to schemes launched, renamed or reopened since {since}, then to
-   important long-running schemes we are missing. Up to {per} schemes. Skip schemes that
-   are only announced and cannot be applied for yet, schemes for companies or governments
-   only, and anything whose official page you cannot find.
-2. "changed": schemes in our list that were renamed, or whose amount or rules changed
-   since {since}.
-3. "ended": schemes in our list that were closed or replaced.
 
-OUR LIST (id: title - benefit):
+def get(url, timeout=30):
+    if FAKE:
+        return b""
+    cmd = ["curl", "-sL", "--max-time", str(timeout), "-A", AU.UA, url]
+    try:
+        return subprocess.run(cmd, capture_output=True, timeout=timeout + 15).stdout
+    except subprocess.TimeoutExpired:
+        return b""
+
+
+def rss_items(xml):
+    import email.utils
+    import xml.etree.ElementTree as ET
+    try:
+        root = ET.fromstring(xml)
+    except ET.ParseError:
+        return []
+    out = []
+    for it in root.iter("item"):
+        d = it.findtext("pubDate") or ""
+        try:
+            day = email.utils.parsedate_to_datetime(d).date()
+        except (TypeError, ValueError):
+            day = None
+        src = it.find("source")
+        out.append({"title": (it.findtext("title") or "").strip(), "link": it.findtext("link") or "",
+                    "date": day.isoformat() if day else "", "source": src.text if src is not None else ""})
+    return out
+
+
+def headlines(query):
+    """Recent headlines from Google News for one query."""
+    if FAKE:
+        return load(os.path.join(FAKE, "news.json"), {}).get(query, [])
+    import urllib.parse as up
+    url = "https://news.google.com/rss/search?" + up.urlencode(
+        {"q": f"{query} when:{NEWS_DAYS}d", "hl": "en-IN", "gl": "IN", "ceid": "IN:en"})
+    time.sleep(2)
+    return rss_items(get(url))
+
+
+def article_links(query, n=3):
+    """Direct article links from Bing News (Google News links need a browser)."""
+    if FAKE:
+        return load(os.path.join(FAKE, "bing.json"), {}).get(query, [])[:n]
+    import urllib.parse as up
+    time.sleep(2)
+    links = []
+    for it in rss_items(get("https://www.bing.com/news/search?" + up.urlencode(
+            {"q": query, "format": "rss", "mkt": "en-IN"}))):
+        real = up.parse_qs(up.urlparse(it["link"]).query).get("url", [""])[0]
+        if real.startswith("http") and real not in links:
+            links.append(real)
+    return links[:n]
+
+
+def article_text(url):
+    if FAKE:
+        p = os.path.join(FAKE, "article.txt")
+        return open(p, encoding="utf-8").read() if os.path.exists(p) else ""
+    return AU.fetch_text(url)[:12000]
+
+
+CLASSIFY = """Today is {today}. You help keep a free phone app accurate. The app explains Indian
+government schemes that ORDINARY CITIZENS can apply for (cash help, pensions, health cards,
+scholarships, loans, subsidies, free services, ID cards).
+
+Below are news headlines from the last few months about {region}, numbered, and the schemes our
+app already lists for it.
+
+1. "new": headlines that announce a scheme for citizens which is NOT in our list (launched,
+   opened for applications, or a big scheme we are missing). Give its official name.
+   Skip events, statistics, schemes only for companies or officials, and our own schemes.
+2. "changed": headlines saying one of OUR schemes was renamed or its amount or rules changed.
+3. "ended": headlines saying one of OUR schemes was closed or replaced.
+Use only what the headlines say. If unsure, leave it out.
+
+OUR LIST (id: title):
 {ours}
 
+HEADLINES:
+{heads}
+
 Answer only with JSON inside ```json fences:
-{{"new": [{{"name": "...", "state": "exact state name, or empty for a Central scheme",
-  "gives": "what it gives, with the amount", "who": "who can apply",
-  "official_url": "official page", "why": "launched / renamed / missing", "sources": ["url"]}}],
- "changed": [{{"id": "our id", "change": "what changed, with the new name or amount", "source": "url"}}],
- "ended": [{{"id": "our id", "evidence": "short reason", "source": "url"}}]}}
+{{"new": [{{"name": "...", "state": "exact state name from the region, or empty for a Central scheme",
+  "headlines": [1, 2]}}],
+ "changed": [{{"id": "our id", "change": "what changed", "headline": 3}}],
+ "ended": [{{"id": "our id", "evidence": "short reason", "headline": 4}}]}}
 """
 
 DRAFT = """Write one record for a phone app that explains Indian government schemes to ordinary
-citizens, many elderly or with little schooling. Use Google Search and the official page to get
-every fact right as of {today}. If a fact cannot be confirmed, leave it out rather than guess.
+citizens, many elderly or with little schooling. Today is {today}.
 
 Scheme: {name}
 Region: {region}
-Notes from the search: {notes}
+
+Use ONLY facts stated in the SOURCE TEXT below (news articles about this scheme). Do not add
+amounts, ages, income limits, dates or links that are not in it; where the text is silent, write
+the step in general words ("at the office named in the official notice") instead of guessing.
 
 Rules:
-- Plain, short English. State amounts exactly ("Rs.1,000 a month"). No slogans.
+- Plain, short English. State amounts exactly as the text gives them ("Rs.1,000 a month").
 - "level": "Central" or "State"; "state": {state_rule}.
 - "category": one of {cats}.
-- "mode": "online" if a citizen applies on a website (fill "applyUrl" with the official apply or
-  login page, "portalName", and "applyKind": "form", "service-login", "registration" or
-  "service-page"); "offline" if the form is handed in at an office (fill "submitAt" with the
-  office, leave "applyUrl" empty, optionally "formUrl" for an official form PDF).
-- Every URL must be an official government address you found. Never an aggregator, news or
-  blog site, and never an invented address. Put the scheme's official home page in "portalUrl".
-- "eligibility": 3 to 6 short lines with real age, income and land limits.
-- "documents": 4 to 8 items the department actually asks for.
-- "demoFields": 6 to 10 entries mirroring the real form's box labels, each with "label",
-  "value" (an invented example person; Aadhaar like "9999 1234 5678") and "hint" (what to write).
-- "demoSteps": 4 to 7 steps covering the whole journey, up to when the money or card arrives.
-- "brief": 2 to 4 sentences: what it gives, who it is for, how to apply. Mention an old name if
-  it was renamed.
-- "benefit": one short line. "helpline": a phone number or office, only if confirmed.
-- "emoji": one emoji. Also give "summary_gu": the brief in one simple Gujarati sentence.
+- "mode": "online" only if the text names the official website to apply on (put it in "applyUrl"
+  and "portalUrl", with "portalName" and "applyKind": "form", "service-login", "registration" or
+  "service-page"). Otherwise "offline", with "submitAt" set to the office the text names.
+- A URL may be used only if it appears in the source text and is a government site. Never a news,
+  blog or aggregator site. Put the official site, if the text gives one, in "portalUrl".
+- "eligibility": 2 to 6 short lines; "documents": 3 to 8 items (common ones such as Aadhaar card,
+  bank passbook and photo are fine when the text gives none); "demoFields": 6 to 8 entries for a
+  sample form, each with "label", "value" (an invented person; Aadhaar like "9999 1234 5678") and
+  "hint"; "demoSteps": 3 to 6 steps.
+- "brief": 2 to 4 sentences: what it gives, who it is for, how to apply. "benefit": one short line.
+- "helpline": only if the text gives one. "emoji": one emoji.
+- Also "summary_gu": the brief in one simple Gujarati sentence.
 
 Example of the style (another scheme):
 {example}
 
+SOURCE TEXT:
+{source}
+
 Answer only with the JSON object inside ```json fences, with keys: title, department, level,
 state, category, mode, brief, benefit, emoji, eligibility, documents, applyUrl, portalUrl,
-applyKind, portalName, formUrl, submitAt, demoFields, demoSteps, helpline, summary_gu, sources.
+applyKind, portalName, formUrl, submitAt, demoFields, demoSteps, helpline, summary_gu.
 """
 
 
@@ -325,31 +416,62 @@ def find(dry):
     prefix = {}
     for r in records:
         if r.get("state"):
-            prefix.setdefault(r["state"], {}).setdefault(r["id"].split("-")[0], 0)
-            prefix[r["state"]][r["id"].split("-")[0]] += 1
+            c = prefix.setdefault(r["state"], {})
+            c[r["id"].split("-")[0]] = c.get(r["id"].split("-")[0], 0) + 1
     prefix = {s: max(c, key=c.get) for s, c in prefix.items()}
     hosts = allowed_hosts(records)
     seen = load(SEEN, {"names": []})
     today = datetime.date.today()
-    first = not glob.glob(os.path.join(PROPOSALS, "*.json"))
-    since = (today - datetime.timedelta(days=365 if first else 120)).strftime("%B %Y")
+    since = (today - datetime.timedelta(days=NEWS_DAYS)).isoformat()
 
-    regions = [("Central government (all of India)", [""])]
+    # 1. Headlines, by region.
+    news, seen_titles = {}, set()
+    def add(region, items):
+        for it in items:
+            t = it["title"]
+            if t and t not in seen_titles and (not it["date"] or it["date"] >= since):
+                seen_titles.add(t)
+                news.setdefault(region, []).append(it)
+    for q in CENTRAL_QUERIES:
+        add("", headlines(q))
+    for st in states:
+        add(st, headlines(STATE_QUERY.format(state=st)))
+    # Keep the headlines that sound like a scheme for citizens, newest first,
+    # so every state in a group gets room in one question.
+    word = re.compile(r"(?i)scheme|yojana|yojna|launch|apply|portal|registration|benefit|pension|"
+                      r"insurance|scholarship|subsid|loan|card|allowance|assistance|stipend|free|"
+                      r"cash|incentive|renamed|scrapped|discontinued")
+    for region in news:
+        keep = sorted((h for h in news[region] if word.search(h["title"])),
+                      key=lambda h: h["date"], reverse=True)
+        news[region] = keep[:40 if region == "" else 20]
+    total = sum(len(v) for v in news.values())
+    print(f"headlines: {total} ({len(news.get('', []))} central)")
+    if not total:
+        print("no headlines could be read; no list this time")
+        return 2
+
+    # 2. Which headlines are about schemes we lack, or about ours changing.
+    groups = [("Central government (all of India)", [""])]
     for i in range(0, len(states), STATES_PER_ASK):
-        grp = states[i:i + STATES_PER_ASK]
-        regions.append(("State governments of " + ", ".join(grp), grp))
-
+        groups.append(("State governments of " + ", ".join(states[i:i + STATES_PER_ASK]),
+                       states[i:i + STATES_PER_ASK]))
     found, changed, ended, failed = [], [], [], []
-    for label, grp in regions:
-        ours = "\n".join(f"{r['id']}: {r['title']} - {r.get('benefit', '')[:70]}"
-                         for r in records if (r.get("state") or "") in grp)
-        print(f"asking: {label}")
-        ans = ask_json(FIND.format(today=today.strftime("%d %B %Y"), region=label,
-                                         since=since, per=MAX_PER_REGION, ours=ours))
+    for label, grp in groups:
+        heads = [h for st in grp for h in news.get(st, [])][:80]
+        if not heads:
+            continue
+        ours = "\n".join(f"{r['id']}: {r['title']}" for r in records if (r.get("state") or "") in grp)
+        listing = "\n".join(f"{i + 1}. {h['title']} ({h['source']}, {h['date']})" for i, h in enumerate(heads))
+        print(f"asking: {label} ({len(heads)} headlines)")
+        ans = ask_json(CLASSIFY.format(today=today.strftime("%d %B %Y"), region=label,
+                                       ours=ours, heads=listing))
         if not isinstance(ans, dict):
             print("  no usable answer")
             failed.append(label)
             continue
+        def pick(nums):
+            return [heads[n - 1] for n in nums if isinstance(n, int) and 0 < n <= len(heads)]
         for c in (ans.get("new") or [])[:MAX_PER_REGION]:
             st = (c.get("state") or "").strip()
             if grp == [""]:
@@ -364,34 +486,49 @@ def find(dry):
                 continue
             if any(similar(name, n) for n in seen["names"]) or any(similar(name, f["name"]) for f in found):
                 continue
-            c["name"], c["state"] = name, st
-            found.append(c)
+            found.append({"name": name, "state": st, "heads": pick(c.get("headlines") or [])})
         for c in ans.get("changed") or []:
             if c.get("id") in by_id:
-                changed.append(c)
+                h = pick([c.get("headline")])
+                changed.append({"id": c["id"], "change": c.get("change", ""),
+                                "source": h[0]["title"] if h else ""})
         for c in ans.get("ended") or []:
             if c.get("id") in by_id:
-                ended.append(c)
+                h = pick([c.get("headline")])
+                ended.append({"id": c["id"], "evidence": c.get("evidence", ""),
+                              "source": h[0]["title"] if h else ""})
+    if len(failed) == len(groups):
+        # Not one answer: say so loudly (the workflow fails and GitHub
+        # e-mails the owner) rather than open an issue that says "nothing new".
+        print("Gemini gave no usable answer for any region; no list this time")
+        return 2
 
+    # 3. Draft each new scheme from articles about it.
     items, rejected = [], []
     for c in found[:MAX_NEW]:
         st = c["state"]
-        example = next((r for r in records if r.get("category") and r.get("demoFields")
-                        and (r.get("state") or "") == st), records[0])
+        region = st or "Central government (all of India)"
+        links = article_links(f'"{c["name"]}" {st or "India"} scheme')
+        texts = [(u, article_text(u)) for u in links]
+        texts = [(u, t) for u, t in texts if len(t) > 400]
+        if not texts:
+            rejected.append((c["name"], st, "no news article could be read"))
+            continue
+        source = "\n\n".join(f"[{u}]\n{t}" for u, t in texts)
+        example = next((r for r in records if r.get("demoFields") and (r.get("state") or "") == st),
+                       records[0])
         ex = {k: example.get(k) for k in ("title", "brief", "benefit", "eligibility", "documents",
                                            "demoFields", "demoSteps")}
-        print(f"drafting: {c['name']}")
+        print(f"drafting: {c['name']} ({len(texts)} articles)")
         rec = ask_json(DRAFT.format(
-            today=today.strftime("%d %B %Y"), name=c["name"],
-            region=st or "Central government (all of India)",
-            notes=json.dumps(c, ensure_ascii=False),
-            state_rule=f'exactly "{st}"' if st else 'empty ""',
-            cats=", ".join(CATEGORIES), example=json.dumps(ex, ensure_ascii=False, indent=1)))
+            today=today.strftime("%d %B %Y"), name=c["name"], region=region,
+            state_rule=f'exactly "{st}"' if st else 'empty ""', cats=", ".join(CATEGORIES),
+            example=json.dumps(ex, ensure_ascii=False, indent=1), source=source[:30000]))
         if not isinstance(rec, dict):
             rejected.append((c["name"], st, "no usable draft"))
             continue
         summary_gu = rec.pop("summary_gu", "")
-        sources = rec.pop("sources", []) or c.get("sources") or []
+        rec.pop("sources", None)
         rec["level"] = "State" if st else "Central"
         rec["state"] = st
         base = re.sub(r"[^a-z0-9]+", "-", norm_name(rec.get("title") or c["name"])).strip("-")[:40] or "scheme"
@@ -400,7 +537,7 @@ def find(dry):
         while rid in by_id or any(it["record"]["id"] == rid for it in items):
             rid, n = f"{first_id}-{n}", n + 1
         rec["id"] = rid
-        rec.setdefault("emoji", "\U0001F4CB")
+        rec["emoji"] = rec.get("emoji") or "\U0001F4CB"
         rec["colorHex"] = {"Agriculture": "#2E7D32", "Health": "#C62828", "Education": "#2B52E0",
                            "Women": "#AD1457", "Housing": "#FF6B35", "Employment": "#E65100",
                            "Pension": "#5D4037", "Identity": "#0097A7", "Utilities": "#28A745",
@@ -408,23 +545,31 @@ def find(dry):
         rec["lastVerified"] = today.strftime("%B %Y")
         for k in ("applyUrl", "formUrl", "submitAt", "portalName", "helpline", "portalUrl"):
             rec[k] = rec.get(k) or ""
-        if rec["mode"] == "offline":
+        if rec.get("mode") == "offline":
             rec["applyUrl"] = ""
+        # The facts must come from the articles: every link, and every amount
+        # in the lines a citizen reads first.
+        src_n = AU.norm(source)
+        for k in ("applyUrl", "portalUrl", "formUrl"):
+            if rec[k] and host(rec[k]) not in src_n:
+                rec[k] = ""
+        if rec.get("mode") == "online" and not rec["applyUrl"]:
+            rec["mode"] = "offline"
+            rec["submitAt"] = rec["submitAt"] or "The office named in the official notice of this scheme"
+        missing = AU.numbers(rec.get("brief", "") + " " + rec.get("benefit", "")) - AU.numbers(source)
         bad = problems(rec, states, hosts)
+        if missing:
+            bad.insert(0, "amounts not found in the articles: " + ", ".join(sorted(missing)[:4]))
         if bad:
             rejected.append((c["name"], st, "; ".join(bad[:3])))
             continue
         link = rec.get("applyUrl") or rec.get("portalUrl")
         items.append({"n": len(items) + 1, "record": rec, "summary_gu": summary_gu,
-                      "sources": sources[:4], "link_check": url_status(link)})
+                      "sources": [u for u, _ in texts][:3], "link_check": url_status(link)})
 
-    if len(failed) == len(regions):
-        # Not one answer: say so loudly (the workflow fails and GitHub
-        # e-mails the owner) rather than open an issue that says "nothing new".
-        print("Gemini gave no usable answer for any region; no list this time")
-        return 2
     month = today.strftime("%Y-%m")
-    prop = {"failed_regions": failed, "created": today.isoformat(), "model": AU.MODEL, "search_used": SEARCH_OK and GROUNDED > 0,
+    prop = {"failed_regions": failed, "created": today.isoformat(), "model": AU.MODEL,
+            "news_headlines": total,
             "grounded_answers": GROUNDED, "requests": REQUESTS, "items": items,
             "changed": changed, "ended": ended,
             "rejected": [dict(name=a, state=b, why=c) for a, b, c in rejected],
@@ -455,15 +600,18 @@ def issue_body(prop, rel, by_id):
          "Je number nahi lakho e app ma nahi jaay. Umeraya pachhi ahiya ✅ no jawab aavshe;",
          "app ma e ek divas ma, ane biji bhasha ma 2–7 divas ma dekhashe.",
          ""]
-    if not prop["search_used"]:
-        L += ["> ⚠️ Aa vakhte Google Search chalu na hatu, etle list AI ni jaankari parthi chhe. "
-              "Darek link kholi ne tapasjo.", ""]
+    if prop.get("news_headlines"):
+        L += [f"Aa list chhella 4 mahina na {prop['news_headlines']} samachar parthi bani chhe. "
+              "Darek yojana ni vigat e samachar ma lakhelu hoy etli j chhe; "
+              "link kholi ne ek vaar joi lejo.", ""]
     if prop.get("failed_regions"):
         L += ["> ⚠️ Aa bhaag mate AI e jawab na aapyo, etle tyani yojanao aa list ma nathi: "
               + "; ".join(prop["failed_regions"]), ""]
     L += [f"## Navi yojanao ({len(prop['items'])})", ""]
     if not prop["items"] and not prop.get("failed_regions"):
-        L += ["Aa vakhte kai navu na malyu — badhu app ma chhe. 👍", ""]
+        L += (["Aa vakhte pakki vigat vali navi yojana na mali. Samachar ma dekhaayeli yojanao "
+               "niche \"nakki na thai shakya\" ma chhe; joie to Claude ne kaho, e tapasi ne umershe.", ""]
+              if prop["rejected"] else ["Aa vakhte kai navu na malyu — badhu app ma chhe. 👍", ""])
     for it in prop["items"]:
         r = it["record"]
         where = r["state"] or "Central (aakha India mate)"
@@ -473,7 +621,7 @@ def issue_body(prop, rel, by_id):
             L += [f"> {it['summary_gu']}"]
         L += [f"- Shu male: {r['benefit']}",
               f"- Kone male: {r['eligibility'][0]}",
-              f"- Link: {link} ({it['link_check']})"]
+              (f"- Link: {link} ({it['link_check']})" if link else f"- Arji kya: {r.get('submitAt', '')}")]
         if it.get("sources"):
             L += ["- Source: " + ", ".join(it["sources"][:3])]
         L += ["<details><summary>Puri vigat</summary>", "", r["brief"], "",
