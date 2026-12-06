@@ -115,17 +115,31 @@ def ask(prompt):
                 AU.MODEL = AU.next_model(AU.MODEL) or "none"
                 print(f"  Gemini HTTP {e.code}; switching to {AU.MODEL}")
                 continue
+            print(f"  Gemini HTTP {e.code} on {AU.MODEL} (try {attempt + 1}): {msg[:200]!r}")
+            if e.code in (500, 503) and attempt >= 1:
+                # Busy for a while: another model has its own capacity.
+                AU.MODEL = AU.next_model(AU.MODEL) or "none"
+                print(f"  switching to {AU.MODEL}")
+                continue
             if e.code in (429, 500, 503):
                 time.sleep(40 * (attempt + 1))
                 continue
-            print(f"  Gemini HTTP {e.code}: {msg[:300]}")
             return None
         except Exception as e:
-            print(f"  Gemini failed: {e}")
+            print(f"  Gemini failed on {AU.MODEL} (try {attempt + 1}): {e!r}")
             time.sleep(15)
         finally:
             time.sleep(7)
+    print("  giving up on this question")
     return None
+
+
+def ask_json(prompt):
+    text = ask(prompt)
+    ans = parse_json(text)
+    if text and ans is None:
+        print(f"  answer was not JSON: {text[:300]!r}")
+    return ans
 
 
 def parse_json(text):
@@ -317,15 +331,16 @@ def find(dry):
         grp = states[i:i + STATES_PER_ASK]
         regions.append(("State governments of " + ", ".join(grp), grp))
 
-    found, changed, ended = [], [], []
+    found, changed, ended, failed = [], [], [], []
     for label, grp in regions:
         ours = "\n".join(f"{r['id']}: {r['title']} - {r.get('benefit', '')[:70]}"
                          for r in records if (r.get("state") or "") in grp)
         print(f"asking: {label}")
-        ans = parse_json(ask(FIND.format(today=today.strftime("%d %B %Y"), region=label,
-                                         since=since, per=MAX_PER_REGION, ours=ours)))
+        ans = ask_json(FIND.format(today=today.strftime("%d %B %Y"), region=label,
+                                         since=since, per=MAX_PER_REGION, ours=ours))
         if not isinstance(ans, dict):
             print("  no usable answer")
+            failed.append(label)
             continue
         for c in (ans.get("new") or [])[:MAX_PER_REGION]:
             st = (c.get("state") or "").strip()
@@ -358,12 +373,12 @@ def find(dry):
         ex = {k: example.get(k) for k in ("title", "brief", "benefit", "eligibility", "documents",
                                            "demoFields", "demoSteps")}
         print(f"drafting: {c['name']}")
-        rec = parse_json(ask(DRAFT.format(
+        rec = ask_json(DRAFT.format(
             today=today.strftime("%d %B %Y"), name=c["name"],
             region=st or "Central government (all of India)",
             notes=json.dumps(c, ensure_ascii=False),
             state_rule=f'exactly "{st}"' if st else 'empty ""',
-            cats=", ".join(CATEGORIES), example=json.dumps(ex, ensure_ascii=False, indent=1))))
+            cats=", ".join(CATEGORIES), example=json.dumps(ex, ensure_ascii=False, indent=1)))
         if not isinstance(rec, dict):
             rejected.append((c["name"], st, "no usable draft"))
             continue
@@ -395,8 +410,13 @@ def find(dry):
         items.append({"n": len(items) + 1, "record": rec, "summary_gu": summary_gu,
                       "sources": sources[:4], "link_check": url_status(link)})
 
+    if len(failed) == len(regions):
+        # Not one answer: say so loudly (the workflow fails and GitHub
+        # e-mails the owner) rather than open an issue that says "nothing new".
+        print("Gemini gave no usable answer for any region; no list this time")
+        return 2
     month = today.strftime("%Y-%m")
-    prop = {"created": today.isoformat(), "model": AU.MODEL, "search_used": SEARCH_OK and GROUNDED > 0,
+    prop = {"failed_regions": failed, "created": today.isoformat(), "model": AU.MODEL, "search_used": SEARCH_OK and GROUNDED > 0,
             "grounded_answers": GROUNDED, "requests": REQUESTS, "items": items,
             "changed": changed, "ended": ended,
             "rejected": [dict(name=a, state=b, why=c) for a, b, c in rejected],
@@ -430,8 +450,11 @@ def issue_body(prop, rel, by_id):
     if not prop["search_used"]:
         L += ["> ⚠️ Aa vakhte Google Search chalu na hatu, etle list AI ni jaankari parthi chhe. "
               "Darek link kholi ne tapasjo.", ""]
+    if prop.get("failed_regions"):
+        L += ["> ⚠️ Aa bhaag mate AI e jawab na aapyo, etle tyani yojanao aa list ma nathi: "
+              + "; ".join(prop["failed_regions"]), ""]
     L += [f"## Navi yojanao ({len(prop['items'])})", ""]
-    if not prop["items"]:
+    if not prop["items"] and not prop.get("failed_regions"):
         L += ["Aa vakhte kai navu na malyu — badhu app ma chhe. 👍", ""]
     for it in prop["items"]:
         r = it["record"]
