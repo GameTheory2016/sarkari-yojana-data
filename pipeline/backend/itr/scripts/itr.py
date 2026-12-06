@@ -147,6 +147,11 @@ def lang_info(code):
 
 # ---- translation memory ----------------------------------------------------
 
+# Items per chunk. Short strings (form labels, sample values) fit many more
+# per agent than 400; ITR_MAX_ITEMS raises the cap for such a run.
+MAX_ITEMS = int(os.environ.get("ITR_MAX_ITEMS", "400"))
+
+
 def tm_path(tm_dir, lang):
     return os.path.join(tm_dir, f"{lang}.json")
 
@@ -366,7 +371,7 @@ def cmd_extract(a):
         chunks, cur, cw = [], [], 0
         for k, key, text in todo:
             n = len(text.split())
-            if cur and (cw + n > budget or len(cur) >= 400):
+            if cur and (cw + n > budget or len(cur) >= MAX_ITEMS):
                 chunks.append(cur)
                 cur, cw = [], 0
             cur.append({"k": k, "ctx": key, "t": text})
