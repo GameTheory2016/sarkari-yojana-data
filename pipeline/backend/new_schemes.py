@@ -326,6 +326,22 @@ def article_links(query, n=3):
     return links[:n]
 
 
+COMMON = set("""scheme schemes yojana yojna abhiyan pradhan mantri mukhyamantri mukhya chief
+minister government govt state india indian national new the and for with from launch launched
+programme program mission""".split())
+
+
+def mentions(name, text):
+    """True when an article is really about this scheme: most of the distinctive
+    words of its name appear in it. News search also returns round-ups and
+    unrelated stories, and a draft from those is made up."""
+    words = {w for w in re.findall(r"[a-z0-9]{3,}", name.lower()) if w not in COMMON}
+    if not words:
+        return True
+    t = text.lower()
+    return sum(1 for w in words if w in t) >= max(1, (len(words) + 1) // 2)
+
+
 def article_text(url):
     if FAKE:
         p = os.path.join(FAKE, "article.txt")
@@ -510,9 +526,11 @@ def find(dry):
         region = st or "Central government (all of India)"
         links = article_links(f'"{c["name"]}" {st or "India"} scheme')
         texts = [(u, article_text(u)) for u in links]
-        texts = [(u, t) for u, t in texts if len(t) > 400]
+        read = [(u, t) for u, t in texts if len(t) > 400]
+        texts = [(u, t) for u, t in read if mentions(c["name"], t)]
         if not texts:
-            rejected.append((c["name"], st, "no news article could be read"))
+            rejected.append((c["name"], st, "no news article about it could be read" if read
+                             else "no news article could be read"))
             continue
         source = "\n\n".join(f"[{u}]\n{t}" for u, t in texts)
         example = next((r for r in records if r.get("demoFields") and (r.get("state") or "") == st),
