@@ -189,6 +189,17 @@ def check(en, tr, lang):
         (errors if long_a != long_b else warns).append(f"numbers differ {sorted(a)} vs {sorted(b)}")
     ranges = LANGS[lang][2]
     words = text_words(en)
+    # Letters of another Indian script with none of the target's is always
+    # wrong, however short the string: "Age 68" came back as Hindi
+    # ("आयु 68") for Punjabi, Bengali, Tamil and others, and slipped through
+    # because short strings were never checked. Letters already in the
+    # English (a name written in two scripts) do not count.
+    if ranges:
+        foreign = sum(1 for c in tr if ord(c) > 0x8FF and unicodedata.category(c).startswith("L")
+                      and not in_ranges(c, ranges) and c not in en)
+        if foreign and not any(in_ranges(c, ranges) for c in tr):
+            errors.append(f"written in another script, not {LANGS[lang][1]}")
+            return errors, warns
     # Short strings are often names a translator rightly keeps in Latin
     # ("Sewa Setu Assam"), so only sentences must be in the target script.
     if ranges and len(words) >= 3:
