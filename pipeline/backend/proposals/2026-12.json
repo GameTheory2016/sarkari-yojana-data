@@ -1,0 +1,758 @@
+{
+ "failed_regions": [],
+ "created": "2026-12-07",
+ "model": "gemini-3-flash-preview",
+ "news_headlines": 712,
+ "grounded_answers": 0,
+ "requests": 18,
+ "items": [
+  {
+   "n": 1,
+   "record": {
+    "title": "Mukhya Mantrir Nijut Babu Aasoni (Nijut Babu Scheme)",
+    "department": "Higher Education Department",
+    "level": "State",
+    "state": "Assam",
+    "category": "Education",
+    "mode": "offline",
+    "brief": "This scheme provides monthly financial help to male students in Assam to make higher education affordable and prevent dropouts. It is meant for boys from families with an annual income of less than Rs 4 lakh who are enrolled in degree or postgraduate courses. Students can apply by submitting an application form at their respective colleges.",
+    "benefit": "Rs 1,000 per month for degree students and Rs 1,250 per month for postgraduate students",
+    "emoji": "🎓",
+    "eligibility": [
+     "Male students who are permanent residents (domiciled) of Assam",
+     "Family annual income must be less than Rs 4 lakh",
+     "Must be enrolled in an undergraduate (degree) or postgraduate course",
+     "Must maintain regular attendance and good academic discipline",
+     "Undergraduate students must be admitted under the state's Fee Waiver Scheme"
+    ],
+    "documents": [
+     "Aadhaar card",
+     "Family income certificate (showing income below Rs 4 lakh)",
+     "Bank passbook (must be linked to Aadhaar)",
+     "College admission receipt or identity card",
+     "Passport size photograph",
+     "Domicile certificate or proof of residency in Assam"
+    ],
+    "applyUrl": "",
+    "portalUrl": "",
+    "applyKind": "",
+    "portalName": "",
+    "formUrl": "",
+    "submitAt": "The office of the college or educational institution where the student is enrolled",
+    "demoFields": [
+     {
+      "label": "Student Name",
+      "value": "Rahul Borah",
+      "hint": "Enter your full name as it appears on your college ID."
+     },
+     {
+      "label": "Aadhaar Number",
+      "value": "9999 1234 5678",
+      "hint": "Your 12-digit Aadhaar number. It must be linked to your bank account."
+     },
+     {
+      "label": "Annual Family Income",
+      "value": "Rs 2,50,000",
+      "hint": "This must be less than Rs 4 lakh to qualify."
+     },
+     {
+      "label": "Current Course",
+      "value": "B.A. 1st Year",
+      "hint": "Select whether you are in a Degree (UG) or Postgraduate (PG) course."
+     },
+     {
+      "label": "College Name",
+      "value": "Cotton University, Guwahati",
+      "hint": "The name of the institution where you are currently studying."
+     },
+     {
+      "label": "Bank Account Number",
+      "value": "12345678901",
+      "hint": "The account where you want to receive the monthly money."
+     },
+     {
+      "label": "IFSC Code",
+      "value": "SBIN0000001",
+      "hint": "Found on the front page of your bank passbook."
+     },
+     {
+      "label": "Mobile Number",
+      "value": "98765 43210",
+      "hint": "Use the number linked to your Aadhaar for e-KYC."
+     }
+    ],
+    "demoSteps": [
+     "Collect the official application form for the Nijut Babu scheme from your college office.",
+     "Fill in your personal details, academic information, and Aadhaar-linked bank account details.",
+     "Attach the required documents, including your income certificate, Aadhaar card, and admission proof.",
+     "Submit the completed form to the designated office at your college for institutional verification.",
+     "Ensure you attend classes regularly and follow college rules, as payments depend on your attendance and conduct.",
+     "Once verified, the monthly assistance will be sent directly to your bank account through Direct Benefit Transfer (DBT)."
+    ],
+    "helpline": "",
+    "id": "as-mantrir-nijut-babu-aasoni",
+    "colorHex": "#2B52E0",
+    "lastVerified": "December 2026"
+   },
+   "summary_gu": "આ યોજના આસામના ગરીબ પરિવારોના છોકરાઓને કોલેજમાં ભણવા માટે દર મહિને આર્થિક સહાય આપે છે.",
+   "sources": [
+    "https://timesofindia.indiatimes.com/city/guwahati/eye-on-polls-assam-govt-rolls-out-nijut-babu-scheme-to-support-students/articleshow/128821551.cms",
+    "https://timesofindia.indiatimes.com/city/guwahati/assam-expands-student-aid-rolls-out-nijut-babu-scheme-for-boys-revises-nijut-moina-guidelines/articleshow/132270983.cms",
+    "https://www.dailypioneer.com/news/cm-himanta-launches-application-distribution-for-nijut-moina-and-nijut-babu-scheme"
+   ],
+   "link_check": "not checked"
+  },
+  {
+   "n": 2,
+   "record": {
+    "title": "DURGA E-Auto Scheme - Pink Electric Autos for Women and Transgender Persons, Delhi",
+    "department": "Delhi Government",
+    "level": "State",
+    "state": "Delhi",
+    "category": "Employment",
+    "mode": "offline",
+    "brief": "The DURGA scheme helps women and transgender residents of Delhi become owners and drivers of 1,300 pink electric autos. It provides a way to earn a dignified living while making travel safer for others. You can apply if you are aged 20-40, have a driving license, and meet the income and residency rules.",
+    "benefit": "Ownership and driving of a pink electric auto for self-employment.",
+    "emoji": "🛺",
+    "eligibility": [
+     "Woman or transgender person living in Delhi",
+     "Age between 20 and 40 years",
+     "Valid LMV driving licence, PSV badge, and Voter ID card",
+     "For women: Family income in 2025-26 not over Rs 5 lakh and max 3 children",
+     "For women: Family must not own any transport vehicle or three-wheeler",
+     "For transgender: Valid certificate from the Delhi District Magistrate's office"
+    ],
+    "documents": [
+     "Aadhaar card",
+     "Voter Identity Card",
+     "LMV Driving Licence",
+     "PSV Badge",
+     "Transgender Certificate (for transgender applicants)",
+     "Bank passbook",
+     "Passport-size photo"
+    ],
+    "applyUrl": "",
+    "portalUrl": "",
+    "applyKind": "",
+    "portalName": "",
+    "formUrl": "",
+    "submitAt": "the office named in the official notice",
+    "demoFields": [
+     {
+      "label": "Name",
+      "value": "Sunita Devi",
+      "hint": "As on Aadhaar."
+     },
+     {
+      "label": "Aadhaar number",
+      "value": "9999 1234 5678",
+      "hint": "12-digit number."
+     },
+     {
+      "label": "Mobile number",
+      "value": "98765 43210",
+      "hint": "Aadhaar-linked number."
+     },
+     {
+      "label": "Date of birth",
+      "value": "12-08-1996",
+      "hint": "Must be between 20 and 40 years."
+     },
+     {
+      "label": "LMV Licence number",
+      "value": "DL01 20210005555",
+      "hint": "Valid Light Motor Vehicle licence."
+     },
+     {
+      "label": "PSV Badge number",
+      "value": "PSV-DEL-8899",
+      "hint": "Public Service Vehicle badge."
+     },
+     {
+      "label": "Number of children",
+      "value": "2",
+      "hint": "Must be 3 or fewer for women."
+     },
+     {
+      "label": "Family income (2025-26)",
+      "value": "Rs 3,00,000",
+      "hint": "Must not exceed Rs 5 lakh for women."
+     }
+    ],
+    "demoSteps": [
+     "Check if you meet the age (20-40) and license (LMV and PSV) requirements.",
+     "Collect your Voter ID and Transgender certificate (if applicable).",
+     "Submit your application at the office named in the official notice.",
+     "If selected, you will be allocated a pink electric auto in your district.",
+     "Use the charging facilities provided at 70 metro stations to run your auto.",
+     "Keep the auto for at least 3 years; you cannot sell or transfer it during this time."
+    ],
+    "helpline": "",
+    "id": "dl-durga-e-auto-pink-electric-autos-women-t",
+    "colorHex": "#E65100",
+    "lastVerified": "December 2026"
+   },
+   "summary_gu": "આ યોજના દિલ્હીની મહિલાઓ અને ટ્રાન્સજેન્ડર વ્યક્તિઓને પિંક ઇલેક્ટ્રિક રિક્ષા દ્વારા રોજગારી પૂરી પાડે છે.",
+   "sources": [
+    "https://www.india.com/news/india/durga-e-auto-scheme-good-news-for-women-and-transgenders-of-delhi-as-1300-pink-electric-autos-to-be-allocated-in-the-first-phase-8529379/",
+    "https://www.wionews.com/india-news/delhi-govt-approves-durga-scheme-1-300-pink-e-autos-for-women-transgender-persons-1790172882314"
+   ],
+   "link_check": "not checked"
+  },
+  {
+   "n": 3,
+   "record": {
+    "title": "Mhajo Flat Scheme",
+    "department": "Cooperation Department",
+    "level": "State",
+    "state": "Goa",
+    "category": "Housing",
+    "mode": "offline",
+    "brief": "Goa's scheme to help flat buyers get legal ownership of their homes when builders fail to transfer the title. It allows for a simplified 'deemed conveyance' process even if there are disputes with the developer. Applicants can pay stamp duty at the rates that were active in the year they originally bought the flat.",
+    "benefit": "Pay stamp duty and registration charges at the rates that were in force in the year of purchase.",
+    "emoji": "🏠",
+    "eligibility": [
+     "Flat buyers in Goa who have paid for their property",
+     "Owners who have not received registered ownership papers due to disputes or delays",
+     "Members of cooperative housing societies",
+     "People whose builders have failed to transfer the land title to the society"
+    ],
+    "documents": [
+     "Registered agreement for sale",
+     "Proof of payment for the flat",
+     "Aadhaar card",
+     "Bank passbook copy",
+     "Passport size photo",
+     "Society registration documents"
+    ],
+    "applyUrl": "",
+    "portalUrl": "",
+    "applyKind": null,
+    "portalName": "",
+    "formUrl": "",
+    "submitAt": "the office of the Designated Officer at the Cooperation Department",
+    "demoFields": [
+     {
+      "label": "Full Name",
+      "value": "Rajesh Vinayak Naik",
+      "hint": "As per your Aadhaar and sale agreement."
+     },
+     {
+      "label": "Flat Number",
+      "value": "A-201, Sunshine Apartments",
+      "hint": "Your flat number and building name."
+     },
+     {
+      "label": "Year of Purchase",
+      "value": "2012",
+      "hint": "The year you bought the flat to determine stamp duty rates."
+     },
+     {
+      "label": "Agreement Number",
+      "value": "4567/2012",
+      "hint": "The registration number of your agreement for sale."
+     },
+     {
+      "label": "Society Name",
+      "value": "Sunshine Co-operative Housing Society Ltd",
+      "hint": "The name of your registered housing society."
+     },
+     {
+      "label": "Aadhaar Number",
+      "value": "9999 1234 5678",
+      "hint": "Your 12-digit Aadhaar number."
+     },
+     {
+      "label": "Mobile Number",
+      "value": "98221 00000",
+      "hint": "Your active phone number for updates."
+     }
+    ],
+    "demoSteps": [
+     "Check if your housing society office-bearer has secured the land conveyance within three months of registration.",
+     "If not achieved, gather your registered agreement for sale and other purchase documents.",
+     "Submit your application to the Designated Officer at the office named in the official notice.",
+     "Attend the summary inquiry and hearing session to verify your property claim.",
+     "Wait for the authorized Co-operative Officer to issue the unilateral instrument of deemed conveyance.",
+     "Register the flat by paying stamp duty at the rates that were in force during the year of purchase."
+    ],
+    "helpline": "",
+    "id": "ga-mhajo-flat",
+    "colorHex": "#FF6B35",
+    "lastVerified": "December 2026"
+   },
+   "summary_gu": "ગોવામાં ફ્લેટ ખરીદનારાઓ માટે આ યોજના છે, જે બિલ્ડર સાથેના વિવાદો છતાં જૂના સ્ટેમ્પ ડ્યુટી દરે માલિકી હક્ક મેળવવામાં મદદ કરે છે.",
+   "sources": [
+    "https://www.thegoan.net/life-sunday/mhajo-flat-scheme-when-administrative-expediency-contests-the-rule-of-law/157843.html",
+    "https://www.rediff.com/news/commentary/2026/nov/17/goa-launches-mhajo-flat-scheme-for-unregistered-flats/58295c1472e96fd2c645f5893c1077ae",
+    "https://realty.economictimes.indiatimes.com/tag/mhajo+flat+scheme"
+   ],
+   "link_check": "not checked"
+  },
+  {
+   "n": 4,
+   "record": {
+    "title": "Tegada Siri",
+    "department": "Forest Department",
+    "level": "State",
+    "state": "Karnataka",
+    "category": "Agriculture",
+    "mode": "offline",
+    "brief": "This scheme encourages farmers to plant and nurture teak saplings along roadsides. When the trees are ready for harvest, the farmer receives 70% of the tree's value while the government keeps 30%. It aims to increase the state's forest cover and provide extra income to farmers.",
+    "benefit": "Farmers get 70% of the value of the teak trees they nurture upon harvest",
+    "emoji": "🌳",
+    "eligibility": [
+     "Must be a farmer residing in Karnataka",
+     "Must be willing to take responsibility for nurturing teak saplings planted along roadsides"
+    ],
+    "documents": [
+     "Aadhaar card",
+     "Farmer identity card or land records",
+     "Bank passbook",
+     "Passport size photo",
+     "Mobile number"
+    ],
+    "applyUrl": "",
+    "portalUrl": "",
+    "applyKind": "",
+    "portalName": "",
+    "formUrl": "",
+    "submitAt": "the Forest Department office named in the official notice",
+    "demoFields": [
+     {
+      "label": "Farmer Name",
+      "value": "Rameshappa Gowda",
+      "hint": "Enter your full name as per your Aadhaar card."
+     },
+     {
+      "label": "Aadhaar Number",
+      "value": "9999 1234 5678",
+      "hint": "Your 12-digit unique identification number."
+     },
+     {
+      "label": "District and Taluk",
+      "value": "Ramanagara / Channapatna",
+      "hint": "The location where you live and farm."
+     },
+     {
+      "label": "Land Survey Number",
+      "value": "45/2B",
+      "hint": "The survey number of your land near the roadside."
+     },
+     {
+      "label": "Mobile Number",
+      "value": "98765 43210",
+      "hint": "To receive updates about sapling distribution."
+     },
+     {
+      "label": "Agreement to Nurture",
+      "value": "Yes",
+      "hint": "Confirmation that you will look after the saplings until they grow."
+     }
+    ],
+    "demoSteps": [
+     "Visit the local Forest Department office to inquire about the Tegada Siri scheme.",
+     "Fill out the application form and submit it along with your Aadhaar and land documents at the office named in the official notice.",
+     "Once approved, receive teak saplings from the Forest Department to be planted along the designated roadside area.",
+     "Nurture and protect the saplings as they grow into trees according to the department's guidance.",
+     "When the trees are ready for harvest, the government will facilitate the sale, and you will receive 70% of the total value."
+    ],
+    "helpline": "",
+    "id": "ka-tegada-siri",
+    "colorHex": "#2E7D32",
+    "lastVerified": "December 2026"
+   },
+   "summary_gu": "આ યોજના હેઠળ ખેડૂતો રસ્તાની બાજુમાં સાગના રોપા ઉછેરે છે અને ઝાડ તૈયાર થાય ત્યારે તેમને તેની કિંમતના 70% મળે છે.",
+   "sources": [
+    "https://www.deccanchronicle.com/southern-states/karnataka/surrender-unlicensed-firearms-by-nov-1-or-face-action-dk-shivakumar-1986724"
+   ],
+   "link_check": "not checked"
+  },
+  {
+   "n": 5,
+   "record": {
+    "title": "Mittayi Scheme",
+    "department": "Kerala Social Security Mission",
+    "level": "State",
+    "state": "Kerala",
+    "category": "Health",
+    "mode": "offline",
+    "brief": "This scheme provides free insulin therapy and glucose monitoring devices to children and adolescents with Type 1 diabetes. It is for residents of Kerala under the age of 18 whose family earns less than Rs. 2 lakh a year. You apply by registering with the Kerala Social Security Mission to avoid treatment costs that can exceed Rs. 7,000 a month. As of late 2026, some districts are facing shortages of insulin and monitoring strips due to funding and tender delays.",
+    "benefit": "Free insulin therapy, glucose monitoring devices, and follow-up care",
+    "emoji": "💉",
+    "eligibility": [
+     "Aged below 18 years",
+     "Diagnosed with Type 1 diabetes",
+     "Family annual income less than Rs. 2 lakh",
+     "Resident of Kerala"
+    ],
+    "documents": [
+     "Registration form from the mission office",
+     "Medical certificate confirming Type 1 diabetes",
+     "Income certificate showing annual income below Rs. 2 lakh",
+     "Aadhaar card of the child",
+     "Copy of bank passbook",
+     "Passport size photos"
+    ],
+    "applyUrl": "",
+    "portalUrl": "",
+    "applyKind": "",
+    "portalName": "",
+    "formUrl": "",
+    "submitAt": "Kerala Social Security Mission office or a Mittayi clinic",
+    "demoFields": [
+     {
+      "label": "Name of child",
+      "value": "Rahul S.",
+      "hint": "As on the child's Aadhaar card."
+     },
+     {
+      "label": "Age",
+      "value": "12",
+      "hint": "Child must be below 18 years."
+     },
+     {
+      "label": "Parent's Name",
+      "value": "Suresh Kumar",
+      "hint": "Name of the father or mother."
+     },
+     {
+      "label": "Annual Income",
+      "value": "Rs. 1,20,000",
+      "hint": "Must be less than Rs. 2 lakh."
+     },
+     {
+      "label": "Aadhaar Number",
+      "value": "9999 1234 5678",
+      "hint": "Attach a copy of the child's Aadhaar card."
+     },
+     {
+      "label": "District",
+      "value": "Kozhikode",
+      "hint": "Your current district in Kerala."
+     },
+     {
+      "label": "Medical Condition",
+      "value": "Type 1 Diabetes",
+      "hint": "Must be certified by a doctor."
+     }
+    ],
+    "demoSteps": [
+     "Visit the Kerala Social Security Mission office or a Mittayi clinic in your district.",
+     "Ask for the registration form for the Mittayi scheme.",
+     "Fill in the child's details, age, and family income information.",
+     "Attach the medical certificate, income certificate, and Aadhaar copy.",
+     "Submit the completed form at the office named in the official notice.",
+     "Once approved, collect free insulin and monitoring strips from the clinic, though supplies may be limited currently."
+    ],
+    "helpline": "",
+    "id": "kl-mittayi",
+    "colorHex": "#C62828",
+    "lastVerified": "December 2026"
+   },
+   "summary_gu": "આ યોજના કેરળમાં ટાઇપ 1 ડાયાબિટીસ ધરાવતા ૧૮ વર્ષથી ઓછી ઉંમરના બાળકોને મફત ઇન્સ્યુલિન અને સારવાર પૂરી પાડે છે.",
+   "sources": [
+    "https://www.thehindu.com/news/national/kerala/consider-hiking-annual-income-limit-for-mittayi-scheme-shrc/article71058174.ece",
+    "https://www.thehindu.com/news/national/kerala/upper-income-limit-pushes-1200-kids-with-type-1-diabetes-out-of-mittayi-scheme-in-kerala/article67434281.ece",
+    "https://janayugomonline.com/kerala-mittayi-scheme-crisis-insulin-shortage-fund-delay-type-1-diabetes-children/"
+   ],
+   "link_check": "not checked"
+  },
+  {
+   "n": 6,
+   "record": {
+    "title": "Honour A Home",
+    "department": "Department of Social Justice",
+    "level": "State",
+    "state": "Kerala",
+    "category": "Other",
+    "mode": "offline",
+    "brief": "This scheme connects elderly people in government old-age homes and Sayamprabha homes with students from nearby schools and colleges. It aims to provide social support and care to senior citizens through friendships and joint activities. The project has been allotted a separate fund of Rs.14 crore for its implementation.",
+    "benefit": "Social support, friendship, and training in using smartphones, UPI, and video calls",
+    "emoji": "👴",
+    "eligibility": [
+     "Elderly residents living in government-run old-age homes or Sayamprabha homes in Kerala",
+     "Students from nearby schools and colleges",
+     "Members of groups like NSS, NCC, Student Police Cadet, Scouts & Guides, and youth clubs"
+    ],
+    "documents": [
+     "Aadhaar card",
+     "Identity card from the school, college, or the old-age home",
+     "Passport-size photos"
+    ],
+    "applyUrl": "",
+    "portalUrl": "",
+    "applyKind": "",
+    "portalName": "",
+    "formUrl": "",
+    "submitAt": "the office named in the official notice",
+    "demoFields": [
+     {
+      "label": "Name of elderly person",
+      "value": "Madhavan Nair",
+      "hint": "As on your Aadhaar card."
+     },
+     {
+      "label": "Age",
+      "value": "72",
+      "hint": "You must be a senior citizen."
+     },
+     {
+      "label": "Name of Home",
+      "value": "Model Sayamprabha Home, Kunnukkara",
+      "hint": "The government-run home where you live."
+     },
+     {
+      "label": "Student Group",
+      "value": "National Service Scheme (NSS) unit",
+      "hint": "The school or college group that will visit."
+     },
+     {
+      "label": "Aadhaar number",
+      "value": "9999 1234 5678",
+      "hint": "Attach a copy of your Aadhaar card."
+     },
+     {
+      "label": "Mobile number",
+      "value": "98765 43210",
+      "hint": "A number to receive updates about the scheme."
+     },
+     {
+      "label": "Preferred activity",
+      "value": "Reading and digital learning",
+      "hint": "Activities you would like to do with your student friend."
+     }
+    ],
+    "demoSteps": [
+     "Check if your government old-age home or Sayamprabha home is part of the 14 homes chosen for the pilot phase.",
+     "Students or youth groups should register their interest at the office named in the official notice.",
+     "The department pairs one student with one elderly friend for a long-term partnership.",
+     "Students visit the home every month for cultural programs, reading circles, and sports.",
+     "Students teach the elderly how to use smartphones for UPI payments and video calling."
+    ],
+    "helpline": "",
+    "id": "kl-honour-home",
+    "colorHex": "#455A64",
+    "lastVerified": "December 2026"
+   },
+   "summary_gu": "આ યોજના કેરળના સરકારી વૃદ્ધાશ્રમોમાં રહેતા વડીલોને વિદ્યાર્થીઓ સાથે જોડે છે જેથી તેઓને સામાજિક સાથ અને મોબાઈલ વાપરવાની તાલીમ મળી શકે.",
+   "sources": [
+    "https://www.newindianexpress.com/states/kerala/2026/Oct/07/students-to-lend-helping-hand-to-elderly-via-kerala-governments-honour-a-home-scheme"
+   ],
+   "link_check": "not checked"
+  },
+  {
+   "n": 7,
+   "record": {
+    "title": "Maharashtra Traffic Police Challan Amnesty Scheme 2026",
+    "department": "Home Department",
+    "level": "State",
+    "state": "Maharashtra",
+    "category": "Other",
+    "mode": "offline",
+    "brief": "This scheme offers a 20% discount on pending traffic e-challans to help vehicle owners in Maharashtra clear their fines. It covers specific compoundable fines issued by the Traffic Police between 2019 and 2027 across three phases. You can pay the reduced amount at police stations or traffic offices to avoid strict actions like license suspension.",
+    "benefit": "20% discount on eligible traffic fines (e.g., Rs. 1,000 fine reduced to Rs. 800)",
+    "emoji": "🚦",
+    "eligibility": [
+     "Vehicle owners in Maharashtra with pending compoundable traffic e-challans",
+     "Fines issued by the Maharashtra Traffic Police (RTO and Transport Department fines are excluded)",
+     "Phase 1: Fines issued between 21 Jan 2026 and 30 Nov 2026 (must pay by 30 Dec 2026)",
+     "Phase 2: Fines issued between 1 Dec 2026 and 30 Nov 2027 (must pay within 45 days)",
+     "Phase 3: Fines issued between 30 Jan 2019 and 20 Jan 2026 (must pay within 30 days)"
+    ],
+    "documents": [
+     "Vehicle registration number",
+     "Pending challan number or notice",
+     "Aadhaar card",
+     "Driving License",
+     "Mobile number registered with the vehicle"
+    ],
+    "applyUrl": "",
+    "portalUrl": "",
+    "applyKind": "",
+    "portalName": "",
+    "formUrl": "",
+    "submitAt": "Police stations, District Traffic Branch personnel, or the District Traffic Branch office",
+    "demoFields": [
+     {
+      "label": "Vehicle Number",
+      "value": "MH 12 AB 1234",
+      "hint": "Enter your vehicle registration number to find pending fines."
+     },
+     {
+      "label": "Challan Number",
+      "value": "MTP12345678",
+      "hint": "The unique number found on your e-challan notice."
+     },
+     {
+      "label": "Owner Name",
+      "value": "Rajesh Vitthal Patil",
+      "hint": "Name of the person the vehicle is registered to."
+     },
+     {
+      "label": "Mobile Number",
+      "value": "98200 12345",
+      "hint": "The number registered with the traffic police system."
+     },
+     {
+      "label": "District",
+      "value": "Raigad",
+      "hint": "The district where you are paying the fine."
+     },
+     {
+      "label": "Aadhaar Number",
+      "value": "9999 1234 5678",
+      "hint": "Your 12-digit identity number."
+     },
+     {
+      "label": "Payment Method",
+      "value": "UPI QR Code",
+      "hint": "You can pay by cash, debit card, or UPI."
+     }
+    ],
+    "demoSteps": [
+     "Check your pending e-challans on the official traffic portal or at a traffic police office to see if you have eligible fines.",
+     "Verify that the challan was issued by the Traffic Police, as RTO or Transport Department challans do not get this discount.",
+     "Visit a local police station, a District Traffic Branch office, or meet a traffic officer with a payment device.",
+     "Provide your vehicle number or the specific challan number to the officer to calculate the discounted amount.",
+     "Pay the reduced fine (80% of the original amount) using cash, a debit card, or by scanning a UPI QR code.",
+     "Collect your official receipt and confirm that the fine is marked as paid in the system."
+    ],
+    "helpline": "",
+    "id": "mh-maharashtra-traffic-police-challan-amnes",
+    "colorHex": "#455A64",
+    "lastVerified": "December 2026"
+   },
+   "summary_gu": "મહારાષ્ટ્ર ટ્રાફિક ચલણ માફી યોજના હેઠળ જૂના ટ્રાફિક દંડ પર ૨૦% વળતર મેળવીને દંડ ભરી શકાય છે.",
+   "sources": [
+    "https://www.freepressjournal.in/mumbai/maharashtra-traffic-challan-amnesty-scheme-2026-offers-20-discount-on-pending-e-challans-from-december-1",
+    "https://www.freepressjournal.in/mumbai/cabinet-approves-20-rebate-on-pending-traffic-fines-under-new-amnesty-scheme-bringing-relief-to-motorists"
+   ],
+   "link_check": "not checked"
+  }
+ ],
+ "changed": [
+  {
+   "id": "mudra",
+   "change": "Loan limit increased up to Rs 20 lakh",
+   "source": "Mudra Loan Scheme Extended, Borrowers Can Avail Up to Rs 20 Lakh - The Live Nagpur"
+  },
+  {
+   "id": "stand-up-india",
+   "change": "Scheme extended for five years till 2031",
+   "source": "Stand-Up India Scheme Extended Till 2031; Cabinet Targets 2.5 Lakh More Women, SC/ST Entrepreneurs - Indian Masterminds"
+  },
+  {
+   "id": "as-orunodoi",
+   "change": "One-time ₹1,500 festival boost announced for beneficiaries in October 2026",
+   "source": "Assam’s Orunodoi Scheme: ₹1,500 Festival Boost, One-Time Support Announced for October 2026; Check Features, Eligibility and Details - Jagran Josh"
+  },
+  {
+   "id": "mp-ayushman-niramayam",
+   "change": "Ayushman benefits extended to sanitation workers",
+   "source": "CM Mohan Yadav Felicitates Jabalpur Sanitation Workers, Says Ayushman Benefits to Be Extended to Them - Indian Masterminds"
+  },
+  {
+   "id": "mp-ladli-behna",
+   "change": "Monthly payout increased to ₹1,500",
+   "source": "‘Very costly affair’: MP CM Mohan Yadav on Ladli Behna scheme’s ₹1,500 monthly payout - Business Today"
+  },
+  {
+   "id": "mh-aaple-sarkar",
+   "change": "The portal was upgraded and 71 additional online services were added",
+   "source": "Maharashtra upgrades Aaple Sarkar portal, adds 71 online services - The Times of India"
+  },
+  {
+   "id": "mh-namo-shetkari",
+   "change": "Payments under the scheme have stalled as the state government prioritises drought relief",
+   "source": "NaMo scheme payments stall as Maharashtra govt prioritises drought relief - The Indian Express"
+  },
+  {
+   "id": "mz-muhcs",
+   "change": "Nine private hospitals have joined the scheme, and it received funding from the Asian Development Bank (ADB)",
+   "source": "Nine private hospitals join Mizoram health scheme - The Times of India"
+  },
+  {
+   "id": "up-ujjwala-free-refill",
+   "change": "UP government approved two free LPG refills for Ujjwala beneficiaries for the financial year 2026-27",
+   "source": "UP approves two free LPG refills for Ujjwala beneficiaries in FY27 - ET EnergyWorld"
+  }
+ ],
+ "ended": [],
+ "rejected": [
+  {
+   "name": "PM KUSUM Yojana",
+   "state": "",
+   "why": "no news article could be read"
+  },
+  {
+   "name": "Defence Officer Coaching Scheme",
+   "state": "Arunachal Pradesh",
+   "why": "no news article could be read"
+  },
+  {
+   "name": "Free Transport Scheme for Tea-Garden Students",
+   "state": "Assam",
+   "why": "no news article could be read"
+  },
+  {
+   "name": "Chief Minister’s Atmanirbhar Asom Abhiyaan (CMAAA)",
+   "state": "Assam",
+   "why": "no news article about it could be read"
+  },
+  {
+   "name": "PM Fasal Bima Yojana",
+   "state": "Bihar",
+   "why": "no news article could be read"
+  },
+  {
+   "name": "Stipend Scheme for Newly Enrolled Advocates",
+   "state": "Bihar",
+   "why": "no news article could be read"
+  },
+  {
+   "name": "Gujarat Rooftop Solar Scheme",
+   "state": "Gujarat",
+   "why": "no news article could be read"
+  },
+  {
+   "name": "Maharishi Valmiki Kamgaar Awas Yojana",
+   "state": "Himachal Pradesh",
+   "why": "no news article about it could be read"
+  },
+  {
+   "name": "Honey Mission",
+   "state": "Kerala",
+   "why": "no news article could be read"
+  },
+  {
+   "name": "Aawaz Insurance Scheme",
+   "state": "Kerala",
+   "why": "no news article could be read"
+  },
+  {
+   "name": "Sthree Suraksha Scheme",
+   "state": "Kerala",
+   "why": "missing department"
+  },
+  {
+   "name": "WOMN – Women on the Move and Menstrual Needs Scheme",
+   "state": "Kerala",
+   "why": "no news article about it could be read"
+  },
+  {
+   "name": "Mission Murghas",
+   "state": "Maharashtra",
+   "why": "no news article could be read"
+  }
+ ],
+ "needs_research": [
+  "`br-ration-card`: applyUrl unreachable three months running  ",
+  "`pm-internship`: apply link dead twice and no working homepage  ",
+  "`mp-bhulekh`: applyUrl unreachable three months running  ",
+  "`od-opsc-chayan`: apply link dead twice and no working homepage  ",
+  "`cg-edistrict`: portalUrl unreachable three months running  ",
+  "`jk-jkssb-recruitment`: official page changed (similarity 74%); check amounts, dates and rules  "
+ ],
+ "applied": {}
+}
