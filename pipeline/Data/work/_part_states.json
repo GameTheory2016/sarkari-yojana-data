@@ -1041,12 +1041,12 @@
     {
      "label": "Applicant's name",
      "value": "Aparna Mondal",
-     "hint": "Write it in block letters exactly as it appears on the Swasthya Sathi card. A different spelling on the bank passbook is what holds up most payments."
+     "hint": "Write it in block letters exactly as on your voter ID card (EPIC). A different spelling on the bank passbook is what holds up most payments."
     },
     {
-     "label": "Swasthya Sathi card number",
-     "value": "WB-11-0044-2297-8130",
-     "hint": "Copy it from the card. If the family has a card but your name is not on it, get your name added first; the application depends on it."
+     "label": "Voter ID card (EPIC) number",
+     "value": "WB/27/181/429917",
+     "hint": "Copy it from your own voter card. A voter card is required for this scheme."
     },
     {
      "label": "Aadhaar number",
@@ -1059,19 +1059,14 @@
      "hint": "You must have completed 25 years and not yet crossed 60. Fill it from your voter card or birth certificate."
     },
     {
-     "label": "Caste category",
-     "value": "Scheduled Caste",
-     "hint": "General, SC or ST. If you write SC or ST, attach the caste certificate, because that is what gets you the higher monthly amount."
-    },
-    {
      "label": "Full address",
      "value": "Vill. Rajarampur, P.O. Haripal, P.S. Haripal, Hooghly, 712405",
-     "hint": "Give village, post office, police station, district and PIN. The camp is organised by ward or panchayat, so this decides where your file sits."
+     "hint": "Give village, post office, police station, district and PIN. This decides which block or ward office handles your form."
     },
     {
      "label": "Bank account number",
      "value": "40229178365",
-     "hint": "It must be a savings account in your own single name. A joint account, or your husband's account, cannot be used."
+     "hint": "A savings account in your own single name. A joint account, or your husband's account, cannot be used."
     },
     {
      "label": "IFSC code",
@@ -1081,21 +1076,25 @@
     {
      "label": "Mobile number",
      "value": "9874203165",
-     "hint": "The payment messages come here. Give your own number if you have one."
+     "hint": "The OTP and the payment messages come here. Give your own number if you have one."
+    },
+    {
+     "label": "Declaration — government job and income tax",
+     "value": "Not in permanent government employment; not an income-tax payer",
+     "hint": "Answer truthfully. A permanent government job or paying income tax makes you ineligible."
     }
    ],
    "demoSteps": [
-    "Find out when the next Duare Sarkar camp is being held in your ward or gram panchayat. It is announced locally by the panchayat, the ward office and the ASHA and anganwadi workers. If no camp is due, you can go straight to the Block Development Office or the municipality ward office instead.",
-    "Check first that your name is on the family's Swasthya Sathi card. If it is not, get it added, because the application rests on that card.",
-    "Open a savings account in your own single name if you do not have one, and get your Aadhaar linked to it. It cannot be a joint account.",
-    "Collect the Lakshmir Bhandar form at the camp or the office, or download and print it from the department's site before you go.",
-    "Fill the form in block letters as this sample shows, and attach self-attested copies of the Swasthya Sathi card, Aadhaar, bank passbook first page, caste certificate if you are SC or ST, and a photograph.",
-    "Hand it in at the camp counter or the office and insist on the acknowledgement slip. It carries your application number, which is the only way to follow the file afterwards.",
-    "Check the status with that number at the next camp, at the BDO office, or on the department's site.",
-    "Once it is sanctioned, the money comes into your account every month. If it stops, the usual reason is that the bank account or the Aadhaar link has become inactive, so check that first at your branch."
+    "Check that you qualify: a woman living in West Bengal, aged 25 to 60, not in a permanent government job and not paying income tax.",
+    "Keep your voter ID card (EPIC) and Aadhaar ready. Open a savings account in your own single name if you do not have one, and get your Aadhaar linked to it.",
+    "Collect the Family Level Data Collection form at the Block Development Office, the Sub-Divisional Office or your Kolkata Municipal Corporation ward office. You can also fill it online at socialregistry.wb.gov.in after logging in with your mobile number and OTP.",
+    "Fill the form as this sample shows, and attach self-attested copies of your voter card, Aadhaar and the first page of your bank passbook.",
+    "Hand it in at the office and ask for the acknowledgement slip. It carries your application number, which is the only way to follow the form afterwards.",
+    "Check the status on socialregistry.wb.gov.in by logging in with your mobile number and OTP, or ask at the same office.",
+    "Once it is sanctioned, Rs.3,000 comes into your account every month. If it stops, check first at your bank that the account is active and linked to Aadhaar, then file a grievance on the same portal."
    ],
    "helpline": "Ask at the Block Development Office or the SDO office; check the status and file a grievance on socialregistry.wb.gov.in by logging in with your mobile number and OTP",
-   "lastVerified": "October 2026"
+   "lastVerified": "December 2026"
   }
  ]
 }
