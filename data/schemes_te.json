@@ -7062,75 +7062,75 @@
    "lastVerified": "డిసెంబర్ 2026"
   },
   {
-   "title": "Mukhya Mantrir Nijut Babu Aasoni (Nijut Babu Scheme)",
-   "department": "Higher Education Department",
-   "brief": "This scheme provides monthly financial help to male students in Assam to make higher education affordable and prevent dropouts. It is meant for boys from families with an annual income of less than Rs 4 lakh who are enrolled in degree or postgraduate courses. Students can apply by submitting an application form at their respective colleges.",
-   "benefit": "Rs 1,000 per month for degree students and Rs 1,250 per month for postgraduate students",
+   "title": "ముఖ్యమంత్రి నిజుత్ బాబు ఆసోని (నిజుత్ బాబు పథకం)",
+   "department": "ఉన్నత విద్యా శాఖ",
+   "brief": "అస్సాంలో ఉన్నత విద్యను అందుబాటులోకి తేవడానికి, డ్రాపౌట్లను నివారించడానికి విద్యార్థులకు (మగవారికి) ఈ పథకం నెలవారీ ఆర్థిక సహాయాన్ని అందిస్తుంది. డిగ్రీ లేదా పోస్ట్ గ్రాడ్యుయేట్ కోర్సుల్లో చేరి, వార్షిక ఆదాయం రూ.4 లక్షల కంటే తక్కువ ఉన్న కుటుంబాలకు చెందిన విద్యార్థులకు ఇది ఉద్దేశించబడింది. విద్యార్థులు తమ కళాశాలల్లో దరఖాస్తు ఫారాన్ని సమర్పించడం ద్వారా దరఖాస్తు చేసుకోవచ్చు.",
+   "benefit": "డిగ్రీ విద్యార్థులకు నెలకు రూ.1,000 మరియు పోస్ట్ గ్రాడ్యుయేట్ విద్యార్థులకు నెలకు రూ.1,250",
    "eligibility": [
-    "Male students who are permanent residents (domiciled) of Assam",
-    "Family annual income must be less than Rs 4 lakh",
-    "Must be enrolled in an undergraduate (degree) or postgraduate course",
-    "Must maintain regular attendance and good academic discipline",
-    "Undergraduate students must be admitted under the state's Fee Waiver Scheme"
+    "అస్సాం శాశ్వత నివాసితులైన మగ విద్యార్థులు",
+    "కుటుంబ వార్షిక ఆదాయం రూ.4 లక్షల కంటే తక్కువ ఉండాలి",
+    "అండర్ గ్రాడ్యుయేట్ (డిగ్రీ) లేదా పోస్ట్ గ్రాడ్యుయేట్ కోర్సులో చేరి ఉండాలి",
+    "రెగ్యులర్ హాజరు, మంచి విద్యా క్రమశిక్షణ కలిగి ఉండాలి",
+    "అండర్ గ్రాడ్యుయేట్ విద్యార్థులు రాష్ట్ర ఫీజు మినహాయింపు పథకం (Fee Waiver Scheme) కింద అడ్మిషన్ పొంది ఉండాలి"
    ],
    "documents": [
     "ఆధార్ కార్డు",
-    "Family income certificate (showing income below Rs 4 lakh)",
-    "Bank passbook (must be linked to Aadhaar)",
-    "College admission receipt or identity card",
-    "Passport size photograph",
-    "Domicile certificate or proof of residency in Assam"
+    "కుటుంబ ఆదాయ సర్టిఫికెట్ (ఆదాయం రూ.4 లక్షల కంటే తక్కువగా ఉన్నట్లు చూపించేది)",
+    "బ్యాంక్ పాస్‌బుక్ (ఆధార్‌తో లింక్ అయి ఉండాలి)",
+    "కళాశాల అడ్మిషన్ రసీదు లేదా గుర్తింపు కార్డు",
+    "పాస్‌పోర్ట్ సైజు ఫోటో",
+    "స్థానికత సర్టిఫికెట్ లేదా అస్సాంలో నివాస ధ్రువీకరణ పత్రం"
    ],
-   "submitAt": "The office of the college or educational institution where the student is enrolled",
+   "submitAt": "విద్యార్థి చదువుతున్న కళాశాల లేదా విద్యా సంస్థ కార్యాలయం",
    "demoFields": [
     {
-     "label": "Student Name",
-     "value": "Rahul Borah",
-     "hint": "Enter your full name as it appears on your college ID."
+     "label": "విద్యార్థి పేరు",
+     "value": "రాహుల్ బోరా",
+     "hint": "మీ కాలేజీ ID కార్డులో ఉన్నట్లుగా మీ పూర్తి పేరును నమోదు చేయండి."
     },
     {
      "label": "ఆధార్ నంబర్",
      "value": "9999 1234 5678",
-     "hint": "Your 12-digit Aadhaar number. It must be linked to your bank account."
+     "hint": "మీ 12 అంకెల ఆధార్ నంబర్. ఇది మీ బ్యాంక్ ఖాతాకు లింక్ అయి ఉండాలి."
     },
     {
      "label": "కుటుంబ వార్షిక ఆదాయం",
-     "value": "Rs 2,50,000",
-     "hint": "This must be less than Rs 4 lakh to qualify."
+     "value": "రూ.2,50,000",
+     "hint": "అర్హత పొందడానికి ఇది రూ.4 లక్షల కంటే తక్కువగా ఉండాలి."
     },
     {
-     "label": "Current Course",
+     "label": "ప్రస్తుత కోర్సు",
      "value": "B.A. 1st Year",
-     "hint": "Select whether you are in a Degree (UG) or Postgraduate (PG) course."
+     "hint": "మీరు డిగ్రీ (UG) లేదా పోస్ట్ గ్రాడ్యుయేట్ (PG) కోర్సులో ఉన్నారో ఎంచుకోండి."
     },
     {
      "label": "కాలేజీ పేరు",
-     "value": "Cotton University, Guwahati",
-     "hint": "The name of the institution where you are currently studying."
+     "value": "కాటన్ యూనివర్సిటీ, గౌహతి",
+     "hint": "మీరు ప్రస్తుతం చదువుతున్న విద్యాసంస్థ పేరు."
     },
     {
      "label": "బ్యాంక్ అకౌంట్ నంబర్",
      "value": "12345678901",
-     "hint": "The account where you want to receive the monthly money."
+     "hint": "మీరు నెలవారీ డబ్బును పొందాలనుకుంటున్న బ్యాంక్ ఖాతా."
     },
     {
      "label": "IFSC కోడ్",
      "value": "SBIN0000001",
-     "hint": "Found on the front page of your bank passbook."
+     "hint": "మీ బ్యాంక్ పాస్‌బుక్ మొదటి పేజీలో ఉంటుంది."
     },
     {
      "label": "మొబైల్ నంబర్",
      "value": "98765 43210",
-     "hint": "Use the number linked to your Aadhaar for e-KYC."
+     "hint": "e-KYC కోసం మీ ఆధార్‌కు లింక్ చేయబడిన నంబర్‌ను ఉపయోగించండి."
     }
    ],
    "demoSteps": [
-    "Collect the official application form for the Nijut Babu scheme from your college office.",
-    "Fill in your personal details, academic information, and Aadhaar-linked bank account details.",
-    "Attach the required documents, including your income certificate, Aadhaar card, and admission proof.",
-    "Submit the completed form to the designated office at your college for institutional verification.",
-    "Ensure you attend classes regularly and follow college rules, as payments depend on your attendance and conduct.",
-    "Once verified, the monthly assistance will be sent directly to your bank account through Direct Benefit Transfer (DBT)."
+    "మీ కాలేజీ కార్యాలయం నుండి నిజుత్ బాబు పథకం అధికారిక దరఖాస్తు ఫారాన్ని తీసుకోండి.",
+    "మీ వ్యక్తిగత వివరాలు, చదువుకు సంబంధించిన సమాచారం, ఆధార్‌తో లింక్ అయిన బ్యాంక్ ఖాతా వివరాలను పూరించండి.",
+    "మీ ఆదాయ సర్టిఫికెట్, ఆధార్ కార్డు, అడ్మిషన్ రుజువుతో సహా అవసరమైన పత్రాలను జత చేయండి.",
+    "పరిశీలన కోసం పూర్తి చేసిన ఫారాన్ని మీ కాలేజీలోని సంబంధిత కార్యాలయంలో సమర్పించండి.",
+    "నిధుల చెల్లింపు మీ హాజరు, ప్రవర్తనపై ఆధారపడి ఉంటుంది కాబట్టి మీరు క్రమం తప్పకుండా తరగతులకు హాజరవుతూ కాలేజీ నిబంధనలను పాటించండి.",
+    "పరిశీలన పూర్తయిన తర్వాత, ప్రత్యక్ష ప్రయోజన బదిలీ (DBT) ద్వారా నెలవారీ సహాయం నేరుగా మీ బ్యాంక్ ఖాతాకు జమ చేయబడుతుంది."
    ],
    "id": "as-mantrir-nijut-babu-aasoni",
    "lastVerified": "డిసెంబర్ 2026"
@@ -9634,28 +9634,28 @@
    "lastVerified": "అక్టోబర్ 2026"
   },
   {
-   "title": "DURGA E-Auto Scheme - Pink Electric Autos for Women and Transgender Persons, Delhi",
-   "department": "Delhi Government",
-   "brief": "The DURGA scheme helps women and transgender residents of Delhi become owners and drivers of 1,300 pink electric autos. It provides a way to earn a dignified living while making travel safer for others. You can apply if you are aged 20-40, have a driving license, and meet the income and residency rules.",
-   "benefit": "Ownership and driving of a pink electric auto for self-employment.",
+   "title": "దుర్గా ఈ-ఆటో పథకం - మహిళలు, ట్రాన్స్‌జెండర్ వ్యక్తుల కోసం పింక్ ఎలక్ట్రిక్ ఆటోలు, ఢిల్లీ",
+   "department": "ఢిల్లీ ప్రభుత్వం",
+   "brief": "ఢిల్లీలోని మహిళలు, ట్రాన్స్‌జెండర్ నివాసితులు 1,300 పింక్ ఎలక్ట్రిక్ ఆటోల యజమానులు, డ్రైవర్లుగా మారడానికి దుర్గా పథకం సహాయపడుతుంది. ఇతరుల ప్రయాణాన్ని మరింత సురక్షితం చేస్తూనే గౌరవప్రదమైన జీవనాన్ని సంపాదించుకోవడానికి ఇది ఒక మార్గాన్ని కల్పిస్తుంది. మీకు 20-40 ఏళ్ల వయస్సు ఉండి, డ్రైవింగ్ లైసెన్స్ కలిగి ఉండి, ఆదాయం, నివాస నిబంధనలకు అనుగుణంగా ఉంటే మీరు దరఖాస్తు చేసుకోవచ్చు.",
+   "benefit": "స్వయం ఉపాధి కోసం పింక్ ఎలక్ట్రిక్ ఆటో యాజమాన్యం మరియు డ్రైవింగ్ అవకాశం.",
    "eligibility": [
     "ఢిల్లీలో నివసించే మహిళ లేదా ట్రాన్స్‌జెండర్ వ్యక్తి",
-    "Age between 20 and 40 years",
-    "Valid LMV driving licence, PSV badge, and Voter ID card",
-    "For women: Family income in 2025-26 not over Rs 5 lakh and max 3 children",
-    "For women: Family must not own any transport vehicle or three-wheeler",
-    "For transgender: Valid certificate from the Delhi District Magistrate's office"
+    "20 నుండి 40 సంవత్సరాల మధ్య వయస్సు",
+    "చెల్లుబాటు అయ్యే LMV డ్రైవింగ్ లైసెన్స్, PSV బ్యాడ్జ్, ఓటర్ ID కార్డు",
+    "మహిళలకు: 2025-26లో కుటుంబ ఆదాయం రూ.5 లక్షలకు మించకూడదు మరియు గరిష్టంగా 3 మంది పిల్లలు మాత్రమే ఉండాలి",
+    "మహిళలకు: కుటుంబానికి ఎలాంటి రవాణా వాహనం లేదా త్రీ-వీలర్ ఉండకూడదు",
+    "ట్రాన్స్‌జెండర్లకు: ఢిల్లీ డిస్ట్రిక్ట్ మేజిస్ట్రేట్ కార్యాలయం నుండి పొందిన చెల్లుబాటు అయ్యే సర్టిఫికెట్"
    ],
    "documents": [
     "ఆధార్ కార్డు",
-    "Voter Identity Card",
-    "LMV Driving Licence",
-    "PSV Badge",
-    "Transgender Certificate (for transgender applicants)",
+    "ఓటర్ గుర్తింపు కార్డు",
+    "LMV డ్రైవింగ్ లైసెన్స్",
+    "PSV బ్యాడ్జ్",
+    "ట్రాన్స్‌జెండర్ సర్టిఫికెట్ (ట్రాన్స్‌జెండర్ దరఖాస్తుదారుల కోసం)",
     "బ్యాంక్ పాస్‌బుక్",
     "పాస్‌పోర్ట్ సైజు ఫోటో"
    ],
-   "submitAt": "the office named in the official notice",
+   "submitAt": "అధికారిక నోటీసులో పేర్కొన్న కార్యాలయం",
    "demoFields": [
     {
      "label": "పేరు",
@@ -9665,46 +9665,46 @@
     {
      "label": "ఆధార్ నంబర్",
      "value": "9999 1234 5678",
-     "hint": "12-digit number."
+     "hint": "12 అంకెల సంఖ్య."
     },
     {
      "label": "మొబైల్ నంబర్",
      "value": "98765 43210",
-     "hint": "Aadhaar-linked number."
+     "hint": "ఆధార్‌తో లింక్ అయిన నంబర్."
     },
     {
      "label": "పుట్టిన తేదీ",
      "value": "12-08-1996",
-     "hint": "Must be between 20 and 40 years."
+     "hint": "20 నుండి 40 సంవత్సరాల మధ్య ఉండాలి."
     },
     {
-     "label": "LMV Licence number",
+     "label": "LMV లైసెన్స్ నంబర్",
      "value": "DL01 20210005555",
-     "hint": "Valid Light Motor Vehicle licence."
+     "hint": "చెల్లుబాటు అయ్యే లైట్ మోటార్ వెహికల్ లైసెన్స్."
     },
     {
-     "label": "PSV Badge number",
+     "label": "PSV బ్యాడ్జ్ నంబర్",
      "value": "PSV-DEL-8899",
-     "hint": "Public Service Vehicle badge."
+     "hint": "పబ్లిక్ సర్వీస్ వెహికల్ బ్యాడ్జ్."
     },
     {
      "label": "పిల్లల సంఖ్య",
      "value": "2",
-     "hint": "Must be 3 or fewer for women."
+     "hint": "మహిళలకు 3 లేదా అంతకంటే తక్కువ మంది ఉండాలి."
     },
     {
-     "label": "Family income (2025-26)",
-     "value": "Rs 3,00,000",
-     "hint": "Must not exceed Rs 5 lakh for women."
+     "label": "కుటుంబ ఆదాయం (2025-26)",
+     "value": "రూ.3,00,000",
+     "hint": "మహిళలకు రూ.5 లక్షలకు మించకూడదు."
     }
    ],
    "demoSteps": [
-    "Check if you meet the age (20-40) and license (LMV and PSV) requirements.",
-    "Collect your Voter ID and Transgender certificate (if applicable).",
-    "Submit your application at the office named in the official notice.",
-    "If selected, you will be allocated a pink electric auto in your district.",
-    "Use the charging facilities provided at 70 metro stations to run your auto.",
-    "Keep the auto for at least 3 years; you cannot sell or transfer it during this time."
+    "మీరు వయస్సు (20-40) మరియు లైసెన్స్ (LMV మరియు PSV) అర్హతలను కలిగి ఉన్నారో లేదో చూసుకోండి.",
+    "మీ ఓటర్ ID మరియు ట్రాన్స్‌జెండర్ సర్టిఫికెట్ (వర్తిస్తే) సిద్ధం చేసుకోండి.",
+    "అధికారిక నోటీసులో పేర్కొన్న కార్యాలయంలో మీ దరఖాస్తును సమర్పించండి.",
+    "మీరు ఎంపికైతే, మీ జిల్లాలో మీకు పింక్ ఎలక్ట్రిక్ ఆటో కేటాయించబడుతుంది.",
+    "మీ ఆటోను నడపడానికి 70 మెట్రో స్టేషన్లలో ఏర్పాటు చేసిన ఛార్జింగ్ సదుపాయాలను ఉపయోగించండి.",
+    "ఆటోను కనీసం 3 సంవత్సరాల పాటు మీ వద్దే ఉంచుకోవాలి; ఈ సమయంలో దాన్ని అమ్మడం లేదా బదిలీ చేయడం కుదరదు."
    ],
    "id": "dl-durga-e-auto-pink-electric-autos-women-t",
    "lastVerified": "డిసెంబర్ 2026"
@@ -10200,69 +10200,69 @@
    "lastVerified": "డిసెంబర్ 2026"
   },
   {
-   "title": "Mhajo Flat Scheme",
-   "department": "Cooperation Department",
-   "brief": "Goa's scheme to help flat buyers get legal ownership of their homes when builders fail to transfer the title. It allows for a simplified 'deemed conveyance' process even if there are disputes with the developer. Applicants can pay stamp duty at the rates that were active in the year they originally bought the flat.",
-   "benefit": "Pay stamp duty and registration charges at the rates that were in force in the year of purchase.",
+   "title": "మ్హాజో ఫ్లాట్ పథకం",
+   "department": "సహకార శాఖ",
+   "brief": "బిల్డర్లు టైటిల్ బదిలీ చేయడంలో విఫలమైనప్పుడు ఫ్లాట్ కొనుగోలుదారులు తమ ఇళ్లపై చట్టపరమైన యాజమాన్య హక్కులను పొందడానికి గోవా ప్రభుత్వం తెచ్చిన పథకం ఇది. డెవలపర్‌తో వివాదాలు ఉన్నప్పటికీ సులభతరమైన 'డీమ్డ్ కన్వేయన్స్' ప్రక్రియకు ఇది వీలు కల్పిస్తుంది. దరఖాస్తుదారులు తాము ఫ్లాట్ కొనుగోలు చేసిన సంవత్సరంలో అమలులో ఉన్న రేట్ల ప్రకారమే స్టాంప్ డ్యూటీని చెల్లించవచ్చు.",
+   "benefit": "కొనుగోలు చేసిన సంవత్సరంలో అమలులో ఉన్న రేట్ల ప్రకారమే స్టాంప్ డ్యూటీ మరియు రిజిస్ట్రేషన్ ఛార్జీలను చెల్లించండి.",
    "eligibility": [
-    "Flat buyers in Goa who have paid for their property",
-    "Owners who have not received registered ownership papers due to disputes or delays",
-    "Members of cooperative housing societies",
-    "People whose builders have failed to transfer the land title to the society"
+    "తమ ప్రాపర్టీకి పూర్తిగా చెల్లింపులు చేసిన గోవాలోని ఫ్లాట్ కొనుగోలుదారులు",
+    "వివాదాలు లేదా జాప్యం కారణంగా రిజిస్టర్డ్ యాజమాన్య పత్రాలను పొందని యజమానులు",
+    "సహకార గృహ నిర్మాణ సంఘాల సభ్యులు",
+    "బిల్డర్లు భూమి టైటిల్‌ను సొసైటీకి బదిలీ చేయని వారు"
    ],
    "documents": [
-    "Registered agreement for sale",
-    "Proof of payment for the flat",
+    "రిజిస్టర్డ్ అమ్మకం ఒప్పందం",
+    "ఫ్లాట్‌కు చెల్లింపు చేసినట్లు రుజువు",
     "ఆధార్ కార్డు",
-    "Bank passbook copy",
+    "బ్యాంక్ పాస్‌బుక్ కాపీ",
     "పాస్‌పోర్ట్ సైజు ఫోటో",
-    "Society registration documents"
+    "సొసైటీ రిజిస్ట్రేషన్ పత్రాలు"
    ],
-   "submitAt": "the office of the Designated Officer at the Cooperation Department",
+   "submitAt": "సహకార శాఖలోని నిర్దేశిత అధికారి కార్యాలయం",
    "demoFields": [
     {
      "label": "పూర్తి పేరు",
-     "value": "Rajesh Vinayak Naik",
-     "hint": "As per your Aadhaar and sale agreement."
+     "value": "రాజేష్ వినాయక్ నాయక్",
+     "hint": "మీ ఆధార్ మరియు సేల్ అగ్రిమెంట్ ప్రకారం."
     },
     {
-     "label": "Flat Number",
-     "value": "A-201, Sunshine Apartments",
-     "hint": "Your flat number and building name."
+     "label": "ఫ్లాట్ నంబర్",
+     "value": "A-201, సన్‌షైన్ అపార్ట్‌మెంట్స్",
+     "hint": "మీ ఫ్లాట్ నంబర్ మరియు భవనం పేరు."
     },
     {
-     "label": "Year of Purchase",
+     "label": "కొనుగోలు చేసిన సంవత్సరం",
      "value": "2012",
-     "hint": "The year you bought the flat to determine stamp duty rates."
+     "hint": "స్టాంప్ డ్యూటీ రేట్లను నిర్ణయించడానికి మీరు ఫ్లాట్ కొనుగోలు చేసిన సంవత్సరం."
     },
     {
-     "label": "Agreement Number",
+     "label": "అగ్రిమెంట్ నంబర్",
      "value": "4567/2012",
-     "hint": "The registration number of your agreement for sale."
+     "hint": "మీ అమ్మకం ఒప్పందం రిజిస్ట్రేషన్ నంబర్."
     },
     {
-     "label": "Society Name",
-     "value": "Sunshine Co-operative Housing Society Ltd",
-     "hint": "The name of your registered housing society."
+     "label": "సొసైటీ పేరు",
+     "value": "సన్‌షైన్ కో-ఆపరేటివ్ హౌసింగ్ సొసైటీ లిమిటెడ్",
+     "hint": "మీ రిజిస్టర్డ్ హౌసింగ్ సొసైటీ పేరు."
     },
     {
      "label": "ఆధార్ నంబర్",
      "value": "9999 1234 5678",
-     "hint": "Your 12-digit Aadhaar number."
+     "hint": "మీ 12 అంకెల ఆధార్ నంబర్."
     },
     {
      "label": "మొబైల్ నంబర్",
      "value": "98221 00000",
-     "hint": "Your active phone number for updates."
+     "hint": "అప్‌డేట్‌ల కోసం మీ వద్ద ఉన్న యాక్టివ్ ఫోన్ నంబర్."
     }
    ],
    "demoSteps": [
-    "Check if your housing society office-bearer has secured the land conveyance within three months of registration.",
-    "If not achieved, gather your registered agreement for sale and other purchase documents.",
-    "Submit your application to the Designated Officer at the office named in the official notice.",
-    "Attend the summary inquiry and hearing session to verify your property claim.",
-    "Wait for the authorized Co-operative Officer to issue the unilateral instrument of deemed conveyance.",
-    "Register the flat by paying stamp duty at the rates that were in force during the year of purchase."
+    "రిజిస్ట్రేషన్ అయిన మూడు నెలల్లోగా మీ హౌసింగ్ సొసైటీ ఆఫీస్ బేరర్ ల్యాండ్ కన్వేయన్స్‌ను పొందారో లేదో తనిఖీ చేయండి.",
+    "ఒకవేళ పొందకపోతే, మీ రిజిస్టర్డ్ సేల్ అగ్రిమెంట్ మరియు ఇతర కొనుగోలు పత్రాలను సిద్ధం చేసుకోండి.",
+    "అధికారిక నోటీసులో పేర్కొన్న కార్యాలయంలోని నిర్దేశిత అధికారికి మీ దరఖాస్తును సమర్పించండి.",
+    "మీ ఆస్తి క్లెయిమ్‌ను ధ్రువీకరించుకోవడానికి సమ్మరీ విచారణ మరియు హియరింగ్‌కు హాజరవండి.",
+    "అధికారిక కో-ఆపరేటివ్ ఆఫీసర్ డీమ్డ్ కన్వేయన్స్ ఏకపక్ష పత్రాన్ని జారీ చేసే వరకు వేచి ఉండండి.",
+    "కొనుగోలు చేసిన సంవత్సరంలో అమలులో ఉన్న రేట్ల ప్రకారం స్టాంప్ డ్యూటీని చెల్లించి ఫ్లాట్‌ను రిజిస్టర్ చేసుకోండి."
    ],
    "id": "ga-mhajo-flat",
    "lastVerified": "డిసెంబర్ 2026"
@@ -13997,60 +13997,60 @@
    "lastVerified": "డిసెంబర్ 2026"
   },
   {
-   "title": "Tegada Siri",
-   "department": "Forest Department",
-   "brief": "This scheme encourages farmers to plant and nurture teak saplings along roadsides. When the trees are ready for harvest, the farmer receives 70% of the tree's value while the government keeps 30%. It aims to increase the state's forest cover and provide extra income to farmers.",
-   "benefit": "Farmers get 70% of the value of the teak trees they nurture upon harvest",
+   "title": "తెగడ సిరి",
+   "department": "అటవీ శాఖ",
+   "brief": "రహదారుల వెంబడి టేకు మొక్కలను నాటడానికి, పెంచడానికి ఈ పథకం రైతులను ప్రోత్సహిస్తుంది. చెట్లు కోతకు సిద్ధమైనప్పుడు, రైతుకు చెట్టు విలువలో 70% లభిస్తుంది, మిగిలిన 30% ప్రభుత్వం వద్ద ఉంటుంది. రాష్ట్రంలో అటవీ విస్తీర్ణాన్ని పెంచడం మరియు రైతులకు అదనపు ఆదాయాన్ని అందించడం దీని లక్ష్యం.",
+   "benefit": "కోత సమయంలో రైతులు తాము పెంచిన టేకు చెట్ల విలువలో 70% పొందుతారు",
    "eligibility": [
-    "Must be a farmer residing in Karnataka",
-    "Must be willing to take responsibility for nurturing teak saplings planted along roadsides"
+    "కర్ణాటకలో నివసిస్తున్న రైతు అయి ఉండాలి",
+    "రోడ్ల వెంబడి నాటిన టేకు మొక్కలను సంరక్షించే బాధ్యతను తీసుకోవడానికి సిద్ధంగా ఉండాలి"
    ],
    "documents": [
     "ఆధార్ కార్డు",
-    "Farmer identity card or land records",
+    "రైతు గుర్తింపు కార్డు లేదా భూమి రికార్డులు",
     "బ్యాంక్ పాస్‌బుక్",
     "పాస్‌పోర్ట్ సైజు ఫోటో",
     "మొబైల్ నంబర్"
    ],
-   "submitAt": "the Forest Department office named in the official notice",
+   "submitAt": "అధికారిక నోటీసులో పేర్కొన్న అటవీ శాఖ కార్యాలయం",
    "demoFields": [
     {
-     "label": "Farmer Name",
-     "value": "Rameshappa Gowda",
-     "hint": "Enter your full name as per your Aadhaar card."
+     "label": "రైతు పేరు",
+     "value": "రామేశప్ప గౌడ",
+     "hint": "మీ ఆధార్ కార్డులో ఉన్నట్లుగా మీ పూర్తి పేరును నమోదు చేయండి."
     },
     {
      "label": "ఆధార్ నంబర్",
      "value": "9999 1234 5678",
-     "hint": "Your 12-digit unique identification number."
+     "hint": "మీ 12 అంకెల విశిష్ట గుర్తింపు సంఖ్య."
     },
     {
-     "label": "District and Taluk",
-     "value": "Ramanagara / Channapatna",
-     "hint": "The location where you live and farm."
+     "label": "జిల్లా మరియు తాలూకా",
+     "value": "రామనగర / చన్నపట్న",
+     "hint": "మీరు నివసిస్తూ వ్యవసాయం చేస్తున్న ప్రాంతం."
     },
     {
-     "label": "Land Survey Number",
+     "label": "భూమి సర్వే నంబర్",
      "value": "45/2B",
-     "hint": "The survey number of your land near the roadside."
+     "hint": "రోడ్డు పక్కన ఉన్న మీ భూమి సర్వే నంబర్."
     },
     {
      "label": "మొబైల్ నంబర్",
      "value": "98765 43210",
-     "hint": "To receive updates about sapling distribution."
+     "hint": "మొక్కల పంపిణీకి సంబంధించిన సమాచారం తెలుసుకోవడానికి."
     },
     {
-     "label": "Agreement to Nurture",
+     "label": "సంరక్షణ ఒప్పందం",
      "value": "అవును",
-     "hint": "Confirmation that you will look after the saplings until they grow."
+     "hint": "మొక్కలు పెద్దవయ్యే వరకు వాటిని చూసుకుంటామని ఇచ్చే హామీ."
     }
    ],
    "demoSteps": [
-    "Visit the local Forest Department office to inquire about the Tegada Siri scheme.",
-    "Fill out the application form and submit it along with your Aadhaar and land documents at the office named in the official notice.",
-    "Once approved, receive teak saplings from the Forest Department to be planted along the designated roadside area.",
-    "Nurture and protect the saplings as they grow into trees according to the department's guidance.",
-    "When the trees are ready for harvest, the government will facilitate the sale, and you will receive 70% of the total value."
+    "తెగడ సిరి పథకం గురించి తెలుసుకోవడానికి స్థానిక అటవీ శాఖ కార్యాలయాన్ని సందర్శించండి.",
+    "దరఖాస్తు ఫారాన్ని పూరించి, అధికారిక నోటీసులో పేర్కొన్న కార్యాలయంలో మీ ఆధార్ మరియు భూమి పత్రాలతో పాటు సమర్పించండి.",
+    "ఆమోదం పొందిన తర్వాత, నిర్దేశించిన రోడ్డు పక్కన నాటడానికి అటవీ శాఖ నుండి టేకు మొక్కలను తీసుకోండి.",
+    "శాఖ సూచనల ప్రకారం మొక్కలు చెట్లుగా ఎదిగే వరకు వాటిని పెంచి రక్షించండి.",
+    "చెట్లు కోతకు సిద్ధమైనప్పుడు, ప్రభుత్వం వాటి విక్రయానికి ఏర్పాట్లు చేస్తుంది మరియు మొత్తం విలువలో 70% మీకు అందుతుంది."
    ],
    "id": "ka-tegada-siri",
    "lastVerified": "డిసెంబర్ 2026"
@@ -15279,109 +15279,109 @@
    "lastVerified": "డిసెంబర్ 2026"
   },
   {
-   "title": "Mittayi Scheme",
-   "department": "Kerala Social Security Mission",
-   "brief": "This scheme provides free insulin therapy and glucose monitoring devices to children and adolescents with Type 1 diabetes. It is for residents of Kerala under the age of 18 whose family earns less than Rs. 2 lakh a year. You apply by registering with the Kerala Social Security Mission to avoid treatment costs that can exceed Rs. 7,000 a month. As of late 2026, some districts are facing shortages of insulin and monitoring strips due to funding and tender delays.",
-   "benefit": "Free insulin therapy, glucose monitoring devices, and follow-up care",
+   "title": "మిఠాయి పథకం",
+   "department": "కేరళ సోషల్ సెక్యూరిటీ మిషన్",
+   "brief": "టైప్ 1 డయాబెటిస్‌తో బాధపడుతున్న పిల్లలు, యుక్తవయస్కులకు ఈ పథకం ఉచిత ఇన్సులిన్ థెరపీని, గ్లూకోజ్ మానిటరింగ్ పరికరాలను అందిస్తుంది. వార్షిక కుటుంబ ఆదాయం రూ.2 లక్షల కంటే తక్కువ ఉండి, 18 ఏళ్ల లోపు వయస్సు ఉన్న కేరళ నివాసితులకు ఇది ఉద్దేశించబడింది. నెలకు రూ.7,000 కంటే ఎక్కువయ్యే చికిత్స ఖర్చులను నివారించడానికి మీరు కేరళ సోషల్ సెక్యూరిటీ మిషన్‌లో రిజిస్టర్ చేసుకోవడం ద్వారా దరఖాస్తు చేసుకోవచ్చు. 2026 చివరి నాటికి, నిధులు, టెండర్ల జాప్యం కారణంగా కొన్ని జిల్లాల్లో ఇన్సులిన్ మరియు మానిటరింగ్ స్ట్రిప్స్ కొరత ఏర్పడింది.",
+   "benefit": "ఉచిత ఇన్సులిన్ థెరపీ, గ్లూకోజ్ మానిటరింగ్ పరికరాలు మరియు ఫాలో-అప్ సంరక్షణ",
    "eligibility": [
-    "Aged below 18 years",
-    "Diagnosed with Type 1 diabetes",
-    "Family annual income less than Rs. 2 lakh",
-    "Resident of Kerala"
+    "18 సంవత్సరాల కంటే తక్కువ వయస్సు",
+    "టైప్ 1 డయాబెటిస్ ఉన్నట్లు నిర్ధారణ అయి ఉండాలి",
+    "కుటుంబ వార్షిక ఆదాయం రూ.2 లక్షల కంటే తక్కువ ఉండాలి",
+    "కేరళ నివాసి అయి ఉండాలి"
    ],
    "documents": [
-    "Registration form from the mission office",
-    "Medical certificate confirming Type 1 diabetes",
-    "Income certificate showing annual income below Rs. 2 lakh",
-    "Aadhaar card of the child",
-    "Copy of bank passbook",
+    "మిషన్ కార్యాలయం నుండి తీసుకున్న రిజిస్ట్రేషన్ ఫారం",
+    "టైప్ 1 డయాబెటిస్‌ను నిర్ధారించే మెడికల్ సర్టిఫికెట్",
+    "వార్షిక ఆదాయం రూ.2 లక్షల కంటే తక్కువగా ఉన్నట్లు చూపే ఆదాయ సర్టిఫికెట్",
+    "పిల్లల ఆధార్ కార్డు",
+    "బ్యాంక్ పాస్‌బుక్ కాపీ",
     "పాస్‌పోర్ట్ సైజు ఫోటోలు"
    ],
-   "submitAt": "Kerala Social Security Mission office or a Mittayi clinic",
+   "submitAt": "కేరళ సోషల్ సెక్యూరిటీ మిషన్ కార్యాలయం లేదా మిఠాయి క్లినిక్",
    "demoFields": [
     {
      "label": "బిడ్డ పేరు",
-     "value": "Rahul S.",
+     "value": "రాహుల్ ఎస్.",
      "hint": "పిల్లవాడి ఆధార్ కార్డ్‌లో ఉన్నట్లే."
     },
     {
      "label": "Age",
      "value": "12",
-     "hint": "Child must be below 18 years."
+     "hint": "పిల్లల వయస్సు 18 సంవత్సరాల కంటే తక్కువ ఉండాలి."
     },
     {
-     "label": "Parent's Name",
-     "value": "Suresh Kumar",
-     "hint": "Name of the father or mother."
+     "label": "తల్లిదండ్రుల పేరు",
+     "value": "సురేష్ కుమార్",
+     "hint": "తండ్రి లేదా తల్లి పేరు."
     },
     {
-     "label": "Annual Income",
-     "value": "Rs. 1,20,000",
-     "hint": "Must be less than Rs. 2 lakh."
+     "label": "వార్షిక ఆదాయం",
+     "value": "రూ.1,20,000",
+     "hint": "రూ.2 లక్షల కంటే తక్కువ ఉండాలి."
     },
     {
      "label": "ఆధార్ నంబర్",
      "value": "9999 1234 5678",
-     "hint": "Attach a copy of the child's Aadhaar card."
+     "hint": "పిల్లల ఆధార్ కార్డు కాపీని జత చేయండి."
     },
     {
      "label": "జిల్లా",
-     "value": "Kozhikode",
-     "hint": "Your current district in Kerala."
+     "value": "కోజికోడ్",
+     "hint": "కేరళలో మీ ప్రస్తుత జిల్లా."
     },
     {
-     "label": "Medical Condition",
-     "value": "Type 1 Diabetes",
-     "hint": "Must be certified by a doctor."
+     "label": "ఆరోగ్య పరిస్థితి",
+     "value": "టైప్ 1 డయాబెటిస్",
+     "hint": "డాక్టర్ చేత ధ్రువీకరించబడాలి."
     }
    ],
    "demoSteps": [
-    "Visit the Kerala Social Security Mission office or a Mittayi clinic in your district.",
-    "Ask for the registration form for the Mittayi scheme.",
-    "Fill in the child's details, age, and family income information.",
-    "Attach the medical certificate, income certificate, and Aadhaar copy.",
-    "Submit the completed form at the office named in the official notice.",
-    "Once approved, collect free insulin and monitoring strips from the clinic, though supplies may be limited currently."
+    "మీ జిల్లాలోని కేరళ సోషల్ సెక్యూరిటీ మిషన్ కార్యాలయాన్ని లేదా మిఠాయి క్లినిక్‌ని సందర్శించండి.",
+    "మిఠాయి పథకం రిజిస్ట్రేషన్ ఫారాన్ని అడగండి.",
+    "పిల్లల వివరాలు, వయస్సు మరియు కుటుంబ ఆదాయ సమాచారాన్ని పూరించండి.",
+    "మెడికల్ సర్టిఫికెట్, ఆదాయ సర్టిఫికెట్ మరియు ఆధార్ కాపీని జత చేయండి.",
+    "అధికారిక నోటీసులో పేర్కొన్న కార్యాలయంలో పూరించిన ఫారాన్ని సమర్పించండి.",
+    "ఆమోదం పొందిన తర్వాత, క్లినిక్ నుండి ఉచిత ఇన్సులిన్ మరియు మానిటరింగ్ స్ట్రిప్స్ తీసుకోండి; అయితే ప్రస్తుతం సరఫరా పరిమితంగా ఉండవచ్చు."
    ],
    "id": "kl-mittayi",
    "lastVerified": "డిసెంబర్ 2026"
   },
   {
-   "title": "Honour A Home",
-   "department": "Department of Social Justice",
-   "brief": "This scheme connects elderly people in government old-age homes and Sayamprabha homes with students from nearby schools and colleges. It aims to provide social support and care to senior citizens through friendships and joint activities. The project has been allotted a separate fund of Rs.14 crore for its implementation.",
-   "benefit": "Social support, friendship, and training in using smartphones, UPI, and video calls",
+   "title": "ఆనర్ ఎ హోమ్",
+   "department": "సామాజిక న్యాయ శాఖ",
+   "brief": "ప్రభుత్వ వృద్ధాశ్రమాలు మరియు సాయంప్రభ హోమ్‌లలోని వృద్ధులను సమీపంలోని పాఠశాలలు, కళాశాలల విద్యార్థులతో ఈ పథకం అనుసంధానిస్తుంది. స్నేహం, ఉమ్మడి కార్యక్రమాల ద్వారా సీనియర్ సిటిజన్లకు సామాజిక మద్దతు, సంరక్షణ అందించడం దీని లక్ష్యం. ఈ ప్రాజెక్ట్ అమలు కోసం ప్రత్యేకంగా రూ.14 కోట్ల నిధులు కేటాయించబడ్డాయి.",
+   "benefit": "సామాజిక మద్దతు, స్నేహం మరియు స్మార్ట్‌ఫోన్‌లు, UPI, వీడియో కాల్స్ ఉపయోగించడంలో శిక్షణ",
    "eligibility": [
-    "Elderly residents living in government-run old-age homes or Sayamprabha homes in Kerala",
-    "Students from nearby schools and colleges",
-    "Members of groups like NSS, NCC, Student Police Cadet, Scouts & Guides, and youth clubs"
+    "కేరళలోని ప్రభుత్వ వృద్ధాశ్రమాలు లేదా సాయంప్రభ హోమ్‌లలో నివసిస్తున్న వృద్ధులు",
+    "సమీపంలోని పాఠశాలలు, కళాశాలల విద్యార్థులు",
+    "NSS, NCC, స్టూడెంట్ పోలీస్ క్యాడెట్, స్కౌట్స్ & గైడ్స్, యూత్ క్లబ్‌ల వంటి గ్రూపుల సభ్యులు"
    ],
    "documents": [
     "ఆధార్ కార్డు",
-    "Identity card from the school, college, or the old-age home",
+    "పాఠశాల, కళాశాల లేదా వృద్ధాశ్రమం నుండి జారీ చేసిన గుర్తింపు కార్డు",
     "Passport-size photos"
    ],
-   "submitAt": "the office named in the official notice",
+   "submitAt": "అధికారిక నోటీసులో పేర్కొన్న కార్యాలయం",
    "demoFields": [
     {
-     "label": "Name of elderly person",
-     "value": "Madhavan Nair",
+     "label": "వృద్ధుల పేరు",
+     "value": "మాధవన్ నాయర్",
      "hint": "మీ ఆధార్ కార్డులో ఉన్నట్లే."
     },
     {
      "label": "Age",
      "value": "72",
-     "hint": "You must be a senior citizen."
+     "hint": "మీరు సీనియర్ సిటిజన్ అయి ఉండాలి."
     },
     {
-     "label": "Name of Home",
-     "value": "Model Sayamprabha Home, Kunnukkara",
-     "hint": "The government-run home where you live."
+     "label": "హోమ్ పేరు",
+     "value": "మోడల్ సాయంప్రభ హోమ్, కున్నుక్కర",
+     "hint": "మీరు నివసిస్తున్న ప్రభుత్వ వృద్ధాశ్రమం/హోమ్."
     },
     {
-     "label": "Student Group",
-     "value": "National Service Scheme (NSS) unit",
-     "hint": "The school or college group that will visit."
+     "label": "విద్యార్థి బృందం",
+     "value": "నేషనల్ సర్వీస్ స్కీమ్ (NSS) యూనిట్",
+     "hint": "సందర్శించే పాఠశాల లేదా కళాశాల బృందం."
     },
     {
      "label": "ఆధార్ నంబర్",
@@ -15391,20 +15391,20 @@
     {
      "label": "మొబైల్ నంబర్",
      "value": "98765 43210",
-     "hint": "A number to receive updates about the scheme."
+     "hint": "పథకం గురించి అప్‌డేట్‌లను పొందడానికి ఒక నంబర్."
     },
     {
-     "label": "Preferred activity",
-     "value": "Reading and digital learning",
-     "hint": "Activities you would like to do with your student friend."
+     "label": "ఇష్టపడే కార్యకలాపం",
+     "value": "చదవడం మరియు డిజిటల్ లెర్నింగ్",
+     "hint": "మీ విద్యార్థి మిత్రుడితో కలిసి మీరు చేయాలనుకుంటున్న కార్యకలాపాలు."
     }
    ],
    "demoSteps": [
-    "Check if your government old-age home or Sayamprabha home is part of the 14 homes chosen for the pilot phase.",
-    "Students or youth groups should register their interest at the office named in the official notice.",
-    "The department pairs one student with one elderly friend for a long-term partnership.",
-    "Students visit the home every month for cultural programs, reading circles, and sports.",
-    "Students teach the elderly how to use smartphones for UPI payments and video calling."
+    "మీ ప్రభుత్వ వృద్ధాశ్రమం లేదా సాయంప్రభ హోమ్ పైలట్ దశ కోసం ఎంపిక చేసిన 14 హోమ్‌లలో ఉందో లేదో చూసుకోండి.",
+    "విద్యార్థులు లేదా యువజన సంఘాలు అధికారిక నోటీసులో పేర్కొన్న కార్యాలయంలో తమ ఆసక్తిని నమోదు చేసుకోవాలి.",
+    "దీర్ఘకాలిక స్నేహం కోసం డిపార్ట్‌మెంట్ ఒక విద్యార్థిని ఒక వృద్ధుడితో జత చేస్తుంది.",
+    "సాంస్కృతిక కార్యక్రమాలు, పుస్తక పఠనం, ఆటల కోసం విద్యార్థులు ప్రతి నెలా ఆశ్రమాన్ని సందర్శిస్తారు.",
+    "UPI చెల్లింపులు, వీడియో కాలింగ్ కోసం స్మార్ట్‌ఫోన్‌లను ఎలా ఉపయోగించాలో విద్యార్థులు వృద్ధులకు నేర్పిస్తారు."
    ],
    "id": "kl-honour-home",
    "lastVerified": "డిసెంబర్ 2026"
@@ -17531,69 +17531,69 @@
    "lastVerified": "డిసెంబర్ 2026"
   },
   {
-   "title": "Maharashtra Traffic Police Challan Amnesty Scheme 2026",
-   "department": "Home Department",
-   "brief": "This scheme offers a 20% discount on pending traffic e-challans to help vehicle owners in Maharashtra clear their fines. It covers specific compoundable fines issued by the Traffic Police between 2019 and 2027 across three phases. You can pay the reduced amount at police stations or traffic offices to avoid strict actions like license suspension.",
-   "benefit": "20% discount on eligible traffic fines (e.g., Rs. 1,000 fine reduced to Rs. 800)",
+   "title": "మహారాష్ట్ర ట్రాఫిక్ పోలీస్ చలాన్ ఆమ్నెస్టీ పథకం 2026",
+   "department": "హోం శాఖ",
+   "brief": "మహారాష్ట్రలోని వాహన యజమానులు తమ జరిమానాలను చెల్లించుకోవడానికి పెండింగ్‌లో ఉన్న ట్రాఫిక్ ఇ-చలాన్లపై ఈ పథకం 20% తగ్గింపును అందిస్తుంది. 2019 నుండి 2027 మధ్య ట్రాఫిక్ పోలీసులు జారీ చేసిన నిర్దిష్ట కాంపౌండబుల్ జరిమానాలను ఇది మూడు దశల్లో కవర్ చేస్తుంది. లైసెన్స్ రద్దు వంటి కఠిన చర్యలను తప్పించుకోవడానికి మీరు పోలీస్ స్టేషన్లలో లేదా ట్రాఫిక్ కార్యాలయాల్లో తగ్గించిన మొత్తాన్ని చెల్లించవచ్చు.",
+   "benefit": "అర్హత కలిగిన ట్రాఫిక్ జరిమానాలపై 20% తగ్గింపు (ఉదాహరణకు, రూ.1,000 జరిమానా రూ.800కి తగ్గుతుంది)",
    "eligibility": [
-    "Vehicle owners in Maharashtra with pending compoundable traffic e-challans",
-    "Fines issued by the Maharashtra Traffic Police (RTO and Transport Department fines are excluded)",
-    "Phase 1: Fines issued between 21 Jan 2026 and 30 Nov 2026 (must pay by 30 Dec 2026)",
-    "Phase 2: Fines issued between 1 Dec 2026 and 30 Nov 2027 (must pay within 45 days)",
-    "Phase 3: Fines issued between 30 Jan 2019 and 20 Jan 2026 (must pay within 30 days)"
+    "పెండింగ్‌లో కాంపౌండబుల్ ట్రాఫిక్ ఇ-చలాన్లు ఉన్న మహారాష్ట్రలోని వాహన యజమానులు",
+    "మహారాష్ట్ర ట్రాఫిక్ పోలీస్ విధించిన జరిమానాలు (RTO మరియు రవాణా శాఖ జరిమానాలు మినహాయించబడ్డాయి)",
+    "దశ 1: 21 జనవరి 2026 నుండి 30 నవంబర్ 2026 మధ్య విధించిన జరిమానాలు (30 డిసెంబర్ 2026 లోపు చెల్లించాలి)",
+    "దశ 2: 1 డిసెంబర్ 2026 నుండి 30 నవంబర్ 2027 మధ్య విధించిన జరిమానాలు (45 రోజుల్లోపు చెల్లించాలి)",
+    "దశ 3: 30 జనవరి 2019 నుండి 20 జనవరి 2026 మధ్య విధించిన జరిమానాలు (30 రోజుల్లోపు చెల్లించాలి)"
    ],
    "documents": [
-    "Vehicle registration number",
-    "Pending challan number or notice",
+    "వాహనం రిజిస్ట్రేషన్ నంబర్",
+    "పెండింగ్ చలాన్ నంబర్ లేదా నోటీసు",
     "ఆధార్ కార్డు",
-    "Driving License",
-    "Mobile number registered with the vehicle"
+    "డ్రైవింగ్ లైసెన్స్",
+    "వాహనంతో రిజిస్టర్ అయిన మొబైల్ నంబర్"
    ],
-   "submitAt": "Police stations, District Traffic Branch personnel, or the District Traffic Branch office",
+   "submitAt": "పోలీస్ స్టేషన్లు, జిల్లా ట్రాఫిక్ బ్రాంచ్ సిబ్బంది లేదా జిల్లా ట్రాఫిక్ బ్రాంచ్ కార్యాలయం",
    "demoFields": [
     {
-     "label": "Vehicle Number",
+     "label": "వాహనం నంబర్",
      "value": "MH 12 AB 1234",
-     "hint": "Enter your vehicle registration number to find pending fines."
+     "hint": "పెండింగ్ జరిమానాలను తెలుసుకోవడానికి మీ వాహనం రిజిస్ట్రేషన్ నంబర్‌ను నమోదు చేయండి."
     },
     {
-     "label": "Challan Number",
+     "label": "చలాన్ నంబర్",
      "value": "MTP12345678",
-     "hint": "The unique number found on your e-challan notice."
+     "hint": "మీ ఇ-చలాన్ నోటీసులో ఉండే నంబర్."
     },
     {
-     "label": "Owner Name",
-     "value": "Rajesh Vitthal Patil",
-     "hint": "Name of the person the vehicle is registered to."
+     "label": "యజమాని పేరు",
+     "value": "రాజేష్ విఠల్ పాటిల్",
+     "hint": "వాహనం ఎవరి పేరు మీద రిజిస్టర్ అయి ఉందో ఆ వ్యక్తి పేరు."
     },
     {
      "label": "మొబైల్ నంబర్",
      "value": "98200 12345",
-     "hint": "The number registered with the traffic police system."
+     "hint": "ట్రాఫిక్ పోలీస్ సిస్టమ్‌లో రిజిస్టర్ చేయబడిన నంబర్."
     },
     {
      "label": "జిల్లా",
-     "value": "Raigad",
-     "hint": "The district where you are paying the fine."
+     "value": "రాయగఢ్",
+     "hint": "మీరు జరిమానా చెల్లిస్తున్న జిల్లా."
     },
     {
      "label": "ఆధార్ నంబర్",
      "value": "9999 1234 5678",
-     "hint": "Your 12-digit identity number."
+     "hint": "మీ 12 అంకెల గుర్తింపు సంఖ్య."
     },
     {
-     "label": "Payment Method",
-     "value": "UPI QR Code",
-     "hint": "You can pay by cash, debit card, or UPI."
+     "label": "చెల్లింపు విధానం",
+     "value": "UPI QR కోడ్",
+     "hint": "మీరు నగదు, డెబిట్ కార్డు లేదా UPI ద్వారా చెల్లించవచ్చు."
     }
    ],
    "demoSteps": [
-    "Check your pending e-challans on the official traffic portal or at a traffic police office to see if you have eligible fines.",
-    "Verify that the challan was issued by the Traffic Police, as RTO or Transport Department challans do not get this discount.",
-    "Visit a local police station, a District Traffic Branch office, or meet a traffic officer with a payment device.",
-    "Provide your vehicle number or the specific challan number to the officer to calculate the discounted amount.",
-    "Pay the reduced fine (80% of the original amount) using cash, a debit card, or by scanning a UPI QR code.",
-    "Collect your official receipt and confirm that the fine is marked as paid in the system."
+    "మీకు అర్హత గల జరిమానాలు ఉన్నాయో లేదో తెలుసుకోవడానికి అధికారిక ట్రాఫిక్ పోర్టల్‌లో లేదా ట్రాఫిక్ పోలీస్ కార్యాలయంలో మీ పెండింగ్ ఇ-చలాన్లను తనిఖీ చేయండి.",
+    "RTO లేదా రవాణా శాఖ చలాన్లకు ఈ తగ్గింపు వర్తించదు కాబట్టి, చలాన్ ట్రాఫిక్ పోలీసుల ద్వారా జారీ చేయబడిందో లేదో నిర్ధారించుకోండి.",
+    "స్థానిక పోలీస్ స్టేషన్, జిల్లా ట్రాఫిక్ బ్రాంచ్ కార్యాలయాన్ని సందర్శించండి లేదా పేమెంట్ పరికరం ఉన్న ట్రాఫిక్ అధికారిని కలవండి.",
+    "రాయితీ మొత్తాన్ని లెక్కించడానికి మీ వాహనం నంబర్ లేదా సంబంధిత చలాన్ నంబర్‌ను అధికారికి ఇవ్వండి.",
+    "నగదు, డెబిట్ కార్డు లేదా UPI QR కోడ్‌ను స్కాన్ చేయడం ద్వారా తగ్గించిన జరిమానాను (అసలు మొత్తంలో 80%) చెల్లించండి.",
+    "మీ అధికారిక రసీదును తీసుకోండి మరియు సిస్టమ్‌లో జరిమానా చెల్లించినట్లుగా నమోదైందో లేదో చూసుకోండి."
    ],
    "id": "mh-maharashtra-traffic-police-challan-amnes",
    "lastVerified": "డిసెంబర్ 2026"
